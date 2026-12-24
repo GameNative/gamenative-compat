@@ -1,6 +1,6 @@
 # GameNative compatibility worklist
 
-Generated: `2026-12-23T04:15:11.747Z` · Ratings since: `2026-09-24T04:15:11.747Z` · Telemetry window: `21` days on `Adreno + Turnip`
+Generated: `2026-12-24T04:15:12.067Z` · Ratings since: `2026-09-25T04:15:12.067Z` · Telemetry window: `21` days on `Adreno + Turnip`
 
 This file is rewritten every night. To mark a game as fixed, tick its box in the checklist issue linked under each section (or change `[ ]` to `[x]` on its row here). The sync remembers the tick with its date until the data agrees and the game leaves the list. Untick to undo. See the [README](README.md) for how to read it and how to help.
 
@@ -20,649 +20,640 @@ This file is rewritten every night. To mark a game as fixed, tick its box in the
 
 | Verdict | Games |
 |---|---:|
-| Does not work | 83 |
-| Probably does not work | 98 |
-| Fix shipped, waiting for ratings | 10 |
-| First launch fails | 239 |
-| Mixed | 393 |
-| Works | 993 |
-| Total | 1816 |
+| Does not work | 79 |
+| Probably does not work | 104 |
+| Fix shipped, waiting for ratings | 8 |
+| First launch fails | 232 |
+| Mixed | 396 |
+| Works | 996 |
+| Total | 1815 |
 
-## Does not work (83)
+## Does not work (79)
 
 Open issues track these. Pick one and fix it. Tick games off in the [checklist](https://github.com/GameNative/gamenative-compat/issues/430).
 
 | # | | Game | One-star ratings | Ratings | One-star | Top reason | Users rendered | Newest rating | Newest release rendered | Issue |
 |---:|---|---|---:|---:|---:|---|---:|---|---:|---|
-| 1 | [ ] | Grand Theft Auto IV: The Complete Edition (STEAM) | 418 | 538 | 78% (since fix) | Does not open (88%) | 55% | today | 54% | [#524](https://github.com/GameNative/gamenative-compat/issues/524) |
-| 2 | [ ] | BioShock (STEAM) | 63 | 82 | 77% (14d) | Does not open (55%) | 47% | 4d ago | 42% | [#583](https://github.com/GameNative/gamenative-compat/issues/583) |
-| 3 | [ ] | Silver Palace (EPIC) | 62 | 65 | 95% (14d) | Does not open (90%) | 24% | today | 21% | [#581](https://github.com/GameNative/gamenative-compat/issues/581) |
-| 4 | [ ] | RimWorld (STEAM) | 57 | 57 | 100% (14d) | Does not open (73%) | 26% | today | 19% | [#576](https://github.com/GameNative/gamenative-compat/issues/576) |
-| 5 | [ ] | Path of Exile 2 (STEAM) | 39 | 51 | 76% (14d) | Does not open (71%) | 57% | today | 58% | [#199](https://github.com/GameNative/gamenative-compat/issues/199) |
-| 6 | [ ] | ELDEN RING (STEAM) | 50 | 55 | 91% (since fix) | Does not open (87%) | 50% | today | 55% | [#575](https://github.com/GameNative/gamenative-compat/issues/575) |
-| 7 | [ ] | The Witcher: Enhanced Edition (GOG) | 27 | 27 | 100% (14d) | Does not open (73%) | 11% | today | 15% | [#23](https://github.com/GameNative/gamenative-compat/issues/23) |
-| 8 | [ ] | Apollo Justice: Ace Attorney Trilogy (STEAM) | 25 | 31 | 81% (14d) | Does not open (87%) | 52% | today | 52% | [#457](https://github.com/GameNative/gamenative-compat/issues/457) |
-| 9 | [x] 2026-10-18 | Project Zomboid (STEAM) | 112 | 134 | 84% (since fix) | Does not open (72%) | 31% | today | 32% | [#1](https://github.com/GameNative/gamenative-compat/issues/1) |
-| 10 | [ ] | Dead by Daylight (STEAM) | 32 | 40 | 80% (since fix) | Does not open (84%) | 51% | 7d ago | 52% | [#92](https://github.com/GameNative/gamenative-compat/issues/92) |
-| 11 | [ ] | Bloons TD 6 (EPIC) | 19 | 23 | 83% (14d) | Does not open (89%) | 41% | today | 35% | [#525](https://github.com/GameNative/gamenative-compat/issues/525) |
-| 12 | [ ] | Dungeon Clawler (EPIC) | 18 | 21 | 86% (14d) | Does not open (93%) | 26% | today | 23% |  |
-| 13 | [ ] | Order of the Sinking Star (STEAM) | 18 | 20 | 90% (last 20) | Does not open (72%) | 56% | 1d ago | 55% | [#508](https://github.com/GameNative/gamenative-compat/issues/508) |
-| 14 | [ ] | VRChat (STEAM) | 24 | 29 | 83% (since fix) | Does not open (83%) | 26% | 1d ago | 27% | [#562](https://github.com/GameNative/gamenative-compat/issues/562) |
-| 15 | [ ] | The Sims™ 4 (STEAM) | 51 | 73 | 70% (since fix) | Does not open (86%) | 59% | today | 61% | [#503](https://github.com/GameNative/gamenative-compat/issues/503) |
-| 16 | [ ] | Phasmophobia (STEAM) | 19 | 20 | 95% (last 20) | Does not open (82%) | 40% | today | 37% | [#573](https://github.com/GameNative/gamenative-compat/issues/573) |
-| 17 | [ ] | Bloodstained: Ritual of the Night (EPIC) | 14 | 20 | 70% (14d) | Does not open (74%) | 52% | 1d ago | 40% | [#564](https://github.com/GameNative/gamenative-compat/issues/564) |
-| 18 | [ ] | Bread and Fred (EPIC) | 14 | 20 | 70% (last 20) | Does not open (61%) | 58% | today | 39% |  |
-| 19 | [ ] | ARMORED CORE™ VI FIRES OF RUBICON™ (STEAM) | 19 | 26 | 73% (since fix) | Controller issues (52%) | 54% | 3d ago | 54% | [#578](https://github.com/GameNative/gamenative-compat/issues/578) |
-| 20 | [ ] | [REDACTED] (EPIC) | 18 | 20 | 90% (last 20) | Does not open (65%) | 36% | today | 24% | [#584](https://github.com/GameNative/gamenative-compat/issues/584) |
-| 21 | [ ] | Castlevania Anniversary Collection (EPIC) | 16 | 20 | 80% (last 20) | Does not open (74%) | 47% | 1d ago | 30% | [#556](https://github.com/GameNative/gamenative-compat/issues/556) |
-| 22 | [ ] | Forza Horizon 4 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (75%) | 48% | 1d ago | 45% | [#514](https://github.com/GameNative/gamenative-compat/issues/514) |
-| 23 | [ ] | DRAGON QUEST MONSTERS: The Withered World (STEAM) | 14 | 20 | 70% (last 20) | Does not open (58%) | 48% | 7d ago | 62% | [#574](https://github.com/GameNative/gamenative-compat/issues/574) |
-| 24 | [ ] | Super Animal Royale (STEAM) | 16 | 20 | 80% (last 20) | Does not open (86%) | 32% | 1d ago | 38% | [#237](https://github.com/GameNative/gamenative-compat/issues/237) |
-| 25 | [ ] | Saints Row 2 (STEAM) | 16 | 20 | 80% (last 20) | Does not open (97%) | 35% | today | 38% | [#419](https://github.com/GameNative/gamenative-compat/issues/419) |
-| 26 | [ ] | Hogwarts Legacy (EPIC) | 16 | 20 | 80% (last 20) | Does not open (85%) | 35% | 5d ago | 20% | [#537](https://github.com/GameNative/gamenative-compat/issues/537) |
-| 27 | [ ] | DOOM 3: BFG Edition (STEAM) | 15 | 20 | 75% (last 20) | Does not open (71%) | 59% | today | 56% | [#55](https://github.com/GameNative/gamenative-compat/issues/55) |
-| 28 | [ ] | skate. (STEAM) | 20 | 20 | 100% (last 20) | Does not open (84%) | 3% | 2d ago | 0% | [#7](https://github.com/GameNative/gamenative-compat/issues/7) |
-| 29 | [ ] | Dead Space 2 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (69%) | 31% | today | 37% | [#34](https://github.com/GameNative/gamenative-compat/issues/34) |
-| 30 | [ ] | Saints Row 2 (GOG) | 16 | 20 | 80% (last 20) | Does not open (89%) | 37% | 5d ago | 45% | [#58](https://github.com/GameNative/gamenative-compat/issues/58) |
-| 31 | [ ] | Breath of Fire IV (STEAM) | 19 | 20 | 95% (last 20) | Does not open (76%) | 14% | today | 16% | [#203](https://github.com/GameNative/gamenative-compat/issues/203) |
-| 32 | [ ] | Borderlands 2 (EPIC) | 14 | 20 | 70% (last 20) | Does not open (75%) | 54% | 1d ago | 61% | [#460](https://github.com/GameNative/gamenative-compat/issues/460) |
-| 33 | [ ] | Path of Exile (STEAM) | 17 | 20 | 85% (last 20) | Does not open (82%) | 28% | 1d ago | 16% | [#59](https://github.com/GameNative/gamenative-compat/issues/59) |
-| 34 | [ ] | Scott Pilgrim vs The World (STEAM) | 13 | 16 | 81% (since fix) | Does not open (63%) | 46% | 4d ago | 47% | [#109](https://github.com/GameNative/gamenative-compat/issues/109) |
-| 35 | [ ] | Dust: An Elysian Tail (STEAM) | 19 | 20 | 95% (last 20) | Does not open (83%) | 28% | today | 27% | [#28](https://github.com/GameNative/gamenative-compat/issues/28) |
-| 36 | [ ] | CARRION (GOG) | 20 | 20 | 100% (last 20) | Does not open (88%) | 0% | today | n/a | [#213](https://github.com/GameNative/gamenative-compat/issues/213) |
-| 37 | [ ] | Metro: Last Light Redux (STEAM) | 15 | 20 | 75% (last 20) | Does not open (94%) | 46% | 2d ago | 43% | [#473](https://github.com/GameNative/gamenative-compat/issues/473) |
-| 38 | [ ] | Rayman Legends (STEAM) | 9 | 10 | 90% (since fix) | Does not open (95%) | 23% | 3d ago | 25% | [#201](https://github.com/GameNative/gamenative-compat/issues/201) |
-| 39 | [ ] | ScourgeBringer (STEAM) | 19 | 20 | 95% (last 20) | Does not open (88%) | 11% | 3d ago | 15% | [#141](https://github.com/GameNative/gamenative-compat/issues/141) |
-| 40 | [ ] | Driver: Parallel Lines (STEAM) | 19 | 20 | 95% (last 20) | Does not open (70%) | 30% | 10d ago | n/a | [#522](https://github.com/GameNative/gamenative-compat/issues/522) |
-| 41 | [ ] | Warhammer 40,000: Space Marine - Anniversary Edition (STEAM) | 19 | 20 | 95% (last 20) | Does not open (86%) | 19% | 16d ago | 13% | [#37](https://github.com/GameNative/gamenative-compat/issues/37) |
-| 42 | [ ] | Teenage Mutant Ninja Turtles: Shredder's Revenge (EPIC) | 18 | 20 | 90% (last 20) | Does not open (100%) | 47% | 1d ago | 40% | [#551](https://github.com/GameNative/gamenative-compat/issues/551) |
-| 43 | [ ] | BioShock Remastered (EPIC) | 14 | 20 | 70% (last 20) | Does not open (76%) | 56% | 14d ago | 25% (drop) | [#547](https://github.com/GameNative/gamenative-compat/issues/547) |
-| 44 | [ ] | Dead Island 2 (EPIC) | 16 | 20 | 80% (last 20) | Does not open (95%) | 57% | 8d ago | 31% (drop) | [#552](https://github.com/GameNative/gamenative-compat/issues/552) |
-| 45 | [ ] | Metro 2033 Redux (EPIC) | 16 | 20 | 80% (last 20) | Does not open (74%) | 29% | today | 28% | [#561](https://github.com/GameNative/gamenative-compat/issues/561) |
-| 46 | [ ] | Kenshi (STEAM) | 20 | 20 | 100% (last 20) | Does not open (89%) | 24% | 3d ago | 13% | [#452](https://github.com/GameNative/gamenative-compat/issues/452) |
-| 47 | [ ] | Super Meat Boy Forever (EPIC) | 15 | 20 | 75% (last 20) | Does not open (94%) | 46% | 4d ago | 26% (drop) | [#589](https://github.com/GameNative/gamenative-compat/issues/589) |
-| 48 | [ ] | CPM 2 (STEAM) | 15 | 20 | 75% (last 20) | Does not open (86%) | 18% | 13d ago | 23% | [#243](https://github.com/GameNative/gamenative-compat/issues/243) |
-| 49 | [ ] | Slow Roads (STEAM) | 15 | 20 | 75% (last 20) | Does not open (36%) | 57% | today | n/a | [#582](https://github.com/GameNative/gamenative-compat/issues/582) |
-| 50 | [ ] | Blood West (EPIC) | 15 | 20 | 75% (last 20) | Does not open (75%) | 50% | 1d ago | 40% | [#590](https://github.com/GameNative/gamenative-compat/issues/590) |
-| 51 | [ ] | Need for Speed™ Heat  (STEAM) | 9 | 10 | 90% (since fix) | Does not open (79%) | 15% | today | 17% | [#49](https://github.com/GameNative/gamenative-compat/issues/49) |
-| 52 | [ ] | Tales of Berseria (STEAM) | 20 | 20 | 100% (last 20) | Does not open (79%) | 0% | 9d ago | n/a | [#123](https://github.com/GameNative/gamenative-compat/issues/123) |
-| 53 | [ ] | Deadly Premonition: The Director's Cut (STEAM) | 19 | 20 | 95% (last 20) | Does not open (72%) | 0% | today | n/a | [#520](https://github.com/GameNative/gamenative-compat/issues/520) |
-| 54 | [ ] | Enshrouded (STEAM) | 16 | 20 | 80% (last 20) | Does not open (84%) | 0% | 39d ago | n/a | [#129](https://github.com/GameNative/gamenative-compat/issues/129) |
-| 55 | [ ] | Gorilla Tag (STEAM) | 14 | 20 | 70% (last 20) | Does not open (65%) | 10% | 2d ago | 8% | [#442](https://github.com/GameNative/gamenative-compat/issues/442) |
-| 56 | [ ] | VALORANT (EPIC) | 15 | 20 | 75% (last 20) | Does not open (95%) | 38% | 2d ago | 32% | [#527](https://github.com/GameNative/gamenative-compat/issues/527) |
-| 57 | [ ] | Red Dead Redemption (STEAM) | 19 | 20 | 95% (last 20) | Does not open (94%) | 22% | 7d ago | 25% | [#516](https://github.com/GameNative/gamenative-compat/issues/516) |
-| 58 | [ ] | Ghost Trick: Phantom Detective (STEAM) | 20 | 20 | 100% (last 20) | No graphics (62%) | 0% | today | 0% | [#72](https://github.com/GameNative/gamenative-compat/issues/72) |
-| 59 | [ ] | Tony Hawk's™ Pro Skater™ 1 + 2 (EPIC) | 19 | 20 | 95% (last 20) | Does not open (79%) | 7% | 7d ago | 8% | [#319](https://github.com/GameNative/gamenative-compat/issues/319) |
-| 60 | [ ] | Beat Saber (STEAM) | 18 | 20 | 90% (last 20) | Does not open (52%) | 58% | 1d ago | 50% | [#136](https://github.com/GameNative/gamenative-compat/issues/136) |
-| 61 | [ ] | My Singing Monsters (STEAM) | 18 | 20 | 90% (last 20) | Does not open (92%) | 54% | today | 55% | [#278](https://github.com/GameNative/gamenative-compat/issues/278) |
-| 62 | [ ] | Call of Duty® (STEAM) | 17 | 20 | 85% (last 20) | Does not open (59%) | 0% | 5d ago | n/a | [#124](https://github.com/GameNative/gamenative-compat/issues/124) |
-| 63 | [ ] | DNF Duel (EPIC) | 17 | 20 | 85% (last 20) | Does not open (75%) | 25% | 1d ago | 17% | [#540](https://github.com/GameNative/gamenative-compat/issues/540) |
-| 64 | [ ] | Metro Last Light Redux (EPIC) | 15 | 20 | 75% (last 20) | Does not open (82%) | 31% | 2d ago | 32% | [#595](https://github.com/GameNative/gamenative-compat/issues/595) |
-| 65 | [ ] | Grand Theft Auto III - The Definitive Edition (STEAM) | 20 | 20 | 100% (last 20) | Does not open (94%) | 15% | today | 20% | [#219](https://github.com/GameNative/gamenative-compat/issues/219) |
-| 66 | [ ] | GRID 2 (STEAM) | 19 | 20 | 95% (last 20) | Does not open (75%) | 17% | 5d ago | n/a | [#25](https://github.com/GameNative/gamenative-compat/issues/25) |
-| 67 | [ ] | Burnout™ Paradise Remastered (STEAM) | 19 | 20 | 95% (last 20) | Does not open (95%) | 17% | 23d ago | 15% | [#35](https://github.com/GameNative/gamenative-compat/issues/35) |
-| 68 | [ ] | The Evil Within (EPIC) | 19 | 20 | 95% (last 20) | Does not open (67%) | 13% | today | n/a | [#568](https://github.com/GameNative/gamenative-compat/issues/568) |
-| 69 | [ ] | HELLDIVERS™ 2 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (95%) | 14% | 1d ago | 11% | [#17](https://github.com/GameNative/gamenative-compat/issues/17) |
-| 70 | [ ] | MECCHA CHAMELEON (STEAM) | 15 | 20 | 75% (last 20) | Does not open (65%) | 47% | 3d ago | 46% | [#31](https://github.com/GameNative/gamenative-compat/issues/31) |
-| 71 | [ ] | Axiom Verge 2 (STEAM) | 18 | 20 | 90% (last 20) | No graphics (58%) | 6% | 10d ago | 9% | [#134](https://github.com/GameNative/gamenative-compat/issues/134) |
-| 72 | [ ] | Heroes of Might and Magic® 3: Complete (GOG) | 16 | 20 | 80% (last 20) | Does not open (79%) | 9% | 6d ago | 0% | [#51](https://github.com/GameNative/gamenative-compat/issues/51) |
-| 73 | [ ] | The Wolf Among Us (STEAM) | 16 | 20 | 80% (last 20) | Does not open (71%) | 13% | 4d ago | 10% | [#60](https://github.com/GameNative/gamenative-compat/issues/60) |
-| 74 | [ ] | Prince of Persia The Lost Crown (STEAM) | 10 | 11 | 91% (since fix) | Does not open (92%) | 16% | 13d ago | 7% | [#114](https://github.com/GameNative/gamenative-compat/issues/114) |
-| 75 | [ ] | Marvel Rivals (STEAM) | 18 | 20 | 90% (last 20) | Does not open (80%) | 0% | 2d ago | 0% | [#47](https://github.com/GameNative/gamenative-compat/issues/47) |
-| 76 | [ ] | TEKKEN 8 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (75%) | 47% | 2d ago | 36% | [#306](https://github.com/GameNative/gamenative-compat/issues/306) |
-| 77 | [ ] | Tom Clancy's Rainbow Six Siege (STEAM) | 17 | 20 | 85% (last 20) | Does not open (87%) | 0% | 4d ago | 0% | [#366](https://github.com/GameNative/gamenative-compat/issues/366) |
-| 78 | [ ] | Deus Ex: Game of the Year Edition (STEAM) | 16 | 20 | 80% (last 20) | Does not open (89%) | 10% | 3d ago | 0% | [#76](https://github.com/GameNative/gamenative-compat/issues/76) |
-| 79 | [ ] | SteamVR (STEAM) | 16 | 20 | 80% (last 20) | Does not open (79%) | 0% | today | n/a | [#528](https://github.com/GameNative/gamenative-compat/issues/528) |
-| 80 | [ ] | Hitman: Absolution (STEAM) | 15 | 20 | 75% (last 20) | Does not open (86%) | 38% | 9d ago | 43% | [#105](https://github.com/GameNative/gamenative-compat/issues/105) |
-| 81 | [ ] | Spore (STEAM) | 14 | 20 | 70% (last 20) | Does not open (57%) | 33% | 16d ago | n/a | [#75](https://github.com/GameNative/gamenative-compat/issues/75) |
-| 82 | [ ] | Gothic II: Gold Classic (STEAM) | 14 | 20 | 70% (last 20) | Does not open (55%) | 50% | 2d ago | 47% | [#518](https://github.com/GameNative/gamenative-compat/issues/518) |
-| 83 | [ ] | Maneater (STEAM) | 14 | 20 | 70% (last 20) | Does not open (78%) | 45% | 2d ago | 38% | [#534](https://github.com/GameNative/gamenative-compat/issues/534) |
+| 1 | [ ] | Grand Theft Auto IV: The Complete Edition (STEAM) | 432 | 552 | 78% (since fix) | Does not open (88%) | 54% | today | 53% | [#524](https://github.com/GameNative/gamenative-compat/issues/524) |
+| 2 | [ ] | Silver Palace (EPIC) | 66 | 69 | 96% (14d) | Does not open (91%) | 24% | today | 21% | [#581](https://github.com/GameNative/gamenative-compat/issues/581) |
+| 3 | [ ] | BioShock (STEAM) | 61 | 79 | 77% (14d) | Does not open (56%) | 46% | 5d ago | 42% | [#583](https://github.com/GameNative/gamenative-compat/issues/583) |
+| 4 | [ ] | RimWorld (STEAM) | 61 | 61 | 100% (14d) | Does not open (76%) | 25% | today | 21% | [#576](https://github.com/GameNative/gamenative-compat/issues/576) |
+| 5 | [ ] | Path of Exile 2 (STEAM) | 40 | 54 | 74% (14d) | Does not open (71%) | 58% | today | 58% | [#199](https://github.com/GameNative/gamenative-compat/issues/199) |
+| 6 | [ ] | ELDEN RING (STEAM) | 58 | 63 | 92% (since fix) | Does not open (87%) | 51% | today | 54% | [#575](https://github.com/GameNative/gamenative-compat/issues/575) |
+| 7 | [ ] | The Witcher: Enhanced Edition (GOG) | 31 | 31 | 100% (14d) | Does not open (75%) | 11% | today | 14% | [#23](https://github.com/GameNative/gamenative-compat/issues/23) |
+| 8 | [ ] | Apollo Justice: Ace Attorney Trilogy (STEAM) | 26 | 33 | 79% (14d) | Does not open (85%) | 54% | today | 51% | [#457](https://github.com/GameNative/gamenative-compat/issues/457) |
+| 9 | [ ] | Dead by Daylight (STEAM) | 40 | 53 | 75% (since fix) | Does not open (85%) | 51% | today | 53% | [#92](https://github.com/GameNative/gamenative-compat/issues/92) |
+| 10 | [ ] | Dungeon Clawler (EPIC) | 25 | 31 | 81% (14d) | Does not open (95%) | 36% | today | 32% | [#596](https://github.com/GameNative/gamenative-compat/issues/596) |
+| 11 | [x] 2026-10-18 | Project Zomboid (STEAM) | 112 | 135 | 83% (since fix) | Does not open (71%) | 31% | today | 33% | [#1](https://github.com/GameNative/gamenative-compat/issues/1) |
+| 12 | [ ] | Bloons TD 6 (EPIC) | 21 | 25 | 84% (14d) | Does not open (89%) | 36% | today | 32% | [#525](https://github.com/GameNative/gamenative-compat/issues/525) |
+| 13 | [ ] | VRChat (STEAM) | 25 | 30 | 83% (since fix) | Does not open (82%) | 25% | today | 26% | [#562](https://github.com/GameNative/gamenative-compat/issues/562) |
+| 14 | [ ] | Order of the Sinking Star (STEAM) | 18 | 20 | 90% (last 20) | Does not open (72%) | 57% | 2d ago | 55% | [#508](https://github.com/GameNative/gamenative-compat/issues/508) |
+| 15 | [ ] | Bloodstained: Ritual of the Night (EPIC) | 14 | 20 | 70% (14d) | Does not open (74%) | 52% | 2d ago | 41% | [#564](https://github.com/GameNative/gamenative-compat/issues/564) |
+| 16 | [ ] | ARMORED CORE™ VI FIRES OF RUBICON™ (STEAM) | 22 | 30 | 73% (since fix) | Controller issues (53%) | 54% | today | 55% | [#578](https://github.com/GameNative/gamenative-compat/issues/578) |
+| 17 | [ ] | Phasmophobia (STEAM) | 18 | 20 | 90% (last 20) | Does not open (82%) | 39% | today | 36% | [#573](https://github.com/GameNative/gamenative-compat/issues/573) |
+| 18 | [ ] | Bread and Fred (EPIC) | 15 | 20 | 75% (last 20) | Does not open (62%) | 56% | today | 39% | [#597](https://github.com/GameNative/gamenative-compat/issues/597) |
+| 19 | [ ] | [REDACTED] (EPIC) | 18 | 20 | 90% (last 20) | Does not open (65%) | 34% | 1d ago | 23% | [#584](https://github.com/GameNative/gamenative-compat/issues/584) |
+| 20 | [ ] | Saints Row 2 (STEAM) | 17 | 20 | 85% (last 20) | Does not open (98%) | 34% | today | 37% | [#419](https://github.com/GameNative/gamenative-compat/issues/419) |
+| 21 | [ ] | Forza Horizon 4 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (75%) | 49% | today | 46% | [#514](https://github.com/GameNative/gamenative-compat/issues/514) |
+| 22 | [ ] | Hogwarts Legacy (EPIC) | 17 | 20 | 85% (last 20) | Does not open (85%) | 33% | today | 20% | [#537](https://github.com/GameNative/gamenative-compat/issues/537) |
+| 23 | [ ] | Castlevania Anniversary Collection (EPIC) | 16 | 20 | 80% (last 20) | Does not open (74%) | 44% | 2d ago | 30% | [#556](https://github.com/GameNative/gamenative-compat/issues/556) |
+| 24 | [ ] | Super Animal Royale (STEAM) | 16 | 20 | 80% (last 20) | Does not open (87%) | 36% | today | 40% | [#237](https://github.com/GameNative/gamenative-compat/issues/237) |
+| 25 | [ ] | skate. (STEAM) | 20 | 20 | 100% (last 20) | Does not open (85%) | 1% | today | 0% | [#7](https://github.com/GameNative/gamenative-compat/issues/7) |
+| 26 | [ ] | DOOM 3: BFG Edition (STEAM) | 14 | 20 | 70% (last 20) | Does not open (75%) | 59% | today | 57% | [#55](https://github.com/GameNative/gamenative-compat/issues/55) |
+| 27 | [ ] | Dead Space 2 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (69%) | 32% | 1d ago | 37% | [#34](https://github.com/GameNative/gamenative-compat/issues/34) |
+| 28 | [ ] | Saints Row 2 (GOG) | 16 | 20 | 80% (last 20) | Does not open (89%) | 39% | today | 45% | [#58](https://github.com/GameNative/gamenative-compat/issues/58) |
+| 29 | [ ] | Breath of Fire IV (STEAM) | 19 | 20 | 95% (last 20) | Does not open (75%) | 14% | 1d ago | 15% | [#203](https://github.com/GameNative/gamenative-compat/issues/203) |
+| 30 | [ ] | Borderlands 2 (EPIC) | 14 | 20 | 70% (last 20) | Does not open (73%) | 54% | 2d ago | 62% | [#460](https://github.com/GameNative/gamenative-compat/issues/460) |
+| 31 | [ ] | Path of Exile (STEAM) | 17 | 20 | 85% (last 20) | Does not open (82%) | 26% | today | 15% | [#59](https://github.com/GameNative/gamenative-compat/issues/59) |
+| 32 | [ ] | Dust: An Elysian Tail (STEAM) | 16 | 20 | 80% (last 20) | Does not open (86%) | 25% | today | 24% | [#28](https://github.com/GameNative/gamenative-compat/issues/28) |
+| 33 | [ ] | The Evil Within (EPIC) | 20 | 20 | 100% (last 20) | Does not open (74%) | 12% | today | 20% | [#568](https://github.com/GameNative/gamenative-compat/issues/568) |
+| 34 | [ ] | Scott Pilgrim vs The World (STEAM) | 13 | 16 | 81% (since fix) | Does not open (63%) | 44% | 5d ago | 45% | [#109](https://github.com/GameNative/gamenative-compat/issues/109) |
+| 35 | [ ] | CARRION (GOG) | 20 | 20 | 100% (last 20) | Does not open (88%) | 0% | 1d ago | n/a | [#213](https://github.com/GameNative/gamenative-compat/issues/213) |
+| 36 | [ ] | ScourgeBringer (STEAM) | 19 | 20 | 95% (last 20) | Does not open (88%) | 11% | today | 15% | [#141](https://github.com/GameNative/gamenative-compat/issues/141) |
+| 37 | [ ] | Metro: Last Light Redux (STEAM) | 15 | 20 | 75% (last 20) | Does not open (94%) | 45% | 3d ago | 42% | [#473](https://github.com/GameNative/gamenative-compat/issues/473) |
+| 38 | [ ] | Rayman Legends (STEAM) | 9 | 10 | 90% (since fix) | Does not open (94%) | 23% | 4d ago | 23% | [#201](https://github.com/GameNative/gamenative-compat/issues/201) |
+| 39 | [ ] | Driver: Parallel Lines (STEAM) | 19 | 20 | 95% (last 20) | Does not open (70%) | 30% | 11d ago | n/a | [#522](https://github.com/GameNative/gamenative-compat/issues/522) |
+| 40 | [ ] | Warhammer 40,000: Space Marine - Anniversary Edition (STEAM) | 19 | 20 | 95% (last 20) | Does not open (86%) | 17% | 17d ago | 11% | [#37](https://github.com/GameNative/gamenative-compat/issues/37) |
+| 41 | [ ] | Teenage Mutant Ninja Turtles: Shredder's Revenge (EPIC) | 18 | 20 | 90% (last 20) | Does not open (100%) | 50% | 2d ago | 40% | [#551](https://github.com/GameNative/gamenative-compat/issues/551) |
+| 42 | [ ] | BioShock Remastered (EPIC) | 14 | 20 | 70% (last 20) | Does not open (78%) | 57% | 15d ago | 25% (drop) | [#547](https://github.com/GameNative/gamenative-compat/issues/547) |
+| 43 | [ ] | Dead Island 2 (EPIC) | 16 | 20 | 80% (last 20) | Does not open (95%) | 55% | 9d ago | 29% (drop) | [#552](https://github.com/GameNative/gamenative-compat/issues/552) |
+| 44 | [ ] | Metro 2033 Redux (EPIC) | 16 | 20 | 80% (last 20) | Does not open (74%) | 26% | 1d ago | 28% | [#561](https://github.com/GameNative/gamenative-compat/issues/561) |
+| 45 | [ ] | Super Meat Boy Forever (EPIC) | 16 | 20 | 80% (last 20) | Does not open (94%) | 43% | today | 23% (drop) | [#589](https://github.com/GameNative/gamenative-compat/issues/589) |
+| 46 | [ ] | DAEMON X MACHINA (EPIC) | 16 | 20 | 80% (last 20) | Does not open (93%) | 59% | today | 57% |  |
+| 47 | [ ] | Kenshi (STEAM) | 20 | 20 | 100% (last 20) | Does not open (89%) | 22% | today | 12% | [#452](https://github.com/GameNative/gamenative-compat/issues/452) |
+| 48 | [ ] | CPM 2 (STEAM) | 15 | 20 | 75% (last 20) | Does not open (86%) | 18% | 14d ago | 21% | [#243](https://github.com/GameNative/gamenative-compat/issues/243) |
+| 49 | [ ] | Blood West (EPIC) | 15 | 20 | 75% (last 20) | Does not open (75%) | 47% | 2d ago | 40% | [#590](https://github.com/GameNative/gamenative-compat/issues/590) |
+| 50 | [ ] | Need for Speed™ Heat  (STEAM) | 9 | 10 | 90% (since fix) | Does not open (79%) | 14% | 1d ago | 17% | [#49](https://github.com/GameNative/gamenative-compat/issues/49) |
+| 51 | [ ] | Deadly Premonition: The Director's Cut (STEAM) | 19 | 20 | 95% (last 20) | Does not open (72%) | 0% | 1d ago | n/a | [#520](https://github.com/GameNative/gamenative-compat/issues/520) |
+| 52 | [ ] | Gorilla Tag (STEAM) | 14 | 20 | 70% (last 20) | Does not open (64%) | 9% | 3d ago | 9% | [#442](https://github.com/GameNative/gamenative-compat/issues/442) |
+| 53 | [ ] | Tales of Berseria (STEAM) | 20 | 20 | 100% (last 20) | Does not open (79%) | 0% | 10d ago | n/a | [#123](https://github.com/GameNative/gamenative-compat/issues/123) |
+| 54 | [ ] | Metro Last Light Redux (EPIC) | 16 | 20 | 80% (last 20) | Does not open (80%) | 32% | today | 33% | [#595](https://github.com/GameNative/gamenative-compat/issues/595) |
+| 55 | [ ] | Enshrouded (STEAM) | 16 | 20 | 80% (last 20) | Does not open (84%) | 0% | 40d ago | n/a | [#129](https://github.com/GameNative/gamenative-compat/issues/129) |
+| 56 | [ ] | Red Dead Redemption (STEAM) | 19 | 20 | 95% (last 20) | Does not open (94%) | 22% | 8d ago | 24% | [#516](https://github.com/GameNative/gamenative-compat/issues/516) |
+| 57 | [ ] | VALORANT (EPIC) | 15 | 20 | 75% (last 20) | Does not open (95%) | 42% | 3d ago | 35% | [#527](https://github.com/GameNative/gamenative-compat/issues/527) |
+| 58 | [ ] | Ghost Trick: Phantom Detective (STEAM) | 20 | 20 | 100% (last 20) | No graphics (62%) | 0% | 1d ago | 0% | [#72](https://github.com/GameNative/gamenative-compat/issues/72) |
+| 59 | [ ] | Tony Hawk's™ Pro Skater™ 1 + 2 (EPIC) | 19 | 20 | 95% (last 20) | Does not open (79%) | 7% | 8d ago | 8% | [#319](https://github.com/GameNative/gamenative-compat/issues/319) |
+| 60 | [ ] | Call of Duty® (STEAM) | 17 | 20 | 85% (last 20) | Does not open (59%) | 0% | 6d ago | n/a | [#124](https://github.com/GameNative/gamenative-compat/issues/124) |
+| 61 | [ ] | DNF Duel (EPIC) | 17 | 20 | 85% (last 20) | Does not open (79%) | 26% | 2d ago | 20% | [#540](https://github.com/GameNative/gamenative-compat/issues/540) |
+| 62 | [ ] | Grand Theft Auto III - The Definitive Edition (STEAM) | 20 | 20 | 100% (last 20) | Does not open (94%) | 15% | 1d ago | 20% | [#219](https://github.com/GameNative/gamenative-compat/issues/219) |
+| 63 | [ ] | Burnout™ Paradise Remastered (STEAM) | 19 | 20 | 95% (last 20) | Does not open (94%) | 17% | 24d ago | 21% | [#35](https://github.com/GameNative/gamenative-compat/issues/35) |
+| 64 | [ ] | HELLDIVERS™ 2 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (95%) | 14% | 2d ago | 10% | [#17](https://github.com/GameNative/gamenative-compat/issues/17) |
+| 65 | [ ] | My Singing Monsters (STEAM) | 18 | 20 | 90% (last 20) | Does not open (92%) | 57% | 1d ago | 58% | [#278](https://github.com/GameNative/gamenative-compat/issues/278) |
+| 66 | [ ] | MECCHA CHAMELEON (STEAM) | 15 | 20 | 75% (last 20) | Does not open (70%) | 49% | today | 46% | [#31](https://github.com/GameNative/gamenative-compat/issues/31) |
+| 67 | [ ] | Sid Meier's Civilization VI (EPIC) | 15 | 20 | 75% (last 20) | Does not open (81%) | 38% | today | 9% (drop) |  |
+| 68 | [ ] | GRID 2 (STEAM) | 19 | 20 | 95% (last 20) | Does not open (75%) | 23% | 6d ago | 30% | [#25](https://github.com/GameNative/gamenative-compat/issues/25) |
+| 69 | [ ] | Axiom Verge 2 (STEAM) | 18 | 20 | 90% (last 20) | No graphics (58%) | 6% | 11d ago | 9% | [#134](https://github.com/GameNative/gamenative-compat/issues/134) |
+| 70 | [ ] | Jurassic World Evolution 2 (EPIC) | 18 | 20 | 90% (last 20) | Does not open (78%) | 40% | today | 28% | [#598](https://github.com/GameNative/gamenative-compat/issues/598) |
+| 71 | [ ] | The Wolf Among Us (STEAM) | 16 | 20 | 80% (last 20) | Does not open (71%) | 15% | 5d ago | 10% | [#60](https://github.com/GameNative/gamenative-compat/issues/60) |
+| 72 | [ ] | Prince of Persia The Lost Crown (STEAM) | 11 | 12 | 92% (since fix) | Does not open (92%) | 15% | today | 6% | [#114](https://github.com/GameNative/gamenative-compat/issues/114) |
+| 73 | [ ] | Heroes of Might and Magic® 3: Complete (GOG) | 16 | 20 | 80% (last 20) | Does not open (79%) | 4% | 7d ago | 0% | [#51](https://github.com/GameNative/gamenative-compat/issues/51) |
+| 74 | [ ] | Deus Ex: Game of the Year Edition (STEAM) | 16 | 20 | 80% (last 20) | Does not open (88%) | 18% | 4d ago | 15% | [#76](https://github.com/GameNative/gamenative-compat/issues/76) |
+| 75 | [ ] | SteamVR (STEAM) | 16 | 20 | 80% (last 20) | Does not open (79%) | 0% | 1d ago | n/a | [#528](https://github.com/GameNative/gamenative-compat/issues/528) |
+| 76 | [ ] | Hitman: Absolution (STEAM) | 15 | 20 | 75% (last 20) | Does not open (86%) | 35% | 10d ago | 38% | [#105](https://github.com/GameNative/gamenative-compat/issues/105) |
+| 77 | [ ] | Spore (STEAM) | 14 | 20 | 70% (last 20) | No graphics (63%) | 35% | today | n/a | [#75](https://github.com/GameNative/gamenative-compat/issues/75) |
+| 78 | [ ] | Command & Conquer: Red Alert™ 2 and Yuri’s Revenge™ (STEAM) | 15 | 20 | 75% (last 20) | Does not open (81%) | 18% | 4d ago | n/a | [#93](https://github.com/GameNative/gamenative-compat/issues/93) |
+| 79 | [ ] | Gothic II: Gold Classic (STEAM) | 14 | 20 | 70% (last 20) | Does not open (55%) | 46% | 3d ago | 48% | [#518](https://github.com/GameNative/gamenative-compat/issues/518) |
 
-## Probably does not work (98)
+## Probably does not work (104)
 
 Fewer one-star ratings than the list above, or a thin sample. Needs confirmation on a device before it gets an issue. Tick games off in the [checklist](https://github.com/GameNative/gamenative-compat/issues/431).
 
 | # | | Game | One-star ratings | Ratings | One-star | Top reason | Users rendered | Newest rating | Newest release rendered | Issue |
 |---:|---|---|---:|---:|---:|---|---:|---|---:|---|
-| 1 | [ ] | The Elder Scrolls IV: Oblivion - Game of the Year Edition Deluxe (GOG) | 19 | 28 | 68% (14d) | Does not open (80%) | 48% | 1d ago | 47% | [#493](https://github.com/GameNative/gamenative-compat/issues/493) |
-| 2 | [ ] | Terra Memoria (STEAM) | 20 | 20 | 100% (last 20) | Does not open (100%) | n/a | 14d ago | n/a |  |
-| 3 | [ ] | BioShock (2007) (STEAM) | 14 | 26 | 54% (14d) | Does not open (92%) | 49% | today | 49% |  |
-| 4 | [ ] | BeamNG.drive (STEAM) | 13 | 24 | 54% (14d) | Does not open (78%) | 56% | 2d ago | 53% | [#486](https://github.com/GameNative/gamenative-compat/issues/486) |
-| 5 | [ ] | Hogwarts Legacy (STEAM) | 23 | 45 | 51% (since fix) | Does not open (76%) | 58% | today | 63% | [#500](https://github.com/GameNative/gamenative-compat/issues/500) |
-| 6 | [ ] | Terraforming Titans (STEAM) | 20 | 20 | 100% (last 20) | Graphics glitches (90%) | n/a | 24d ago | n/a |  |
-| 7 | [ ] | DEATH STRANDING DIRECTOR'S CUT (STEAM) | 13 | 20 | 65% (last 20) | Does not open (100%) | 14% | 3d ago | 17% | [#139](https://github.com/GameNative/gamenative-compat/issues/139) |
-| 8 | [ ] | Control (EPIC) | 11 | 20 | 55% (last 20) | Does not open (62%) | 55% | 1d ago | 55% |  |
-| 9 | [ ] | Poker Night 2 (STEAM) | 20 | 20 | 100% (last 20) | Does not open (90%) | n/a | 6d ago | n/a |  |
-| 10 | [ ] | eFootball™ (STEAM) | 12 | 20 | 60% (last 20) | Does not open (68%) | 55% | today | 58% |  |
-| 11 | [ ] | Sifu (EPIC) | 10 | 20 | 50% (last 20) | Does not open (79%) | 59% | today | 46% | [#535](https://github.com/GameNative/gamenative-compat/issues/535) |
-| 12 | [ ] | Stumble Guys (STEAM) | 12 | 20 | 60% (last 20) | Does not open (71%) | 48% | 1d ago | 45% | [#570](https://github.com/GameNative/gamenative-compat/issues/570) |
-| 13 | [ ] | Counter-Strike (STEAM) | 10 | 20 | 50% (last 20) | Does not open (63%) | 48% | today | 51% | [#14](https://github.com/GameNative/gamenative-compat/issues/14) |
-| 14 | [ ] | Plants vs. Zombies: Game of the Year (STEAM) | 21 | 37 | 57% (since fix) | Does not open (79%) | 53% | 2d ago | 46% | [#15](https://github.com/GameNative/gamenative-compat/issues/15) |
-| 15 | [x] 2026-10-18 | Just Cause 2 (STEAM) | 25 | 43 | 58% (since fix) | Does not open (74%) | 49% | today | 59% | [#3](https://github.com/GameNative/gamenative-compat/issues/3) |
-| 16 | [ ] | theHunter Classic (STEAM) | 20 | 20 | 100% (last 20) | No graphics (85%) | n/a | today | n/a | [#480](https://github.com/GameNative/gamenative-compat/issues/480) |
-| 17 | [ ] | KINGDOM HEARTS HD 1.5+2.5 ReMIX (EPIC) | 11 | 20 | 55% (last 20) | Does not open (98%) | 43% | 7d ago | 43% | [#531](https://github.com/GameNative/gamenative-compat/issues/531) |
-| 18 | [ ] | Vampire Survivors (EPIC) | 13 | 20 | 65% (last 20) | Does not open (72%) | 38% | 4d ago | 36% | [#434](https://github.com/GameNative/gamenative-compat/issues/434) |
-| 19 | [ ] | L.A. Noire (STEAM) | 14 | 23 | 61% (since fix) | Does not open (96%) | 45% | 1d ago | 52% | [#446](https://github.com/GameNative/gamenative-compat/issues/446) |
-| 20 | [ ] | Mafia II (Classic) (STEAM) | 13 | 20 | 65% (last 20) | Does not open (76%) | 27% | 1d ago | 26% | [#29](https://github.com/GameNative/gamenative-compat/issues/29) |
-| 21 | [ ] | To The Moon (GOG) | 18 | 20 | 90% (last 20) | Does not open (86%) | n/a | 50d ago | n/a | [#474](https://github.com/GameNative/gamenative-compat/issues/474) |
-| 22 | [ ] | DOOM 64 (EPIC) | 12 | 20 | 60% (last 20) | Does not open (68%) | 46% | 4d ago | 29% |  |
-| 23 | [ ] | Call of Duty: Black Ops II (STEAM) | 13 | 20 | 65% (last 20) | Does not open (87%) | 51% | 3d ago | 49% | [#24](https://github.com/GameNative/gamenative-compat/issues/24) |
-| 24 | [ ] | Owlboy (GOG) | 15 | 20 | 75% (last 20) | Does not open (60%) | n/a | 2d ago | n/a |  |
-| 25 | [ ] | Knightica (EPIC) | 13 | 20 | 65% (last 20) | Does not open (100%) | n/a | 4d ago | n/a |  |
-| 26 | [ ] | Asterigos: Curse of the Stars (STEAM) | 12 | 20 | 60% (last 20) | Graphics glitches (73%) | n/a | 4d ago | n/a |  |
-| 27 | [ ] | Max Payne 3 (STEAM) | 14 | 23 | 61% (since fix) | Does not open (83%) | 45% | 1d ago | 38% | [#98](https://github.com/GameNative/gamenative-compat/issues/98) |
-| 28 | [ ] | Dragon Age™ Inquisition (STEAM) | 10 | 10 | 100% (since fix) | Does not open (94%) | n/a | 4d ago | n/a | [#296](https://github.com/GameNative/gamenative-compat/issues/296) |
-| 29 | [ ] | Fallout (STEAM) | 13 | 20 | 65% (last 20) | Does not open (58%) | 38% | 2d ago | 36% | [#585](https://github.com/GameNative/gamenative-compat/issues/585) |
-| 30 | [ ] | MudRunner (EPIC) | 13 | 20 | 65% (last 20) | Does not open (71%) | 47% | 10d ago | 20% (drop) |  |
-| 31 | [ ] | RoboCop: Rogue City (STEAM) | 20 | 20 | 100% (last 20) | Directx error (48%) | n/a | 32d ago | n/a | [#100](https://github.com/GameNative/gamenative-compat/issues/100) |
-| 32 | [ ] | STAR WARS: Galactic Racer™ (STEAM) | 20 | 20 | 100% (last 20) | Does not open (71%) | n/a | 34d ago | n/a | [#288](https://github.com/GameNative/gamenative-compat/issues/288) |
-| 33 | [ ] | Delver (STEAM) | 12 | 20 | 60% (last 20) | Does not open (88%) | n/a | 2d ago | n/a |  |
-| 34 | [ ] | Prototype (STEAM) | 11 | 20 | 55% (last 20) | Does not open (84%) | 52% | 2d ago | 47% | [#13](https://github.com/GameNative/gamenative-compat/issues/13) |
-| 35 | [ ] | AION 2 (STEAM) | 20 | 20 | 100% (last 20) | Does not open (67%) | n/a | 39d ago | n/a | [#282](https://github.com/GameNative/gamenative-compat/issues/282) |
-| 36 | [ ] | Marie's Adventure (STEAM) | 19 | 20 | 95% (last 20) | Does not open (96%) | n/a | 5d ago | n/a | [#287](https://github.com/GameNative/gamenative-compat/issues/287) |
-| 37 | [ ] | LET IT DIE (STEAM) | 15 | 20 | 75% (last 20) | Does not open (92%) | n/a | 4d ago | n/a | [#566](https://github.com/GameNative/gamenative-compat/issues/566) |
-| 38 | [ ] | Door Kickers 2 (STEAM) | 18 | 20 | 90% (last 20) | No graphics (86%) | n/a | 30d ago | n/a | [#57](https://github.com/GameNative/gamenative-compat/issues/57) |
-| 39 | [ ] | Sol Cesto (EPIC) | 18 | 20 | 90% (last 20) | Does not open (61%) | n/a | today | n/a | [#18](https://github.com/GameNative/gamenative-compat/issues/18) |
-| 40 | [ ] | MOUSE: P.I. For Hire (GOG) | 17 | 20 | 85% (last 20) | Does not open (75%) | n/a | 22d ago | n/a |  |
-| 41 | [ ] | Three Kingdoms : Alias (STEAM) | 20 | 20 | 100% (last 20) | No graphics (97%) | n/a | 57d ago | n/a | [#81](https://github.com/GameNative/gamenative-compat/issues/81) |
-| 42 | [ ] | Mirror's Edge™ Catalyst (STEAM) | 19 | 20 | 95% (last 20) | Does not open (75%) | n/a | 3d ago | n/a | [#454](https://github.com/GameNative/gamenative-compat/issues/454) |
-| 43 | [ ] | LEGO® Worlds (STEAM) | 13 | 20 | 65% (last 20) | Does not open (80%) | 29% | 2d ago | n/a |  |
-| 44 | [ ] | DOOM (2016) (GOG) | 18 | 20 | 90% (last 20) | Does not open (86%) | n/a | 8d ago | n/a | [#80](https://github.com/GameNative/gamenative-compat/issues/80) |
-| 45 | [ ] | SaGa Frontier 2 Remastered (STEAM) | 18 | 20 | 90% (last 20) | Controller issues (100%) | n/a | 26d ago | n/a | [#482](https://github.com/GameNative/gamenative-compat/issues/482) |
-| 46 | [ ] | Mafia: Definitive Edition (GOG) | 17 | 20 | 85% (last 20) | Does not open (89%) | n/a | 7d ago | n/a | [#125](https://github.com/GameNative/gamenative-compat/issues/125) |
-| 47 | [ ] | PAYDAY: The Heist (STEAM) | 15 | 20 | 75% (last 20) | Does not open (81%) | n/a | 3d ago | n/a |  |
-| 48 | [ ] | Singularity™ (GOG) | 17 | 20 | 85% (last 20) | Does not open (93%) | n/a | 6d ago | n/a | [#247](https://github.com/GameNative/gamenative-compat/issues/247) |
-| 49 | [ ] | EA SPORTS FC™ 26 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (75%) | n/a | 21d ago | n/a | [#172](https://github.com/GameNative/gamenative-compat/issues/172) |
-| 50 | [ ] | Diablo® IV (STEAM) | 13 | 22 | 59% (since fix) | Does not open (61%) | 45% | 6d ago | 50% | [#65](https://github.com/GameNative/gamenative-compat/issues/65) |
-| 51 | [ ] | Kathy Rain: Director’s Cut (GOG) | 13 | 20 | 65% (last 20) | No graphics (100%) | n/a | 3d ago | n/a |  |
-| 52 | [ ] | Counter-Strike:Global Offensive (STEAM) | 11 | 20 | 55% (last 20) | Does not open (79%) | 43% | today | 39% |  |
-| 53 | [ ] | Fallout (GOG) | 13 | 20 | 65% (last 20) | Does not open (88%) | 24% | 2d ago | 27% | [#133](https://github.com/GameNative/gamenative-compat/issues/133) |
-| 54 | [ ] | Brutal Legend (GOG) | 16 | 20 | 80% (last 20) | Does not open (88%) | n/a | 27d ago | n/a |  |
-| 55 | [ ] | Halo: Spartan Assault (STEAM) | 16 | 20 | 80% (last 20) | Does not open (77%) | n/a | 14d ago | n/a | [#284](https://github.com/GameNative/gamenative-compat/issues/284) |
-| 56 | [ ] | Blood Omen: Legacy of Kain (GOG) | 15 | 20 | 75% (last 20) | No graphics (64%) | n/a | 8d ago | n/a | [#539](https://github.com/GameNative/gamenative-compat/issues/539) |
-| 57 | [ ] | GOALS (STEAM) | 15 | 20 | 75% (last 20) | Does not open (88%) | n/a | 8d ago | n/a | [#118](https://github.com/GameNative/gamenative-compat/issues/118) |
-| 58 | [ ] | Mass Effect (2007) (STEAM) | 14 | 20 | 70% (last 20) | Does not open (86%) | n/a | 19d ago | n/a | [#165](https://github.com/GameNative/gamenative-compat/issues/165) |
-| 59 | [ ] | CODE VEIN (STEAM) | 13 | 20 | 65% (last 20) | Does not open (72%) | 26% | 1d ago | 32% | [#181](https://github.com/GameNative/gamenative-compat/issues/181) |
-| 60 | [ ] | Happy Wheels (STEAM) | 12 | 20 | 60% (last 20) | No graphics (49%) | 56% | today | 48% | [#498](https://github.com/GameNative/gamenative-compat/issues/498) |
-| 61 | [ ] | Deskrawl: Idle ARPG (STEAM) | 10 | 20 | 50% (last 20) | Does not open (60%) | n/a | 42d ago | n/a | [#506](https://github.com/GameNative/gamenative-compat/issues/506) |
-| 62 | [ ] | Sorry We're Closed (EPIC) | 10 | 20 | 50% (last 20) | Does not open (81%) | 43% | 2d ago | 27% |  |
-| 63 | [ ] | A Plague Tale: Innocence (EPIC) | 13 | 20 | 65% (last 20) | Does not open (70%) | 55% | 1d ago | n/a | [#557](https://github.com/GameNative/gamenative-compat/issues/557) |
-| 64 | [ ] | Five Nights at Freddy's 3 (STEAM) | 13 | 20 | 65% (last 20) | No graphics (50%) | n/a | 24d ago | n/a |  |
-| 65 | [ ] | Katana ZERO (GOG) | 12 | 20 | 60% (last 20) | Does not open (83%) | n/a | 21d ago | n/a |  |
-| 66 | [ ] | Counter-Strike: Condition Zero (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 46% | today | 39% | [#223](https://github.com/GameNative/gamenative-compat/issues/223) |
-| 67 | [ ] | Command & Conquer: Red Alert™ 2 and Yuri’s Revenge™ (STEAM) | 15 | 20 | 75% (last 20) | Does not open (82%) | n/a | 3d ago | n/a | [#93](https://github.com/GameNative/gamenative-compat/issues/93) |
-| 68 | [ ] | Transformers: Fall of Cybertron (STEAM) | 13 | 20 | 65% (last 20) | Does not open (56%) | n/a | 16d ago | n/a | [#304](https://github.com/GameNative/gamenative-compat/issues/304) |
-| 69 | [ ] | Insaniquarium! Deluxe (STEAM) | 13 | 20 | 65% (last 20) | Does not open (92%) | 22% | 2d ago | 20% | [#189](https://github.com/GameNative/gamenative-compat/issues/189) |
-| 70 | [ ] | One-armed robber (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (74%) | 57% | 11d ago | 52% |  |
-| 71 | [ ] | The Elder Scrolls III: Morrowind GOTY Edition (GOG) | 10 | 20 | 50% (last 20) | Does not open (50%) | 42% | 6d ago | 43% |  |
-| 72 | [ ] | BAJA: Edge of Control HD (STEAM) | 13 | 20 | 65% (last 20) | Does not open (100%) | n/a | 16d ago | n/a | [#333](https://github.com/GameNative/gamenative-compat/issues/333) |
-| 73 | [ ] | Tyr (STEAM) | 13 | 20 | 65% (last 20) | Does not open (30%) | n/a | 5d ago | n/a | [#396](https://github.com/GameNative/gamenative-compat/issues/396) |
-| 74 | [ ] | Heroes of Might & Magic III - HD Edition (STEAM) | 11 | 20 | 55% (last 20) | Does not open (94%) | 58% | 2d ago | 75% | [#86](https://github.com/GameNative/gamenative-compat/issues/86) |
-| 75 | [ ] | Overwatch® (STEAM) | 10 | 15 | 67% (since fix) | Does not open (68%) | 50% | 5d ago | 50% | [#74](https://github.com/GameNative/gamenative-compat/issues/74) |
-| 76 | [ ] | DOOM 3 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (69%) | n/a | 15d ago | n/a | [#78](https://github.com/GameNative/gamenative-compat/issues/78) |
-| 77 | [ ] | Blossom Tales: The Sleeping King (STEAM) | 13 | 20 | 65% (last 20) | Does not open (93%) | n/a | 3d ago | n/a | [#119](https://github.com/GameNative/gamenative-compat/issues/119) |
-| 78 | [ ] | Songs of Conquest (EPIC) | 13 | 20 | 65% (last 20) | Does not open (67%) | n/a | 13d ago | n/a |  |
-| 79 | [ ] | Dungeons & Dragons: Chronicles of Mystara (STEAM) | 13 | 20 | 65% (last 20) | Does not open (67%) | n/a | 4d ago | n/a | [#71](https://github.com/GameNative/gamenative-compat/issues/71) |
-| 80 | [ ] | Hitman 2: Silent Assassin (STEAM) | 13 | 20 | 65% (last 20) | Does not open (60%) | 50% | 4d ago | 62% | [#275](https://github.com/GameNative/gamenative-compat/issues/275) |
-| 81 | [ ] | My Summer Car (STEAM) | 11 | 20 | 55% (last 20) | Does not open (58%) | 59% | 12d ago | 62% |  |
-| 82 | [ ] | FINAL FANTASY VII (2013) (STEAM) | 12 | 20 | 60% (last 20) | Does not open (67%) | 53% | 1d ago | 69% | [#102](https://github.com/GameNative/gamenative-compat/issues/102) |
-| 83 | [ ] | Look Outside (GOG) | 12 | 20 | 60% (last 20) | Does not open (100%) | n/a | 9d ago | n/a |  |
-| 84 | [ ] | Gloomwood (STEAM) | 12 | 20 | 60% (last 20) | No graphics (64%) | 57% | today | n/a |  |
-| 85 | [ ] | MEGA MAN X DiVE Offline (STEAM) | 12 | 20 | 60% (last 20) | Does not open (67%) | 49% | 3d ago | 48% |  |
-| 86 | [ ] | FINAL FANTASY VII REMAKE INTERGRADE (EPIC) | 12 | 20 | 60% (last 20) | Does not open (100%) | n/a | 14d ago | n/a |  |
-| 87 | [ ] | Grim Dawn (GOG) | 11 | 20 | 55% (last 20) | No graphics (59%) | n/a | 1d ago | n/a | [#147](https://github.com/GameNative/gamenative-compat/issues/147) |
-| 88 | [ ] | Tower and Sword of Succubus (STEAM) | 11 | 20 | 55% (last 20) | No graphics (75%) | n/a | today | n/a |  |
-| 89 | [ ] | Eastern Exorcist (EPIC) | 11 | 20 | 55% (last 20) | Does not open (44%) | n/a | 4d ago | n/a |  |
-| 90 | [ ] | Donut Dodo (STEAM) | 11 | 20 | 55% (last 20) | Does not open (80%) | n/a | today | n/a |  |
-| 91 | [ ] | Lucid Blocks (STEAM) | 11 | 20 | 55% (last 20) | Does not open (91%) | 31% | 16d ago | 18% |  |
-| 92 | [ ] | Football Manager 2024 (EPIC) | 11 | 20 | 55% (last 20) | Does not open (91%) | 37% | 1d ago | 32% |  |
-| 93 | [ ] | HIROTONFA’s American Revolution Smuggler (STEAM) | 11 | 20 | 55% (last 20) | No graphics (90%) | n/a | today | n/a |  |
-| 94 | [ ] | Absolum Demo (STEAM) | 11 | 20 | 55% (last 20) | Does not open (90%) | n/a | 4d ago | n/a |  |
-| 95 | [ ] | Sid Meier's Civilization III: Complete (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 59% | 1d ago | n/a |  |
-| 96 | [ ] | AKIBA'S TRIP: Undead & Undressed (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | n/a | 14d ago | n/a |  |
-| 97 | [ ] | Barotrauma (STEAM) | 11 | 20 | 55% (last 20) | Does not open (100%) | 45% | 1d ago | 50% | [#146](https://github.com/GameNative/gamenative-compat/issues/146) |
-| 98 | [ ] | Antichamber (STEAM) | 10 | 20 | 50% (last 20) | Does not open (33%) | n/a | today | n/a |  |
+| 1 | [ ] | The Elder Scrolls IV: Oblivion - Game of the Year Edition Deluxe (GOG) | 19 | 28 | 68% (14d) | Does not open (80%) | 48% | today | 45% | [#493](https://github.com/GameNative/gamenative-compat/issues/493) |
+| 2 | [ ] | Terra Memoria (STEAM) | 19 | 20 | 95% (last 20) | Does not open (100%) | n/a | today | n/a |  |
+| 3 | [ ] | BioShock (2007) (STEAM) | 15 | 28 | 54% (14d) | Does not open (93%) | 53% | today | 53% |  |
+| 4 | [ ] | Hogwarts Legacy (STEAM) | 23 | 45 | 51% (since fix) | Does not open (76%) | 58% | 1d ago | 61% | [#500](https://github.com/GameNative/gamenative-compat/issues/500) |
+| 5 | [ ] | Control (EPIC) | 13 | 20 | 65% (last 20) | Does not open (55%) | 55% | today | 54% |  |
+| 6 | [ ] | Terraforming Titans (STEAM) | 20 | 20 | 100% (last 20) | Graphics glitches (90%) | n/a | 25d ago | n/a |  |
+| 7 | [ ] | BeamNG.drive (STEAM) | 11 | 20 | 55% (last 20) | Does not open (78%) | 56% | 3d ago | 53% | [#486](https://github.com/GameNative/gamenative-compat/issues/486) |
+| 8 | [ ] | Mega Man Battle Network Legacy Collection Vol. 1 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (84%) | 59% | today | 51% | [#496](https://github.com/GameNative/gamenative-compat/issues/496) |
+| 9 | [ ] | DEATH STRANDING DIRECTOR'S CUT (STEAM) | 13 | 20 | 65% (last 20) | Does not open (100%) | 12% | 4d ago | 14% | [#139](https://github.com/GameNative/gamenative-compat/issues/139) |
+| 10 | [ ] | eFootball™ (STEAM) | 12 | 20 | 60% (last 20) | Does not open (74%) | 52% | today | 56% |  |
+| 11 | [ ] | Sifu (EPIC) | 12 | 20 | 60% (last 20) | Does not open (79%) | 57% | today | 46% | [#535](https://github.com/GameNative/gamenative-compat/issues/535) |
+| 12 | [ ] | Hello Kitty Island Adventure (STEAM) | 10 | 20 | 50% (last 20) | Does not open (81%) | 59% | today | 61% |  |
+| 13 | [ ] | DRAGON QUEST MONSTERS: The Withered World (STEAM) | 13 | 20 | 65% (last 20) | Does not open (52%) | 51% | today | 66% | [#574](https://github.com/GameNative/gamenative-compat/issues/574) |
+| 14 | [ ] | Poker Night 2 (STEAM) | 20 | 20 | 100% (last 20) | Does not open (90%) | n/a | 7d ago | n/a |  |
+| 15 | [ ] | Stumble Guys (STEAM) | 12 | 20 | 60% (last 20) | Does not open (71%) | 48% | 2d ago | 47% | [#570](https://github.com/GameNative/gamenative-compat/issues/570) |
+| 16 | [ ] | Plants vs. Zombies: Game of the Year (STEAM) | 22 | 38 | 58% (since fix) | Does not open (77%) | 48% | today | 44% | [#15](https://github.com/GameNative/gamenative-compat/issues/15) |
+| 17 | [ ] | Counter-Strike (STEAM) | 10 | 20 | 50% (last 20) | Does not open (61%) | 49% | 1d ago | 52% | [#14](https://github.com/GameNative/gamenative-compat/issues/14) |
+| 18 | [ ] | L.A. Noire (STEAM) | 16 | 25 | 64% (since fix) | Does not open (92%) | 47% | today | 55% | [#446](https://github.com/GameNative/gamenative-compat/issues/446) |
+| 19 | [ ] | theHunter Classic (STEAM) | 20 | 20 | 100% (last 20) | No graphics (85%) | n/a | 1d ago | n/a | [#480](https://github.com/GameNative/gamenative-compat/issues/480) |
+| 20 | [ ] | Cyberpunk 2077 (GOG) | 11 | 20 | 55% (last 20) | Does not open (60%) | 57% | today | 53% | [#505](https://github.com/GameNative/gamenative-compat/issues/505) |
+| 21 | [ ] | KINGDOM HEARTS HD 1.5+2.5 ReMIX (EPIC) | 11 | 20 | 55% (last 20) | Does not open (98%) | 45% | 8d ago | 45% | [#531](https://github.com/GameNative/gamenative-compat/issues/531) |
+| 22 | [ ] | Vampire Survivors (EPIC) | 13 | 20 | 65% (last 20) | Does not open (72%) | 43% | 5d ago | 41% | [#434](https://github.com/GameNative/gamenative-compat/issues/434) |
+| 23 | [ ] | To The Moon (GOG) | 18 | 20 | 90% (last 20) | Does not open (86%) | n/a | 51d ago | n/a | [#474](https://github.com/GameNative/gamenative-compat/issues/474) |
+| 24 | [ ] | DOOM 64 (EPIC) | 12 | 20 | 60% (last 20) | Does not open (68%) | 46% | 5d ago | 31% |  |
+| 25 | [ ] | Call of Duty: Black Ops II (STEAM) | 13 | 20 | 65% (last 20) | Does not open (88%) | 49% | 4d ago | 46% | [#24](https://github.com/GameNative/gamenative-compat/issues/24) |
+| 26 | [ ] | Max Payne 3 (STEAM) | 15 | 24 | 63% (since fix) | Does not open (84%) | 39% | today | 37% | [#98](https://github.com/GameNative/gamenative-compat/issues/98) |
+| 27 | [ ] | Owlboy (GOG) | 15 | 20 | 75% (last 20) | Does not open (60%) | n/a | 3d ago | n/a |  |
+| 28 | [ ] | Knightica (EPIC) | 13 | 20 | 65% (last 20) | Does not open (100%) | n/a | 5d ago | n/a |  |
+| 29 | [ ] | Mafia II (Classic) (STEAM) | 12 | 20 | 60% (last 20) | Does not open (75%) | 23% | today | 23% | [#29](https://github.com/GameNative/gamenative-compat/issues/29) |
+| 30 | [ ] | South Park The Fractured But Whole (STEAM) | 9 | 13 | 69% (since fix) | Does not open (89%) | 32% | today | 30% | [#101](https://github.com/GameNative/gamenative-compat/issues/101) |
+| 31 | [ ] | Asterigos: Curse of the Stars (STEAM) | 12 | 20 | 60% (last 20) | Graphics glitches (73%) | n/a | 5d ago | n/a |  |
+| 32 | [ ] | Fallout (STEAM) | 13 | 20 | 65% (last 20) | Does not open (58%) | 37% | 3d ago | 38% | [#585](https://github.com/GameNative/gamenative-compat/issues/585) |
+| 33 | [ ] | Dragon Age™ Inquisition (STEAM) | 10 | 10 | 100% (since fix) | Does not open (94%) | n/a | 5d ago | n/a | [#296](https://github.com/GameNative/gamenative-compat/issues/296) |
+| 34 | [ ] | MudRunner (EPIC) | 13 | 20 | 65% (last 20) | Does not open (71%) | 42% | 11d ago | 17% (drop) |  |
+| 35 | [ ] | RoboCop: Rogue City (STEAM) | 20 | 20 | 100% (last 20) | Directx error (48%) | n/a | 33d ago | n/a | [#100](https://github.com/GameNative/gamenative-compat/issues/100) |
+| 36 | [ ] | STAR WARS: Galactic Racer™ (STEAM) | 20 | 20 | 100% (last 20) | Does not open (68%) | n/a | today | n/a | [#288](https://github.com/GameNative/gamenative-compat/issues/288) |
+| 37 | [ ] | AION 2 (STEAM) | 20 | 20 | 100% (last 20) | Does not open (67%) | n/a | 40d ago | n/a | [#282](https://github.com/GameNative/gamenative-compat/issues/282) |
+| 38 | [ ] | Marie's Adventure (STEAM) | 19 | 20 | 95% (last 20) | Does not open (96%) | n/a | 6d ago | n/a | [#287](https://github.com/GameNative/gamenative-compat/issues/287) |
+| 39 | [ ] | Delver (STEAM) | 12 | 20 | 60% (last 20) | Does not open (88%) | n/a | 3d ago | n/a |  |
+| 40 | [ ] | Sol Cesto (EPIC) | 18 | 20 | 90% (last 20) | Does not open (61%) | n/a | 1d ago | n/a | [#18](https://github.com/GameNative/gamenative-compat/issues/18) |
+| 41 | [ ] | Cassette Beasts (EPIC) | 10 | 20 | 50% (last 20) | Does not open (71%) | 58% | 2d ago | 46% |  |
+| 42 | [ ] | Three Kingdoms : Alias (STEAM) | 20 | 20 | 100% (last 20) | No graphics (97%) | n/a | 58d ago | n/a | [#81](https://github.com/GameNative/gamenative-compat/issues/81) |
+| 43 | [ ] | Door Kickers 2 (STEAM) | 18 | 20 | 90% (last 20) | No graphics (86%) | n/a | 31d ago | n/a | [#57](https://github.com/GameNative/gamenative-compat/issues/57) |
+| 44 | [ ] | MOUSE: P.I. For Hire (GOG) | 17 | 20 | 85% (last 20) | Does not open (75%) | n/a | 23d ago | n/a |  |
+| 45 | [ ] | LEGO® Worlds (STEAM) | 13 | 20 | 65% (last 20) | Does not open (80%) | 29% | 3d ago | n/a |  |
+| 46 | [ ] | Prototype (STEAM) | 10 | 20 | 50% (last 20) | Does not open (83%) | 55% | today | 51% | [#13](https://github.com/GameNative/gamenative-compat/issues/13) |
+| 47 | [ ] | Mirror's Edge™ Catalyst (STEAM) | 19 | 20 | 95% (last 20) | Does not open (75%) | n/a | 4d ago | n/a | [#454](https://github.com/GameNative/gamenative-compat/issues/454) |
+| 48 | [ ] | DOOM (2016) (GOG) | 18 | 20 | 90% (last 20) | Does not open (86%) | n/a | 9d ago | n/a | [#80](https://github.com/GameNative/gamenative-compat/issues/80) |
+| 49 | [ ] | SaGa Frontier 2 Remastered (STEAM) | 18 | 20 | 90% (last 20) | Controller issues (100%) | n/a | 27d ago | n/a | [#482](https://github.com/GameNative/gamenative-compat/issues/482) |
+| 50 | [ ] | Mafia: Definitive Edition (GOG) | 17 | 20 | 85% (last 20) | Does not open (89%) | n/a | 8d ago | n/a | [#125](https://github.com/GameNative/gamenative-compat/issues/125) |
+| 51 | [ ] | PAYDAY: The Heist (STEAM) | 15 | 20 | 75% (last 20) | Does not open (81%) | n/a | 4d ago | n/a |  |
+| 52 | [ ] | Singularity™ (GOG) | 17 | 20 | 85% (last 20) | Does not open (93%) | n/a | 7d ago | n/a | [#247](https://github.com/GameNative/gamenative-compat/issues/247) |
+| 53 | [ ] | Counter-Strike:Global Offensive (STEAM) | 12 | 20 | 60% (last 20) | Does not open (79%) | 45% | today | 39% |  |
+| 54 | [ ] | EA SPORTS FC™ 26 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (75%) | n/a | 22d ago | n/a | [#172](https://github.com/GameNative/gamenative-compat/issues/172) |
+| 55 | [ ] | Counter-Strike: Condition Zero (STEAM) | 13 | 20 | 65% (last 20) | Does not open (50%) | 49% | today | 44% | [#223](https://github.com/GameNative/gamenative-compat/issues/223) |
+| 56 | [ ] | Diablo® IV (STEAM) | 13 | 22 | 59% (since fix) | Does not open (64%) | 43% | 7d ago | 47% | [#65](https://github.com/GameNative/gamenative-compat/issues/65) |
+| 57 | [ ] | Cat Quest II (EPIC) | 12 | 20 | 60% (last 20) | Does not open (38%) | 59% | 4d ago | 48% |  |
+| 58 | [ ] | Sorry We're Closed (EPIC) | 11 | 20 | 55% (last 20) | Does not open (82%) | 40% | today | 31% |  |
+| 59 | [ ] | Kathy Rain: Director’s Cut (GOG) | 13 | 20 | 65% (last 20) | No graphics (100%) | n/a | 4d ago | n/a |  |
+| 60 | [ ] | Sonic Generations (STEAM) | 10 | 20 | 50% (last 20) | Does not open (71%) | 58% | 1d ago | 61% | [#70](https://github.com/GameNative/gamenative-compat/issues/70) |
+| 61 | [ ] | Brutal Legend (GOG) | 16 | 20 | 80% (last 20) | Does not open (88%) | n/a | 28d ago | n/a |  |
+| 62 | [ ] | Halo: Spartan Assault (STEAM) | 16 | 20 | 80% (last 20) | Does not open (77%) | n/a | 15d ago | n/a | [#284](https://github.com/GameNative/gamenative-compat/issues/284) |
+| 63 | [ ] | Blood Omen: Legacy of Kain (GOG) | 15 | 20 | 75% (last 20) | No graphics (64%) | n/a | 9d ago | n/a | [#539](https://github.com/GameNative/gamenative-compat/issues/539) |
+| 64 | [ ] | GOALS (STEAM) | 15 | 20 | 75% (last 20) | Does not open (88%) | n/a | 9d ago | n/a | [#118](https://github.com/GameNative/gamenative-compat/issues/118) |
+| 65 | [ ] | Fallout (GOG) | 13 | 20 | 65% (last 20) | Does not open (88%) | 26% | 3d ago | 29% | [#133](https://github.com/GameNative/gamenative-compat/issues/133) |
+| 66 | [ ] | CODE VEIN (STEAM) | 13 | 20 | 65% (last 20) | Does not open (71%) | 25% | 2d ago | 32% | [#181](https://github.com/GameNative/gamenative-compat/issues/181) |
+| 67 | [ ] | A Plague Tale: Innocence (EPIC) | 13 | 20 | 65% (last 20) | Does not open (68%) | 56% | 2d ago | n/a | [#557](https://github.com/GameNative/gamenative-compat/issues/557) |
+| 68 | [ ] | Jade Empire: Special Edition (GOG) | 13 | 20 | 65% (last 20) | Graphics glitches (50%) | 57% | 10d ago | n/a | [#276](https://github.com/GameNative/gamenative-compat/issues/276) |
+| 69 | [ ] | Mass Effect (2007) (STEAM) | 13 | 20 | 65% (last 20) | Does not open (86%) | n/a | today | n/a | [#165](https://github.com/GameNative/gamenative-compat/issues/165) |
+| 70 | [ ] | Five Nights at Freddy's 3 (STEAM) | 13 | 20 | 65% (last 20) | No graphics (50%) | n/a | 25d ago | n/a |  |
+| 71 | [ ] | Backpack Hero (EPIC) | 12 | 20 | 60% (last 20) | Does not open (85%) | 34% | today | 22% |  |
+| 72 | [ ] | Katana ZERO (GOG) | 12 | 20 | 60% (last 20) | Does not open (83%) | n/a | 22d ago | n/a |  |
+| 73 | [ ] | Happy Wheels (STEAM) | 11 | 20 | 55% (last 20) | No graphics (48%) | 56% | today | 50% | [#498](https://github.com/GameNative/gamenative-compat/issues/498) |
+| 74 | [ ] | Deskrawl: Idle ARPG (STEAM) | 10 | 20 | 50% (last 20) | Does not open (60%) | n/a | 43d ago | n/a | [#506](https://github.com/GameNative/gamenative-compat/issues/506) |
+| 75 | [ ] | Transformers: Fall of Cybertron (STEAM) | 13 | 20 | 65% (last 20) | Does not open (56%) | n/a | 17d ago | n/a | [#304](https://github.com/GameNative/gamenative-compat/issues/304) |
+| 76 | [ ] | Insaniquarium! Deluxe (STEAM) | 13 | 20 | 65% (last 20) | Does not open (92%) | 23% | 3d ago | 20% | [#189](https://github.com/GameNative/gamenative-compat/issues/189) |
+| 77 | [ ] | The Elder Scrolls III: Morrowind GOTY Edition (GOG) | 10 | 20 | 50% (last 20) | Does not open (55%) | 41% | 7d ago | 41% |  |
+| 78 | [ ] | BAJA: Edge of Control HD (STEAM) | 13 | 20 | 65% (last 20) | Does not open (100%) | n/a | 17d ago | n/a | [#333](https://github.com/GameNative/gamenative-compat/issues/333) |
+| 79 | [ ] | Tyr (STEAM) | 13 | 20 | 65% (last 20) | Does not open (30%) | n/a | 6d ago | n/a | [#396](https://github.com/GameNative/gamenative-compat/issues/396) |
+| 80 | [ ] | Human Fall Flat (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 58% | today | 65% |  |
+| 81 | [ ] | Overwatch® (STEAM) | 10 | 16 | 63% (since fix) | Does not open (68%) | 52% | today | 52% | [#74](https://github.com/GameNative/gamenative-compat/issues/74) |
+| 82 | [ ] | DOOM 3 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (67%) | n/a | 16d ago | n/a | [#78](https://github.com/GameNative/gamenative-compat/issues/78) |
+| 83 | [ ] | Blossom Tales: The Sleeping King (STEAM) | 13 | 20 | 65% (last 20) | Does not open (93%) | n/a | 4d ago | n/a | [#119](https://github.com/GameNative/gamenative-compat/issues/119) |
+| 84 | [ ] | Songs of Conquest (EPIC) | 13 | 20 | 65% (last 20) | Does not open (67%) | n/a | 14d ago | n/a |  |
+| 85 | [ ] | Hitman 2: Silent Assassin (STEAM) | 13 | 20 | 65% (last 20) | Does not open (60%) | 57% | 5d ago | 64% | [#275](https://github.com/GameNative/gamenative-compat/issues/275) |
+| 86 | [ ] | Summer Pockets REFLECTION BLUE (STEAM) | 12 | 20 | 60% (last 20) | No graphics (60%) | n/a | today | n/a |  |
+| 87 | [ ] | FINAL FANTASY VII (2013) (STEAM) | 12 | 20 | 60% (last 20) | Does not open (63%) | 56% | 2d ago | 69% | [#102](https://github.com/GameNative/gamenative-compat/issues/102) |
+| 88 | [ ] | Look Outside (GOG) | 12 | 20 | 60% (last 20) | Does not open (100%) | n/a | 10d ago | n/a |  |
+| 89 | [ ] | MEGA MAN X DiVE Offline (STEAM) | 12 | 20 | 60% (last 20) | Does not open (67%) | 44% | 4d ago | 47% |  |
+| 90 | [ ] | FINAL FANTASY VII REMAKE INTERGRADE (EPIC) | 12 | 20 | 60% (last 20) | Does not open (100%) | n/a | 15d ago | n/a |  |
+| 91 | [ ] | Grim Dawn (GOG) | 11 | 20 | 55% (last 20) | No graphics (59%) | n/a | 2d ago | n/a | [#147](https://github.com/GameNative/gamenative-compat/issues/147) |
+| 92 | [ ] | Dying Light (EPIC) | 11 | 20 | 55% (last 20) | Does not open (83%) | 58% | 5d ago | 48% |  |
+| 93 | [ ] | Tower and Sword of Succubus (STEAM) | 11 | 20 | 55% (last 20) | No graphics (75%) | n/a | 1d ago | n/a |  |
+| 94 | [ ] | Alba - A Wildlife Adventure (EPIC) | 11 | 20 | 55% (last 20) | Does not open (67%) | 43% | today | 27% |  |
+| 95 | [ ] | Sid Meier's Civilization III: Complete (STEAM) | 11 | 20 | 55% (last 20) | Does not open (100%) | 56% | today | 50% |  |
+| 96 | [ ] | Eastern Exorcist (EPIC) | 11 | 20 | 55% (last 20) | Does not open (44%) | n/a | 5d ago | n/a |  |
+| 97 | [ ] | Donut Dodo (STEAM) | 11 | 20 | 55% (last 20) | Does not open (80%) | n/a | 1d ago | n/a |  |
+| 98 | [ ] | Football Manager 2024 (EPIC) | 11 | 20 | 55% (last 20) | Does not open (91%) | 39% | 2d ago | 35% |  |
+| 99 | [ ] | Lucid Blocks (STEAM) | 11 | 20 | 55% (last 20) | Does not open (90%) | 35% | 17d ago | 25% |  |
+| 100 | [ ] | Absolum Demo (STEAM) | 11 | 20 | 55% (last 20) | Does not open (90%) | n/a | 5d ago | n/a |  |
+| 101 | [ ] | HIROTONFA’s American Revolution Smuggler (STEAM) | 11 | 20 | 55% (last 20) | No graphics (100%) | n/a | 1d ago | n/a |  |
+| 102 | [ ] | Barotrauma (STEAM) | 11 | 20 | 55% (last 20) | Does not open (100%) | 48% | 2d ago | 54% | [#146](https://github.com/GameNative/gamenative-compat/issues/146) |
+| 103 | [ ] | AKIBA'S TRIP: Undead & Undressed (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | n/a | 15d ago | n/a |  |
+| 104 | [ ] | Turbo Overkill (STEAM) | 10 | 20 | 50% (last 20) | No graphics (89%) | n/a | 1d ago | n/a |  |
 
-## Fix shipped, waiting for ratings (10)
+## Fix shipped, waiting for ratings (8)
 
 A fix reached these games. They stay off the broken lists while ratings from players who have the fix come in, then the data decides again.
 
 | # | Game | Fix shipped | Ratings since the fix | One-star since the fix | Newest rating | Issue |
 |---:|---|---|---:|---:|---|---|
 | 1 | Rocket League® (EPIC) | 2026-12-10 | 0 | 0 | today | [#488](https://github.com/GameNative/gamenative-compat/issues/488) |
-| 2 | JoJo's Bizarre Adventure: All-Star Battle R (STEAM) | 2026-12-21 | 3 | 1 | 1d ago | [#588](https://github.com/GameNative/gamenative-compat/issues/588) |
-| 3 | Fall Guys (EPIC) | 2026-12-10 | 0 | 0 | 3d ago | [#32](https://github.com/GameNative/gamenative-compat/issues/32) |
-| 4 | Detroit: Become Human (STEAM) | 2026-12-21 | 0 | 0 | 2d ago | [#50](https://github.com/GameNative/gamenative-compat/issues/50) |
-| 5 | Assassin's Creed II (STEAM) | n/a | 7 | 6 | today | [#20](https://github.com/GameNative/gamenative-compat/issues/20) |
-| 6 | Watch Dogs 2 (EPIC) | 2026-12-10 | 0 | 0 | 18d ago | [#399](https://github.com/GameNative/gamenative-compat/issues/399) |
-| 7 | MY HERO ULTRA RUMBLE (STEAM) | 2026-12-01 | 2 | 2 | 9d ago | [#91](https://github.com/GameNative/gamenative-compat/issues/91) |
-| 8 | South Park The Fractured But Whole (STEAM) | n/a | 9 | 9 | 6d ago | [#101](https://github.com/GameNative/gamenative-compat/issues/101) |
-| 9 | Sheepy: A Short Adventure (STEAM) | 2026-12-22 | 0 | 0 | 7d ago | [#87](https://github.com/GameNative/gamenative-compat/issues/87) |
-| 10 | ELDEN RING NIGHTREIGN (STEAM) | 2026-12-01 | 3 | 2 | 6d ago | [#180](https://github.com/GameNative/gamenative-compat/issues/180) |
+| 2 | JoJo's Bizarre Adventure: All-Star Battle R (STEAM) | 2026-12-21 | 4 | 2 | today | [#588](https://github.com/GameNative/gamenative-compat/issues/588) |
+| 3 | Fall Guys (EPIC) | 2026-12-10 | 0 | 0 | 4d ago | [#32](https://github.com/GameNative/gamenative-compat/issues/32) |
+| 4 | Assassin's Creed II (STEAM) | n/a | 7 | 6 | 1d ago | [#20](https://github.com/GameNative/gamenative-compat/issues/20) |
+| 5 | Watch Dogs 2 (EPIC) | 2026-12-10 | 0 | 0 | 19d ago | [#399](https://github.com/GameNative/gamenative-compat/issues/399) |
+| 6 | MY HERO ULTRA RUMBLE (STEAM) | 2026-12-01 | 2 | 2 | 10d ago | [#91](https://github.com/GameNative/gamenative-compat/issues/91) |
+| 7 | Sheepy: A Short Adventure (STEAM) | 2026-12-22 | 0 | 0 | 8d ago | [#87](https://github.com/GameNative/gamenative-compat/issues/87) |
+| 8 | ELDEN RING NIGHTREIGN (STEAM) | 2026-12-01 | 4 | 2 | today | [#180](https://github.com/GameNative/gamenative-compat/issues/180) |
 
-## Works, but the first launch usually fails (239)
+## Works, but the first launch usually fails (232)
 
 Most users get a frame on screen eventually. The first run is the problem: a redistributable, a launcher, a login or a config change. Tick games off in the [checklist](https://github.com/GameNative/gamenative-compat/issues/432).
 
 | # | | Game | One-star ratings | Ratings | One-star | Top reason | Users rendered | Newest rating | Newest release rendered | Issue |
 |---:|---|---|---:|---:|---:|---|---:|---|---:|---|
-| 1 | [ ] | Blasphemous (STEAM) | 85 | 149 | 57% (14d) | Does not open (56%) | 81% | today | 77% |  |
-| 2 | [ ] | Spyro™ Reignited Trilogy (STEAM) | 70 | 109 | 64% (14d) | Does not open (75%) | 88% | today | 88% |  |
-| 3 | [ ] | Halo: The Master Chief Collection (STEAM) | 86 | 143 | 60% (since fix) | Does not open (47%) | 74% | today | 69% |  |
-| 4 | [ ] | Sleeping Dogs: Definitive Edition (STEAM) | 55 | 79 | 70% (14d) | Does not open (60%) | 94% | today | 94% |  |
-| 5 | [ ] | Grand Theft Auto V Legacy (STEAM) | 191 | 256 | 75% (since fix) | Does not open (86%) | 86% | today | 84% |  |
-| 6 | [ ] | Terraria (STEAM) | 51 | 80 | 64% (14d) | Does not open (51%) | 64% | today | 68% |  |
-| 7 | [ ] | The Elder Scrolls V: Skyrim (STEAM) | 49 | 71 | 69% (14d) | Does not open (56%) | 85% | today | 81% |  |
-| 8 | [ ] | Clair Obscur: Expedition 33 (STEAM) | 39 | 56 | 70% (14d) | Does not open (49%) | 72% | today | 76% |  |
-| 9 | [ ] | Call of Duty: Black Ops III (STEAM) | 38 | 50 | 76% (14d) | Does not open (83%) | 72% | today | 70% |  |
-| 10 | [ ] | Baldur's Gate 3 (STEAM) | 35 | 55 | 64% (14d) | Does not open (74%) | 78% | 2d ago | 79% |  |
-| 11 | [ ] | Valheim (STEAM) | 114 | 195 | 58% (since fix) | Does not open (52%) | 80% | today | 81% |  |
-| 12 | [ ] | STAR WARS™ Knights of the Old Republic™ (STEAM) | 28 | 34 | 82% (14d) | Does not open (53%) | 91% | today | 93% |  |
-| 13 | [ ] | Half-Life (STEAM) | 26 | 50 | 52% (14d) | Does not open (60%) | 76% | today | 76% |  |
-| 14 | [ ] | ASTRONEER (STEAM) | 25 | 49 | 51% (14d) | Does not open (70%) | 79% | today | 77% |  |
-| 15 | [ ] | Grand Theft Auto V Enhanced (STEAM) | 23 | 24 | 96% (14d) | Does not open (89%) | 81% | today | 81% |  |
-| 16 | [ ] | Assetto Corsa (STEAM) | 20 | 35 | 57% (14d) | Does not open (44%) | 76% | today | 75% |  |
-| 17 | [ ] | Red Dead Redemption 2 (STEAM) | 67 | 120 | 56% (since fix) | Does not open (92%) | 81% | today | 81% |  |
-| 18 | [ ] | Fallout 3: Game of the Year Edition (GOG) | 19 | 30 | 63% (14d) | Does not open (46%) | 79% | today | 73% |  |
-| 19 | [ ] | FINAL FANTASY VIII - REMASTERED (STEAM) | 19 | 29 | 66% (14d) | Does not open (67%) | 84% | today | 88% |  |
-| 20 | [ ] | Fallout: New Vegas (EPIC) | 19 | 21 | 90% (14d) | Does not open (69%) | 79% | today | 78% |  |
-| 21 | [ ] | Rocket League (STEAM) | 19 | 22 | 86% (14d) | Does not open (80%) | 74% | today | 73% |  |
-| 22 | [ ] | Counter-Strike 2 (STEAM) | 83 | 134 | 62% (since fix) | Does not open (69%) | 63% | 1d ago | 66% | [#10](https://github.com/GameNative/gamenative-compat/issues/10) |
-| 23 | [ ] | STAR WARS™: The Force Unleashed™ Ultimate Sith Edition (STEAM) | 18 | 21 | 86% (14d) | Controller issues (36%) | 64% | today | 55% |  |
-| 24 | [ ] | Crash Bandicoot™ N. Sane Trilogy (STEAM) | 17 | 29 | 59% (14d) | Does not open (82%) | 71% | today | 62% |  |
-| 25 | [ ] | ROB RUN (STEAM) | 17 | 34 | 50% (14d) | Does not open (75%) | 76% | today | 74% | [#533](https://github.com/GameNative/gamenative-compat/issues/533) |
-| 26 | [ ] | Star Wars: Battlefront 2 (Classic, 2005) (STEAM) | 17 | 25 | 68% (14d) | Does not open (73%) | 70% | today | 75% | [#443](https://github.com/GameNative/gamenative-compat/issues/443) |
-| 27 | [ ] | War Thunder (STEAM) | 17 | 20 | 85% (14d) | Does not open (93%) | 60% | 5d ago | 61% | [#198](https://github.com/GameNative/gamenative-compat/issues/198) |
-| 28 | [ ] | Devil May Cry 5 (STEAM) | 16 | 27 | 59% (14d) | Does not open (86%) | 67% | today | 70% |  |
-| 29 | [ ] | The Forest (STEAM) | 15 | 20 | 75% (last 20) | Does not open (63%) | 86% | today | 86% |  |
-| 30 | [ ] | METAL GEAR SOLID: Peace Walker - Master Collection Version (STEAM) | 19 | 20 | 95% (last 20) | Does not open (79%) | 98% | 1d ago | 94% | [#485](https://github.com/GameNative/gamenative-compat/issues/485) |
-| 31 | [ ] | Resident Evil 3 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (76%) | 85% | today | 86% |  |
-| 32 | [ ] | Grand Theft Auto V Enhanced (EPIC) | 18 | 20 | 90% (last 20) | Does not open (89%) | 72% | today | 52% (drop) |  |
-| 33 | [ ] | Garry's Mod (STEAM) | 39 | 69 | 57% (since fix) | Does not open (77%) | 67% | today | 68% | [#450](https://github.com/GameNative/gamenative-compat/issues/450) |
-| 34 | [ ] | STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™ (STEAM) | 15 | 20 | 75% (last 20) | No graphics (51%) | 94% | 1d ago | 92% | [#565](https://github.com/GameNative/gamenative-compat/issues/565) |
-| 35 | [ ] | Grand Theft Auto V (EPIC) | 14 | 20 | 70% (last 20) | Does not open (86%) | 89% | 4d ago | 88% | [#509](https://github.com/GameNative/gamenative-compat/issues/509) |
-| 36 | [ ] | Hello Kitty Island Adventure (STEAM) | 11 | 20 | 55% (last 20) | Does not open (81%) | 61% | today | 61% |  |
-| 37 | [ ] | Ultra Street Fighter IV (STEAM) | 13 | 20 | 65% (last 20) | Does not open (52%) | 87% | today | 88% |  |
-| 38 | [ ] | Mega Man Battle Network Legacy Collection Vol. 1 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (83%) | 60% | today | 51% | [#496](https://github.com/GameNative/gamenative-compat/issues/496) |
-| 39 | [ ] | Mass Effect™ Legendary Edition (STEAM) | 35 | 66 | 53% (since fix) | Does not open (61%) | 90% | today | 92% |  |
-| 40 | [ ] | How to Fish (STEAM) | 10 | 20 | 50% (14d) | Does not open (45%) | 80% | today | 81% |  |
-| 41 | [ ] | One More Lawn (STEAM) | 16 | 20 | 80% (last 20) | Does not open (67%) | 62% | today | 59% | [#592](https://github.com/GameNative/gamenative-compat/issues/592) |
-| 42 | [ ] | American Truck Simulator (STEAM) | 14 | 20 | 70% (last 20) | Does not open (63%) | 80% | 1d ago | 72% |  |
-| 43 | [ ] | FINAL FANTASY XV WINDOWS EDITION (STEAM) | 14 | 20 | 70% (last 20) | Does not open (91%) | 73% | 2d ago | 72% | [#240](https://github.com/GameNative/gamenative-compat/issues/240) |
-| 44 | [ ] | Moonlighter (EPIC) | 19 | 20 | 95% (last 20) | No graphics (63%) | 94% | today | 100% | [#152](https://github.com/GameNative/gamenative-compat/issues/152) |
-| 45 | [ ] | Dumpster Gang (STEAM) | 12 | 20 | 60% (last 20) | Does not open (67%) | 77% | 1d ago | 88% |  |
-| 46 | [ ] | Resident Evil 7 Biohazard (STEAM) | 13 | 20 | 65% (last 20) | Does not open (72%) | 77% | today | 78% |  |
-| 47 | [ ] | Lethal Company (STEAM) | 11 | 20 | 55% (last 20) | Does not open (56%) | 81% | 2d ago | 81% |  |
-| 48 | [ ] | 7 Days to Die (STEAM) | 13 | 20 | 65% (last 20) | Does not open (65%) | 86% | 1d ago | 88% |  |
-| 49 | [ ] | Dead Space (STEAM) | 14 | 20 | 70% (last 20) | Does not open (59%) | 69% | 3d ago | 67% | [#131](https://github.com/GameNative/gamenative-compat/issues/131) |
-| 50 | [ ] | Marvel’s Spider-Man Remastered (STEAM) | 11 | 20 | 55% (last 20) | Does not open (39%) | 73% | 5d ago | 73% |  |
-| 51 | [ ] | Control Ultimate Edition (STEAM) | 10 | 20 | 50% (last 20) | Does not open (63%) | 80% | today | 77% |  |
-| 52 | [ ] | Ratchet & Clank: Rift Apart (STEAM) | 17 | 20 | 85% (last 20) | Does not open (72%) | 65% | today | 69% |  |
-| 53 | [ ] | Stellar Blade™ (STEAM) | 18 | 20 | 90% (last 20) | Does not open (52%) | 80% | 2d ago | 75% |  |
-| 54 | [ ] | SurrounDead (STEAM) | 14 | 20 | 70% (last 20) | Controller issues (74%) | 87% | today | 95% |  |
-| 55 | [ ] | just volleyball (STEAM) | 12 | 20 | 60% (last 20) | Does not open (75%) | 90% | today | 95% |  |
-| 56 | [ ] | The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) (STEAM) | 30 | 60 | 50% (since fix) | Does not open (67%) | 64% | 1d ago | 69% | [#2](https://github.com/GameNative/gamenative-compat/issues/2) |
-| 57 | [ ] | Door Kickers: Action Squad (STEAM) | 12 | 20 | 60% (last 20) | No graphics (58%) | 97% | today | 96% |  |
-| 58 | [ ] | Castlevania Advance Collection (STEAM) | 13 | 20 | 65% (last 20) | Controller issues (97%) | 97% | 2d ago | 97% | [#492](https://github.com/GameNative/gamenative-compat/issues/492) |
-| 59 | [ ] | DiRT Rally (STEAM) | 12 | 20 | 60% (last 20) | Does not open (84%) | 95% | today | 96% |  |
-| 60 | [ ] | Darkest Dungeon® (EPIC) | 11 | 20 | 55% (last 20) | Does not open (58%) | 73% | 1d ago | 53% (drop) | [#510](https://github.com/GameNative/gamenative-compat/issues/510) |
-| 61 | [ ] | Alabaster Dawn (STEAM) | 16 | 20 | 80% (last 20) | Controller issues (38%) | 63% | 2d ago | 63% |  |
-| 62 | [ ] | Last Epoch (STEAM) | 10 | 20 | 50% (last 20) | Does not open (84%) | 73% | today | 71% | [#579](https://github.com/GameNative/gamenative-compat/issues/579) |
-| 63 | [ ] | Cry of Fear (STEAM) | 16 | 20 | 80% (last 20) | Does not open (46%) | 69% | 1d ago | 68% |  |
-| 64 | [ ] | Grand Theft Auto: Vice City (STEAM) | 11 | 20 | 55% (last 20) | Does not open (45%) | 68% | today | 56% |  |
-| 65 | [ ] | Overcooked! 2 (EPIC) | 14 | 20 | 70% (last 20) | Does not open (93%) | 90% | 9d ago | 85% |  |
-| 66 | [ ] | Guild Wars 2® (STEAM) | 13 | 20 | 65% (last 20) | Does not open (65%) | 85% | 2d ago | 93% |  |
-| 67 | [ ] | Crypt of the NecroDancer (STEAM) | 11 | 20 | 55% (last 20) | Does not open (47%) | 86% | 2d ago | 84% |  |
-| 68 | [ ] | Borderlands 3 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (54%) | 81% | 1d ago | 84% | [#88](https://github.com/GameNative/gamenative-compat/issues/88) |
-| 69 | [ ] | Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars (STEAM) | 10 | 20 | 50% (last 20) | Does not open (67%) | 100% | today | 100% |  |
-| 70 | [ ] | The Elder Scrolls III: Morrowind (STEAM) | 16 | 20 | 80% (last 20) | Does not open (88%) | 60% | 1d ago | 64% | [#19](https://github.com/GameNative/gamenative-compat/issues/19) |
-| 71 | [ ] | Dungeon Rampage Remastered (STEAM) | 19 | 20 | 95% (last 20) | Does not open (47%) | 60% | today | n/a |  |
-| 72 | [ ] | Need for Speed™ Hot Pursuit Remastered (STEAM) | 18 | 28 | 64% (since fix) | Does not open (100%) | 68% | 8d ago | 78% | [#193](https://github.com/GameNative/gamenative-compat/issues/193) |
-| 73 | [ ] | Mortal Kombat 11 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (73%) | 67% | 2d ago | 65% | [#569](https://github.com/GameNative/gamenative-compat/issues/569) |
-| 74 | [ ] | Five Nights at Freddy's: Into the Pit (EPIC) | 11 | 20 | 55% (last 20) | Does not open (68%) | 81% | 7d ago | 88% | [#53](https://github.com/GameNative/gamenative-compat/issues/53) |
-| 75 | [ ] | Cave Story+ (STEAM) | 18 | 20 | 90% (last 20) | Does not open (65%) | 93% | today | 94% | [#494](https://github.com/GameNative/gamenative-compat/issues/494) |
-| 76 | [ ] | STORY OF SEASONS: Grand Bazaar (STEAM) | 18 | 32 | 56% (since fix) | Controller issues (73%) | 88% | today | 100% | [#427](https://github.com/GameNative/gamenative-compat/issues/427) |
-| 77 | [ ] | Doki Doki Literature Club Plus! (EPIC) | 11 | 20 | 55% (last 20) | Does not open (58%) | 70% | today | 58% |  |
-| 78 | [ ] | No, I'm not a Human (STEAM) | 10 | 20 | 50% (last 20) | Does not open (68%) | 89% | today | 86% |  |
-| 79 | [ ] | Melvor Idle 2: A RuneScape Adventure (STEAM) | 10 | 20 | 50% (last 20) | Does not open (86%) | 81% | today | 86% | [#543](https://github.com/GameNative/gamenative-compat/issues/543) |
-| 80 | [ ] | BATTLETECH (STEAM) | 15 | 20 | 75% (last 20) | Does not open (50%) | 83% | 2d ago | 76% |  |
-| 81 | [ ] | Prince of Persia®: The Sands of Time (GOG) | 13 | 20 | 65% (last 20) | Does not open (55%) | 76% | 3d ago | 65% |  |
-| 82 | [ ] | Cyberpunk 2077 (GOG) | 11 | 20 | 55% (last 20) | Does not open (59%) | 62% | today | 56% | [#505](https://github.com/GameNative/gamenative-compat/issues/505) |
-| 83 | [ ] | Alien: Isolation (EPIC) | 11 | 20 | 55% (last 20) | Does not open (79%) | 74% | 9d ago | 69% |  |
-| 84 | [ ] | Milki Delivery (STEAM) | 11 | 20 | 55% (last 20) | Does not open (64%) | 97% | 2d ago | 94% |  |
-| 85 | [ ] | Battlefield: Bad Company™ 2 (STEAM) | 16 | 20 | 80% (last 20) | Does not open (63%) | 67% | today | 56% | [#593](https://github.com/GameNative/gamenative-compat/issues/593) |
-| 86 | [ ] | Mafia: Definitive Edition (STEAM) | 16 | 20 | 80% (last 20) | Does not open (92%) | 61% | 2d ago | 62% | [#586](https://github.com/GameNative/gamenative-compat/issues/586) |
-| 87 | [ ] | Rune Factory 3 Special (STEAM) | 13 | 20 | 65% (last 20) | Does not open (89%) | 95% | 1d ago | 100% |  |
-| 88 | [ ] | Deadlock (STEAM) | 11 | 20 | 55% (last 20) | Does not open (48%) | 78% | today | 72% |  |
-| 89 | [ ] | Stardew Valley (GOG) | 11 | 20 | 55% (last 20) | Controller issues (67%) | 68% | 3d ago | 68% |  |
-| 90 | [ ] | METAL GEAR SOLID - Master Collection Version (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (92%) | 84% | 1d ago | 79% | [#33](https://github.com/GameNative/gamenative-compat/issues/33) |
-| 91 | [ ] | Astral Party  (STEAM) | 16 | 20 | 80% (last 20) | Does not open (88%) | 89% | 1d ago | 88% |  |
-| 92 | [ ] | Bad Cheese (EPIC) | 14 | 20 | 70% (last 20) | Does not open (94%) | 71% | 20d ago | 60% | [#560](https://github.com/GameNative/gamenative-compat/issues/560) |
-| 93 | [ ] | Legacy of Kain: Defiance Remastered (STEAM) | 13 | 20 | 65% (last 20) | Controller issues (69%) | 93% | 4d ago | n/a |  |
-| 94 | [ ] | Tales of ARISE (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (63%) | 93% | 7d ago | 97% |  |
-| 95 | [x] 2026-10-18 | Age of Empires II: Definitive Edition (STEAM) | 20 | 34 | 59% (since fix) | Does not open (77%) | 70% | today | 70% | [#26](https://github.com/GameNative/gamenative-compat/issues/26) |
-| 96 | [ ] | METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version (STEAM) | 14 | 20 | 70% (last 20) | Does not open (59%) | 70% | 5d ago | 53% |  |
-| 97 | [ ] | HELLDIVERS™ (STEAM) | 12 | 20 | 60% (last 20) | Does not open (74%) | 62% | today | 73% | [#39](https://github.com/GameNative/gamenative-compat/issues/39) |
-| 98 | [ ] | Fallout 3 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (57%) | 65% | today | 58% |  |
-| 99 | [ ] | Little Witch in the Woods (STEAM) | 10 | 20 | 50% (last 20) | Does not open (73%) | 81% | today | 82% |  |
-| 100 | [ ] | Aniimo (STEAM) | 15 | 20 | 75% (last 20) | Does not open (80%) | 85% | 11d ago | 85% | [#495](https://github.com/GameNative/gamenative-compat/issues/495) |
-| 101 | [ ] | Injustice™ 2 (STEAM) | 14 | 20 | 70% (last 20) | Does not open (93%) | 62% | 1d ago | 53% |  |
-| 102 | [ ] | Disgaea 5 Complete (STEAM) | 16 | 20 | 80% (last 20) | Does not open (72%) | 87% | 4d ago | 89% | [#77](https://github.com/GameNative/gamenative-compat/issues/77) |
-| 103 | [ ] | TBH: Task Bar Hero (STEAM) | 13 | 20 | 65% (last 20) | Does not open (48%) | 74% | today | 75% | [#40](https://github.com/GameNative/gamenative-compat/issues/40) |
-| 104 | [ ] | Peggle Deluxe (STEAM) | 12 | 21 | 57% (since fix) | Does not open (88%) | 66% | 3d ago | 62% | [#433](https://github.com/GameNative/gamenative-compat/issues/433) |
-| 105 | [ ] | Dishonored 2 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (95%) | 76% | today | 71% | [#353](https://github.com/GameNative/gamenative-compat/issues/353) |
-| 106 | [ ] | Fable - The Lost Chapters (STEAM) | 11 | 20 | 55% (last 20) | Does not open (39%) | 79% | 1d ago | 79% | [#79](https://github.com/GameNative/gamenative-compat/issues/79) |
-| 107 | [ ] | LEGO® Star Wars™: The Skywalker Saga (EPIC) | 10 | 20 | 50% (last 20) | Does not open (88%) | 77% | 4d ago | 72% | [#507](https://github.com/GameNative/gamenative-compat/issues/507) |
-| 108 | [ ] | Supermarket Together (STEAM) | 18 | 20 | 90% (last 20) | Does not open (58%) | 75% | 10d ago | 64% | [#515](https://github.com/GameNative/gamenative-compat/issues/515) |
-| 109 | [ ] | Palia (STEAM) | 16 | 20 | 80% (last 20) | Does not open (67%) | 83% | 3d ago | 75% | [#267](https://github.com/GameNative/gamenative-compat/issues/267) |
-| 110 | [ ] | Freddy Fazbear's Pizzeria Simulator (STEAM) | 16 | 20 | 80% (last 20) | Does not open (72%) | 86% | 2d ago | 92% | [#411](https://github.com/GameNative/gamenative-compat/issues/411) |
-| 111 | [ ] | DEAD OR ALIVE 6 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (92%) | 73% | 7d ago | n/a |  |
-| 112 | [ ] | Prey (STEAM) | 10 | 20 | 50% (last 20) | Does not open (55%) | 75% | 2d ago | 73% |  |
-| 113 | [ ] | Being a DIK (STEAM) | 10 | 20 | 50% (last 20) | Does not open (69%) | 77% | today | 74% |  |
-| 114 | [ ] | Minecraft Dungeons II (STEAM) | 16 | 20 | 80% (last 20) | Does not open (81%) | 65% | 5d ago | 71% | [#418](https://github.com/GameNative/gamenative-compat/issues/418) |
-| 115 | [ ] | SnowRunner (STEAM) | 15 | 20 | 75% (last 20) | Does not open (93%) | 81% | today | 83% | [#130](https://github.com/GameNative/gamenative-compat/issues/130) |
-| 116 | [ ] | PAC-MAN WORLD Re-PAC (STEAM) | 14 | 20 | 70% (last 20) | Controller issues (57%) | 92% | today | 89% |  |
-| 117 | [ ] | Sable (EPIC) | 13 | 20 | 65% (last 20) | No graphics (53%) | 88% | 4d ago | 93% |  |
-| 118 | [ ] | Caravan SandWitch (EPIC) | 12 | 20 | 60% (last 20) | Does not open (67%) | 77% | today | 81% |  |
-| 119 | [ ] | SONIC X SHADOW GENERATIONS (STEAM) | 10 | 20 | 50% (last 20) | Does not open (82%) | 77% | today | 78% |  |
-| 120 | [ ] | Saints Row: The Third (STEAM) | 20 | 20 | 100% (last 20) | Does not open (89%) | 62% | 1d ago | 58% | [#27](https://github.com/GameNative/gamenative-compat/issues/27) |
-| 121 | [ ] | A Plague Tale: Innocence (STEAM) | 19 | 20 | 95% (last 20) | Does not open (80%) | 82% | today | 92% | [#64](https://github.com/GameNative/gamenative-compat/issues/64) |
-| 122 | [ ] | HuniePop (STEAM) | 12 | 20 | 60% (last 20) | Does not open (76%) | 91% | 1d ago | 91% |  |
-| 123 | [ ] | Higurashi When They Cry Hou - Ch.1 Onikakushi (STEAM) | 11 | 20 | 55% (last 20) | No graphics (62%) | 79% | 2d ago | 74% |  |
-| 124 | [ ] | No Socks RPG (STEAM) | 11 | 20 | 55% (last 20) | Graphics glitches (100%) | 82% | 1d ago | n/a |  |
-| 125 | [ ] | Cassette Beasts (EPIC) | 10 | 20 | 50% (last 20) | Does not open (73%) | 61% | 1d ago | 48% |  |
-| 126 | [ ] | Cyberpunk 2077 (EPIC) | 18 | 20 | 90% (last 20) | Does not open (69%) | 72% | 15d ago | 71% | [#422](https://github.com/GameNative/gamenative-compat/issues/422) |
-| 127 | [ ] | DAEMON X MACHINA (EPIC) | 15 | 20 | 75% (last 20) | Does not open (100%) | 63% | today | 58% |  |
-| 128 | [ ] | MapleStory (STEAM) | 14 | 20 | 70% (last 20) | Does not open (75%) | 84% | 1d ago | n/a | [#553](https://github.com/GameNative/gamenative-compat/issues/553) |
-| 129 | [ ] | HOT WHEELS UNLEASHED™ (EPIC) | 13 | 20 | 65% (last 20) | Does not open (50%) | 82% | 2d ago | 80% |  |
-| 130 | [ ] | Street Fighter™ 6 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (79%) | 82% | 4d ago | 83% |  |
-| 131 | [ ] | Dota 2 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (73%) | 77% | 2d ago | 78% |  |
-| 132 | [ ] | Unturned (STEAM) | 12 | 20 | 60% (last 20) | Does not open (54%) | 77% | 2d ago | 78% |  |
-| 133 | [ ] | The Outer Worlds (EPIC) | 12 | 20 | 60% (last 20) | Does not open (90%) | 90% | 3d ago | n/a |  |
-| 134 | [ ] | Dishonored - Definitive Edition (EPIC) | 10 | 20 | 50% (last 20) | Does not open (92%) | 63% | 11d ago | 69% |  |
-| 135 | [ ] | Gambonanza (STEAM) | 10 | 20 | 50% (last 20) | Does not open (68%) | 94% | 3d ago | 100% |  |
-| 136 | [ ] | Return to Monkey Island (STEAM) | 14 | 20 | 70% (last 20) | No graphics (69%) | 68% | 3d ago | n/a |  |
-| 137 | [ ] | Age of Empires II (2013) (STEAM) | 13 | 20 | 65% (last 20) | Does not open (63%) | 83% | today | 84% |  |
-| 138 | [ ] | Super Battle Golf (STEAM) | 13 | 20 | 65% (last 20) | Does not open (83%) | 95% | today | 96% |  |
-| 139 | [ ] | Yakuza: Like a Dragon (STEAM) | 12 | 20 | 60% (last 20) | Does not open (57%) | 66% | 1d ago | 75% |  |
-| 140 | [ ] | MX Bikes (STEAM) | 11 | 20 | 55% (last 20) | Does not open (44%) | 73% | today | 89% |  |
-| 141 | [ ] | River City Girls (EPIC) | 10 | 20 | 50% (last 20) | Does not open (50%) | 64% | 7d ago | 54% | [#550](https://github.com/GameNative/gamenative-compat/issues/550) |
-| 142 | [ ] | Worms Armageddon (STEAM) | 10 | 20 | 50% (last 20) | Does not open (50%) | 70% | today | 67% |  |
-| 143 | [ ] | No Rest for the Wicked (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | 72% | today | 68% |  |
-| 144 | [ ] | Beyond: Two Souls (STEAM) | 14 | 20 | 70% (last 20) | Does not open (65%) | 71% | 3d ago | 62% | [#438](https://github.com/GameNative/gamenative-compat/issues/438) |
-| 145 | [ ] | Football Manager 27 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (75%) | 90% | 1d ago | 86% |  |
-| 146 | [ ] | Call of Duty: World at War (STEAM) | 11 | 20 | 55% (last 20) | Does not open (48%) | 67% | today | 63% | [#66](https://github.com/GameNative/gamenative-compat/issues/66) |
-| 147 | [ ] | Elite Dangerous (STEAM) | 18 | 20 | 90% (last 20) | Does not open (86%) | 77% | 1d ago | n/a | [#132](https://github.com/GameNative/gamenative-compat/issues/132) |
-| 148 | [ ] | Monster Hunter Wilds (STEAM) | 18 | 20 | 90% (last 20) | Does not open (33%) | 86% | 5d ago | 87% | [#161](https://github.com/GameNative/gamenative-compat/issues/161) |
-| 149 | [ ] | Big Walk (STEAM) | 16 | 20 | 80% (last 20) | Does not open (65%) | 74% | today | 79% |  |
-| 150 | [ ] | Changed (STEAM) | 16 | 20 | 80% (last 20) | Does not open (59%) | 64% | 13d ago | 64% | [#529](https://github.com/GameNative/gamenative-compat/issues/529) |
-| 151 | [ ] | Dead Rising 2 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (88%) | 71% | 9d ago | 88% |  |
-| 152 | [ ] | Cat Quest II (EPIC) | 12 | 20 | 60% (last 20) | Does not open (38%) | 61% | 3d ago | 50% |  |
-| 153 | [ ] | GRID Autosport (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 100% | 1d ago | 100% |  |
-| 154 | [ ] | Digimon Survive (STEAM) | 12 | 20 | 60% (last 20) | Controller issues (88%) | 93% | 2d ago | 95% |  |
-| 155 | [ ] | Mortal Shell (EPIC) | 12 | 20 | 60% (last 20) | Does not open (64%) | 66% | 7d ago | 62% |  |
-| 156 | [ ] | ABZU (EPIC) | 10 | 20 | 50% (last 20) | Does not open (71%) | 79% | 10d ago | 81% |  |
-| 157 | [ ] | Limbus Company (STEAM) | 10 | 20 | 50% (last 20) | Does not open (78%) | 71% | today | 67% |  |
-| 158 | [ ] | STAR WARS™ Republic Commando (STEAM) | 18 | 20 | 90% (last 20) | Does not open (88%) | 90% | 1d ago | 90% | [#106](https://github.com/GameNative/gamenative-compat/issues/106) |
-| 159 | [ ] | FINAL FANTASY VII REBIRTH (STEAM) | 17 | 20 | 85% (last 20) | Does not open (81%) | 84% | today | 92% | [#158](https://github.com/GameNative/gamenative-compat/issues/158) |
-| 160 | [ ] | Half-Life: Blue Shift (STEAM) | 17 | 20 | 85% (last 20) | Does not open (93%) | 64% | 25d ago | 80% | [#305](https://github.com/GameNative/gamenative-compat/issues/305) |
-| 161 | [ ] | Max Payne (STEAM) | 12 | 20 | 60% (last 20) | Controller issues (50%) | 71% | 1d ago | 76% |  |
-| 162 | [ ] | Deliver At All Costs (EPIC) | 12 | 20 | 60% (last 20) | Does not open (56%) | 80% | 10d ago | 100% | [#538](https://github.com/GameNative/gamenative-compat/issues/538) |
-| 163 | [ ] | METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version (STEAM) | 10 | 20 | 50% (last 20) | Does not open (72%) | 91% | 3d ago | 88% |  |
-| 164 | [ ] | Sonic Generations (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | 60% | today | 62% | [#70](https://github.com/GameNative/gamenative-compat/issues/70) |
-| 165 | [ ] | Sonic Lost World (STEAM) | 10 | 20 | 50% (last 20) | No graphics (73%) | 97% | 4d ago | 95% | [#513](https://github.com/GameNative/gamenative-compat/issues/513) |
-| 166 | [ ] | Gunfire Reborn (STEAM) | 17 | 20 | 85% (last 20) | Does not open (93%) | 96% | 4d ago | 94% | [#46](https://github.com/GameNative/gamenative-compat/issues/46) |
-| 167 | [ ] | Stick It to the Stickman (STEAM) | 16 | 20 | 80% (last 20) | Does not open (87%) | 71% | 10d ago | 60% |  |
-| 168 | [ ] | Torchlight II (EPIC) | 15 | 20 | 75% (last 20) | Does not open (89%) | 79% | 9d ago | 77% | [#444](https://github.com/GameNative/gamenative-compat/issues/444) |
-| 169 | [ ] | ZONE OF THE ENDERS THE 2nd RUNNER : MARS / ANUBIS ZONE OF THE ENDERS : MARS (STEAM) | 15 | 20 | 75% (last 20) | Does not open (81%) | 82% | 2d ago | n/a | [#386](https://github.com/GameNative/gamenative-compat/issues/386) |
-| 170 | [ ] | Alex Kidd in Miracle World DX (EPIC) | 12 | 20 | 60% (last 20) | Does not open (81%) | 93% | 1d ago | 84% | [#127](https://github.com/GameNative/gamenative-compat/issues/127) |
-| 171 | [ ] | G.I. Joe Wrath of Cobra (EPIC) | 12 | 20 | 60% (last 20) | Does not open (76%) | 73% | 10d ago | n/a | [#536](https://github.com/GameNative/gamenative-compat/issues/536) |
-| 172 | [ ] | Gothic 1 Classic (STEAM) | 12 | 20 | 60% (last 20) | Does not open (69%) | 76% | 4d ago | 78% |  |
-| 173 | [ ] | Resident Evil Village (STEAM) | 11 | 20 | 55% (last 20) | Does not open (64%) | 87% | today | 87% |  |
-| 174 | [ ] | LEGO® Batman™: Legacy of the Dark Knight (STEAM) | 10 | 20 | 50% (last 20) | Does not open (76%) | 85% | 1d ago | 86% |  |
-| 175 | [ ] | Prince of Persia: The Sands of Time (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (65%) | 67% | 2d ago | 65% |  |
-| 176 | [ ] | MELTY BLOOD Actress Again Current Code (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 83% | 1d ago | 83% |  |
-| 177 | [ ] | GRADIUS origin collection (STEAM) | 16 | 20 | 80% (last 20) | Controller issues (63%) | 88% | 7d ago | 92% | [#479](https://github.com/GameNative/gamenative-compat/issues/479) |
-| 178 | [ ] | Aggelos (STEAM) | 15 | 20 | 75% (last 20) | No graphics (60%) | 88% | 17d ago | n/a | [#148](https://github.com/GameNative/gamenative-compat/issues/148) |
-| 179 | [ ] | Opus Magnum (STEAM) | 14 | 20 | 70% (last 20) | Does not open (55%) | 90% | 11d ago | n/a |  |
-| 180 | [ ] | Roguecraft DX (STEAM) | 13 | 20 | 65% (last 20) | Does not open (80%) | 100% | 2d ago | n/a |  |
-| 181 | [ ] | Control Ultimate Edition (GOG) | 13 | 20 | 65% (last 20) | Does not open (81%) | 71% | 10d ago | 70% |  |
-| 182 | [ ] | Hylics (STEAM) | 13 | 20 | 65% (last 20) | Controller issues (75%) | 97% | today | 97% |  |
-| 183 | [ ] | Hood Warfare 2 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (64%) | 71% | 3d ago | 92% |  |
-| 184 | [ ] | Jade Empire: Special Edition (GOG) | 13 | 20 | 65% (last 20) | Graphics glitches (50%) | 60% | 9d ago | n/a | [#276](https://github.com/GameNative/gamenative-compat/issues/276) |
-| 185 | [ ] | Ultimate Custom Night (STEAM) | 12 | 20 | 60% (last 20) | No graphics (64%) | 70% | 2d ago | 73% | [#182](https://github.com/GameNative/gamenative-compat/issues/182) |
-| 186 | [ ] | Car Mechanic Simulator 2018 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (83%) | 83% | today | 82% |  |
-| 187 | [ ] | Horizon Zero Dawn™ Complete Edition (STEAM) | 10 | 20 | 50% (last 20) | Does not open (50%) | 86% | 10d ago | 83% | [#90](https://github.com/GameNative/gamenative-compat/issues/90) |
-| 188 | [ ] | Yu-Gi-Oh!  Master Duel (STEAM) | 10 | 20 | 50% (last 20) | Does not open (73%) | 80% | today | 77% |  |
-| 189 | [ ] | CLANNAD (STEAM) | 10 | 20 | 50% (last 20) | No graphics (54%) | 83% | 3d ago | 86% |  |
-| 190 | [ ] | Capcom Arcade Stadium (STEAM) | 13 | 20 | 65% (last 20) | Does not open (82%) | 94% | 1d ago | 91% | [#140](https://github.com/GameNative/gamenative-compat/issues/140) |
-| 191 | [ ] | Russian Fishing 4 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (100%) | 94% | 2d ago | 92% | [#214](https://github.com/GameNative/gamenative-compat/issues/214) |
-| 192 | [ ] | Tabletop Simulator (STEAM) | 12 | 20 | 60% (last 20) | Does not open (40%) | 64% | 7d ago | 75% |  |
-| 193 | [ ] | Metro: Last Light Complete Edition (STEAM) | 12 | 20 | 60% (last 20) | Graphics glitches (42%) | 63% | 5d ago | 75% | [#188](https://github.com/GameNative/gamenative-compat/issues/188) |
-| 194 | [ ] | Metro Exodus (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 87% | 9d ago | n/a |  |
-| 195 | [ ] | Black Mesa (STEAM) | 11 | 20 | 55% (last 20) | Does not open (79%) | 64% | today | 88% | [#38](https://github.com/GameNative/gamenative-compat/issues/38) |
-| 196 | [ ] | LEGO® MARVEL's Avengers (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 76% | today | 77% |  |
-| 197 | [ ] | STEINS;GATE RE:BOOT (STEAM) | 13 | 20 | 65% (last 20) | Does not open (92%) | 83% | 4d ago | n/a | [#481](https://github.com/GameNative/gamenative-compat/issues/481) |
-| 198 | [ ] | Prince of Persia: Warrior Within (GOG) | 13 | 20 | 65% (last 20) | Does not open (50%) | 70% | 1d ago | n/a |  |
-| 199 | [ ] | Moonlighter (GOG) | 12 | 20 | 60% (last 20) | No graphics (69%) | 81% | 4d ago | 80% |  |
-| 200 | [ ] | HITMAN World of Assassination (STEAM) | 11 | 20 | 55% (last 20) | Does not open (80%) | 96% | today | 95% |  |
-| 201 | [ ] | Rivals of Aether II (STEAM) | 10 | 20 | 50% (last 20) | Does not open (62%) | 61% | 3d ago | 65% | [#512](https://github.com/GameNative/gamenative-compat/issues/512) |
-| 202 | [ ] | Heavy Rain (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (67%) | 94% | 3d ago | 96% |  |
-| 203 | [ ] | Sonic Origins (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | 68% | 1d ago | 63% |  |
-| 204 | [ ] | Dark Sector (STEAM) | 13 | 20 | 65% (last 20) | Does not open (50%) | 92% | 13d ago | 92% | [#163](https://github.com/GameNative/gamenative-compat/issues/163) |
-| 205 | [ ] | Sonic Superstars (STEAM) | 13 | 20 | 65% (last 20) | Does not open (80%) | 75% | 1d ago | 75% |  |
-| 206 | [ ] | Hotline Miami (GOG) | 12 | 20 | 60% (last 20) | Does not open (69%) | 82% | 1d ago | 93% | [#166](https://github.com/GameNative/gamenative-compat/issues/166) |
-| 207 | [ ] | Borderlands GOTY (STEAM) | 11 | 20 | 55% (last 20) | Does not open (95%) | 64% | 3d ago | n/a | [#48](https://github.com/GameNative/gamenative-compat/issues/48) |
-| 208 | [ ] | No More Heroes (STEAM) | 11 | 20 | 55% (last 20) | Does not open (75%) | 78% | 13d ago | 77% |  |
-| 209 | [ ] | Serious Sam 2 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 91% | today | 85% |  |
-| 210 | [ ] | Crystar (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (50%) | 73% | 9d ago | n/a |  |
-| 211 | [ ] | Warframe (STEAM) | 10 | 20 | 50% (last 20) | Does not open (83%) | 89% | 2d ago | 88% |  |
-| 212 | [ ] | STAR WARS™ Jedi Knight: Jedi Academy™ (STEAM) | 10 | 20 | 50% (last 20) | No graphics (78%) | 88% | 9d ago | 88% |  |
-| 213 | [ ] | Lost and Found Co. (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | 88% | 1d ago | 93% |  |
-| 214 | [ ] | State of Decay 2 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 75% | 5d ago | 85% | [#116](https://github.com/GameNative/gamenative-compat/issues/116) |
-| 215 | [ ] | Dying Light (EPIC) | 11 | 20 | 55% (last 20) | Does not open (83%) | 62% | 4d ago | 50% |  |
-| 216 | [ ] | DRAPLINE (STEAM) | 11 | 20 | 55% (last 20) | Does not open (100%) | 85% | 10d ago | n/a |  |
-| 217 | [ ] | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 96% | 3d ago | 89% |  |
-| 218 | [ ] | Capcom Arcade 2nd Stadium (STEAM) | 11 | 20 | 55% (last 20) | Does not open (88%) | 75% | 7d ago | n/a |  |
-| 219 | [ ] | Subnautica 2 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 97% | 1d ago | 100% | [#205](https://github.com/GameNative/gamenative-compat/issues/205) |
-| 220 | [ ] | Mega Man Star Force Legacy Collection (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (64%) | 61% | 5d ago | 58% |  |
-| 221 | [ ] | Romestead (STEAM) | 10 | 20 | 50% (last 20) | Does not open (60%) | 71% | 1d ago | 64% | [#164](https://github.com/GameNative/gamenative-compat/issues/164) |
-| 222 | [ ] | Human Fall Flat (STEAM) | 10 | 20 | 50% (last 20) | Does not open (44%) | 60% | 6d ago | 68% |  |
-| 223 | [ ] | Sven Co-op (STEAM) | 10 | 20 | 50% (last 20) | Does not open (80%) | 79% | today | n/a |  |
-| 224 | [ ] | Fishing Planet (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 61% | today | 75% | [#458](https://github.com/GameNative/gamenative-compat/issues/458) |
-| 225 | [ ] | Lost Planet: Extreme Condition (STEAM) | 11 | 20 | 55% (last 20) | Does not open (73%) | 67% | 3d ago | 60% | [#173](https://github.com/GameNative/gamenative-compat/issues/173) |
-| 226 | [ ] | Assault Android Cactus (STEAM) | 11 | 20 | 55% (last 20) | Does not open (70%) | 80% | 4d ago | 82% |  |
-| 227 | [ ] | Dead Island (STEAM) | 11 | 20 | 55% (last 20) | Does not open (89%) | 74% | 8d ago | 65% | [#437](https://github.com/GameNative/gamenative-compat/issues/437) |
-| 228 | [ ] | Moonlight Peaks (STEAM) | 11 | 20 | 55% (last 20) | Does not open (80%) | 91% | 3d ago | 90% | [#426](https://github.com/GameNative/gamenative-compat/issues/426) |
-| 229 | [ ] | Akane (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (50%) | 94% | today | 93% |  |
-| 230 | [ ] | LEGO® Builder's Journey (EPIC) | 10 | 20 | 50% (last 20) | No graphics (63%) | 77% | 11d ago | 82% |  |
-| 231 | [ ] | DDNet (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 75% | 3d ago | 77% |  |
-| 232 | [ ] | Darksiders (STEAM) | 11 | 20 | 55% (last 20) | Does not open (45%) | 70% | 9d ago | 72% | [#56](https://github.com/GameNative/gamenative-compat/issues/56) |
-| 233 | [ ] | Killing Floor (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (100%) | 82% | 6d ago | 74% |  |
-| 234 | [ ] | Timberborn (STEAM) | 11 | 20 | 55% (last 20) | No graphics (75%) | 70% | 4d ago | n/a |  |
-| 235 | [ ] | Secrets of Grindea (STEAM) | 10 | 20 | 50% (last 20) | Does not open (77%) | 95% | today | 95% | [#169](https://github.com/GameNative/gamenative-compat/issues/169) |
-| 236 | [ ] | Brothers - A Tale of Two Sons (EPIC) | 10 | 20 | 50% (last 20) | Does not open (55%) | 71% | 3d ago | n/a |  |
-| 237 | [ ] | Turbo Overkill (STEAM) | 10 | 20 | 50% (last 20) | No graphics (90%) | 80% | today | n/a |  |
-| 238 | [ ] | Sons Of The Forest (STEAM) | 10 | 20 | 50% (last 20) | Does not open (63%) | 68% | 1d ago | 65% |  |
-| 239 | [ ] | SKALD: Against the Black Priory (STEAM) | 10 | 20 | 50% (last 20) | Graphics glitches (60%) | 92% | 1d ago | 90% |  |
+| 1 | [ ] | Blasphemous (STEAM) | 82 | 149 | 55% (14d) | Does not open (56%) | 81% | today | 78% |  |
+| 2 | [ ] | Spyro™ Reignited Trilogy (STEAM) | 75 | 118 | 64% (14d) | Does not open (75%) | 89% | today | 89% |  |
+| 3 | [ ] | Terraria (STEAM) | 57 | 87 | 66% (14d) | Does not open (51%) | 65% | today | 69% |  |
+| 4 | [ ] | Halo: The Master Chief Collection (STEAM) | 90 | 152 | 59% (since fix) | Does not open (47%) | 73% | today | 69% |  |
+| 5 | [ ] | Grand Theft Auto V Legacy (STEAM) | 192 | 258 | 74% (since fix) | Does not open (86%) | 86% | today | 85% |  |
+| 6 | [ ] | Sleeping Dogs: Definitive Edition (STEAM) | 52 | 78 | 67% (14d) | Does not open (60%) | 94% | today | 94% |  |
+| 7 | [ ] | The Elder Scrolls V: Skyrim (STEAM) | 49 | 71 | 69% (14d) | Does not open (56%) | 84% | today | 81% |  |
+| 8 | [ ] | Call of Duty: Black Ops III (STEAM) | 41 | 52 | 79% (14d) | Does not open (83%) | 71% | today | 69% |  |
+| 9 | [ ] | Clair Obscur: Expedition 33 (STEAM) | 39 | 56 | 70% (14d) | Does not open (49%) | 72% | today | 76% |  |
+| 10 | [ ] | Baldur's Gate 3 (STEAM) | 35 | 53 | 66% (14d) | Does not open (74%) | 77% | today | 79% |  |
+| 11 | [ ] | Valheim (STEAM) | 118 | 199 | 59% (since fix) | Does not open (53%) | 80% | today | 81% |  |
+| 12 | [ ] | STAR WARS™ Knights of the Old Republic™ (STEAM) | 28 | 34 | 82% (14d) | Does not open (55%) | 91% | today | 94% |  |
+| 13 | [ ] | Half-Life (STEAM) | 27 | 50 | 54% (14d) | Does not open (60%) | 78% | today | 78% |  |
+| 14 | [ ] | ASTRONEER (STEAM) | 26 | 52 | 50% (14d) | Does not open (72%) | 79% | today | 77% |  |
+| 15 | [ ] | Grand Theft Auto V Enhanced (STEAM) | 23 | 24 | 96% (14d) | Does not open (89%) | 80% | today | 82% |  |
+| 16 | [ ] | Red Dead Redemption 2 (STEAM) | 76 | 129 | 59% (since fix) | Does not open (91%) | 81% | today | 81% |  |
+| 17 | [ ] | FINAL FANTASY VIII - REMASTERED (STEAM) | 20 | 31 | 65% (14d) | Does not open (66%) | 83% | today | 87% |  |
+| 18 | [ ] | STAR WARS™: The Force Unleashed™ Ultimate Sith Edition (STEAM) | 20 | 23 | 87% (14d) | Controller issues (35%) | 64% | today | 57% |  |
+| 19 | [ ] | Fallout 3: Game of the Year Edition (GOG) | 19 | 30 | 63% (14d) | Does not open (46%) | 80% | 1d ago | 75% |  |
+| 20 | [ ] | Counter-Strike 2 (STEAM) | 84 | 135 | 62% (since fix) | Does not open (69%) | 63% | today | 65% | [#10](https://github.com/GameNative/gamenative-compat/issues/10) |
+| 21 | [ ] | Tetris® Effect: Connected (STEAM) | 18 | 30 | 60% (14d) | Does not open (69%) | 93% | today | 93% |  |
+| 22 | [ ] | Assetto Corsa (STEAM) | 18 | 33 | 55% (14d) | Does not open (44%) | 77% | 1d ago | 76% |  |
+| 23 | [ ] | Fallout: New Vegas (EPIC) | 18 | 20 | 90% (last 20) | Does not open (69%) | 79% | 1d ago | 78% |  |
+| 24 | [ ] | Crash Bandicoot™ N. Sane Trilogy (STEAM) | 17 | 29 | 59% (14d) | Does not open (82%) | 70% | 1d ago | 61% |  |
+| 25 | [ ] | ROB RUN (STEAM) | 17 | 34 | 50% (14d) | Does not open (75%) | 77% | 1d ago | 75% | [#533](https://github.com/GameNative/gamenative-compat/issues/533) |
+| 26 | [ ] | Star Wars: Battlefront 2 (Classic, 2005) (STEAM) | 17 | 26 | 65% (14d) | Does not open (73%) | 73% | today | 77% | [#443](https://github.com/GameNative/gamenative-compat/issues/443) |
+| 27 | [ ] | War Thunder (STEAM) | 17 | 20 | 85% (last 20) | Does not open (93%) | 61% | 6d ago | 64% | [#198](https://github.com/GameNative/gamenative-compat/issues/198) |
+| 28 | [ ] | The Sims™ 4 (STEAM) | 52 | 75 | 69% (since fix) | Does not open (86%) | 61% | today | 63% | [#503](https://github.com/GameNative/gamenative-compat/issues/503) |
+| 29 | [ ] | Rocket League (STEAM) | 16 | 20 | 80% (last 20) | Does not open (80%) | 76% | today | 75% |  |
+| 30 | [ ] | Devil May Cry 5 (STEAM) | 15 | 27 | 56% (14d) | Does not open (86%) | 68% | today | 71% |  |
+| 31 | [ ] | The Forest (STEAM) | 15 | 20 | 75% (14d) | Does not open (63%) | 87% | today | 86% |  |
+| 32 | [ ] | Graveyard Keeper (EPIC) | 14 | 21 | 67% (14d) | Does not open (83%) | 61% | today | 58% |  |
+| 33 | [ ] | METAL GEAR SOLID: Peace Walker - Master Collection Version (STEAM) | 19 | 20 | 95% (last 20) | Does not open (79%) | 97% | 2d ago | 94% | [#485](https://github.com/GameNative/gamenative-compat/issues/485) |
+| 34 | [ ] | Resident Evil 3 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (75%) | 85% | today | 87% |  |
+| 35 | [ ] | STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™ (STEAM) | 15 | 20 | 75% (last 20) | No graphics (51%) | 94% | today | 92% | [#565](https://github.com/GameNative/gamenative-compat/issues/565) |
+| 36 | [ ] | Garry's Mod (STEAM) | 40 | 71 | 56% (since fix) | Does not open (77%) | 67% | today | 69% | [#450](https://github.com/GameNative/gamenative-compat/issues/450) |
+| 37 | [ ] | Moonlighter (EPIC) | 19 | 20 | 95% (last 20) | No graphics (63%) | 94% | today | 100% | [#152](https://github.com/GameNative/gamenative-compat/issues/152) |
+| 38 | [ ] | Factorio (STEAM) | 11 | 21 | 52% (14d) | Does not open (53%) | 85% | today | 83% |  |
+| 39 | [ ] | BioShock: Legacy Edition (EPIC) | 11 | 22 | 50% (14d) | Does not open (50%) | 75% | today | 74% |  |
+| 40 | [ ] | Grand Theft Auto V Enhanced (EPIC) | 18 | 20 | 90% (last 20) | Does not open (89%) | 69% | 1d ago | 53% |  |
+| 41 | [ ] | Ultra Street Fighter IV (STEAM) | 12 | 20 | 60% (last 20) | Does not open (52%) | 86% | today | 88% |  |
+| 42 | [ ] | Mass Effect™ Legendary Edition (STEAM) | 36 | 68 | 53% (since fix) | Does not open (59%) | 90% | today | 92% |  |
+| 43 | [ ] | Grand Theft Auto V (EPIC) | 14 | 20 | 70% (last 20) | Does not open (86%) | 90% | 5d ago | 87% | [#509](https://github.com/GameNative/gamenative-compat/issues/509) |
+| 44 | [ ] | One More Lawn (STEAM) | 16 | 20 | 80% (last 20) | Does not open (67%) | 64% | today | 61% | [#592](https://github.com/GameNative/gamenative-compat/issues/592) |
+| 45 | [ ] | FINAL FANTASY XV WINDOWS EDITION (STEAM) | 14 | 20 | 70% (last 20) | Does not open (91%) | 71% | 3d ago | 71% | [#240](https://github.com/GameNative/gamenative-compat/issues/240) |
+| 46 | [ ] | Resident Evil 7 Biohazard (STEAM) | 13 | 20 | 65% (last 20) | Does not open (72%) | 79% | 1d ago | 78% |  |
+| 47 | [ ] | Dumpster Gang (STEAM) | 12 | 20 | 60% (last 20) | Does not open (67%) | 77% | 2d ago | 88% |  |
+| 48 | [ ] | 7 Days to Die (STEAM) | 11 | 20 | 55% (last 20) | Does not open (67%) | 87% | today | 88% |  |
+| 49 | [ ] | Lethal Company (STEAM) | 11 | 20 | 55% (last 20) | Does not open (56%) | 81% | 3d ago | 82% |  |
+| 50 | [ ] | American Truck Simulator (STEAM) | 13 | 20 | 65% (last 20) | Does not open (65%) | 79% | today | 72% |  |
+| 51 | [ ] | Control Ultimate Edition (STEAM) | 10 | 20 | 50% (last 20) | Does not open (62%) | 80% | today | 77% |  |
+| 52 | [ ] | Door Kickers: Action Squad (STEAM) | 12 | 20 | 60% (last 20) | No graphics (58%) | 97% | today | 96% |  |
+| 53 | [ ] | Ratchet & Clank: Rift Apart (STEAM) | 17 | 20 | 85% (last 20) | Does not open (68%) | 66% | today | 70% |  |
+| 54 | [ ] | just volleyball (STEAM) | 13 | 20 | 65% (last 20) | Does not open (78%) | 90% | today | 94% |  |
+| 55 | [ ] | Marvel’s Spider-Man Remastered (STEAM) | 11 | 20 | 55% (last 20) | Does not open (39%) | 74% | today | 75% |  |
+| 56 | [ ] | Dead Space (STEAM) | 14 | 20 | 70% (last 20) | Does not open (59%) | 68% | 4d ago | 67% | [#131](https://github.com/GameNative/gamenative-compat/issues/131) |
+| 57 | [ ] | Injustice™ 2 (STEAM) | 14 | 20 | 70% (last 20) | Does not open (94%) | 61% | today | 54% |  |
+| 58 | [ ] | Stellar Blade™ (STEAM) | 18 | 20 | 90% (last 20) | Does not open (50%) | 79% | 3d ago | 75% |  |
+| 59 | [ ] | SurrounDead (STEAM) | 14 | 20 | 70% (last 20) | Controller issues (73%) | 91% | today | 96% |  |
+| 60 | [ ] | Castlevania Advance Collection (STEAM) | 13 | 20 | 65% (last 20) | Controller issues (96%) | 97% | today | 97% | [#492](https://github.com/GameNative/gamenative-compat/issues/492) |
+| 61 | [ ] | DiRT Rally (STEAM) | 12 | 20 | 60% (last 20) | Does not open (84%) | 95% | today | 96% |  |
+| 62 | [ ] | Five Nights at Freddy's: Into the Pit (EPIC) | 11 | 20 | 55% (last 20) | Does not open (68%) | 81% | today | 88% | [#53](https://github.com/GameNative/gamenative-compat/issues/53) |
+| 63 | [ ] | Crypt of the NecroDancer (STEAM) | 10 | 20 | 50% (last 20) | Does not open (47%) | 85% | today | 84% |  |
+| 64 | [ ] | Darkest Dungeon® (EPIC) | 11 | 20 | 55% (last 20) | Does not open (58%) | 73% | today | 59% | [#510](https://github.com/GameNative/gamenative-compat/issues/510) |
+| 65 | [ ] | Borderlands 3 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (54%) | 80% | today | 85% | [#88](https://github.com/GameNative/gamenative-compat/issues/88) |
+| 66 | [ ] | Grand Theft Auto: Vice City (STEAM) | 11 | 20 | 55% (last 20) | Does not open (45%) | 67% | today | 57% |  |
+| 67 | [ ] | Last Epoch (STEAM) | 10 | 20 | 50% (last 20) | Does not open (84%) | 74% | 1d ago | 73% | [#579](https://github.com/GameNative/gamenative-compat/issues/579) |
+| 68 | [ ] | Cry of Fear (STEAM) | 16 | 20 | 80% (last 20) | Does not open (46%) | 68% | 2d ago | 69% |  |
+| 69 | [ ] | Alabaster Dawn (STEAM) | 15 | 20 | 75% (last 20) | Controller issues (37%) | 64% | today | 67% |  |
+| 70 | [ ] | Deadlock (STEAM) | 11 | 20 | 55% (last 20) | Does not open (49%) | 78% | today | 73% |  |
+| 71 | [ ] | METAL GEAR SOLID - Master Collection Version (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (92%) | 85% | today | 82% | [#33](https://github.com/GameNative/gamenative-compat/issues/33) |
+| 72 | [ ] | Overcooked! 2 (EPIC) | 14 | 20 | 70% (last 20) | Does not open (93%) | 83% | 10d ago | 75% |  |
+| 73 | [ ] | Guild Wars 2® (STEAM) | 13 | 20 | 65% (last 20) | Does not open (65%) | 87% | 3d ago | 93% |  |
+| 74 | [ ] | Doki Doki Literature Club Plus! (EPIC) | 11 | 20 | 55% (last 20) | Does not open (58%) | 70% | today | 58% |  |
+| 75 | [ ] | Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars (STEAM) | 10 | 20 | 50% (last 20) | Does not open (67%) | 100% | 1d ago | 100% |  |
+| 76 | [ ] | Melvor Idle 2: A RuneScape Adventure (STEAM) | 10 | 20 | 50% (last 20) | Does not open (86%) | 83% | today | 86% | [#543](https://github.com/GameNative/gamenative-compat/issues/543) |
+| 77 | [ ] | Dungeon Rampage Remastered (STEAM) | 19 | 20 | 95% (last 20) | Does not open (47%) | 67% | 1d ago | n/a |  |
+| 78 | [ ] | The Elder Scrolls III: Morrowind (STEAM) | 16 | 20 | 80% (last 20) | Does not open (88%) | 62% | 2d ago | 63% | [#19](https://github.com/GameNative/gamenative-compat/issues/19) |
+| 79 | [ ] | Cave Story+ (STEAM) | 18 | 20 | 90% (last 20) | Does not open (65%) | 93% | today | 94% | [#494](https://github.com/GameNative/gamenative-compat/issues/494) |
+| 80 | [ ] | Need for Speed™ Hot Pursuit Remastered (STEAM) | 18 | 28 | 64% (since fix) | Does not open (100%) | 71% | 9d ago | 78% | [#193](https://github.com/GameNative/gamenative-compat/issues/193) |
+| 81 | [ ] | Mortal Kombat 11 (STEAM) | 18 | 20 | 90% (last 20) | Does not open (74%) | 64% | today | 61% | [#569](https://github.com/GameNative/gamenative-compat/issues/569) |
+| 82 | [ ] | STORY OF SEASONS: Grand Bazaar (STEAM) | 18 | 32 | 56% (since fix) | Controller issues (73%) | 89% | 1d ago | 100% | [#427](https://github.com/GameNative/gamenative-compat/issues/427) |
+| 83 | [ ] | No, I'm not a Human (STEAM) | 10 | 20 | 50% (last 20) | Does not open (68%) | 90% | 1d ago | 87% |  |
+| 84 | [ ] | Battlefield: Bad Company™ 2 (STEAM) | 16 | 20 | 80% (last 20) | Does not open (63%) | 68% | 1d ago | 57% | [#593](https://github.com/GameNative/gamenative-compat/issues/593) |
+| 85 | [ ] | Astral Party  (STEAM) | 15 | 20 | 75% (last 20) | Does not open (88%) | 89% | today | 88% |  |
+| 86 | [ ] | Prince of Persia®: The Sands of Time (GOG) | 13 | 20 | 65% (last 20) | Does not open (57%) | 75% | 4d ago | 65% |  |
+| 87 | [ ] | Alien: Isolation (EPIC) | 11 | 20 | 55% (last 20) | Does not open (79%) | 69% | 10d ago | 63% |  |
+| 88 | [ ] | Milki Delivery (STEAM) | 11 | 20 | 55% (last 20) | Does not open (64%) | 97% | 3d ago | 95% |  |
+| 89 | [ ] | Mafia: Definitive Edition (STEAM) | 16 | 20 | 80% (last 20) | Does not open (92%) | 62% | 3d ago | 64% | [#586](https://github.com/GameNative/gamenative-compat/issues/586) |
+| 90 | [ ] | BATTLETECH (STEAM) | 14 | 20 | 70% (last 20) | Does not open (50%) | 81% | today | 75% |  |
+| 91 | [ ] | Rune Factory 3 Special (STEAM) | 13 | 20 | 65% (last 20) | Does not open (89%) | 95% | 2d ago | 100% |  |
+| 92 | [ ] | Stardew Valley (GOG) | 11 | 20 | 55% (last 20) | Controller issues (67%) | 67% | 4d ago | 68% |  |
+| 93 | [ ] | Prey (STEAM) | 11 | 20 | 55% (last 20) | Does not open (53%) | 76% | today | 76% |  |
+| 94 | [ ] | Detroit: Become Human (STEAM) | 19 | 20 | 95% (last 20) | Does not open (80%) | 61% | 3d ago | 75% | [#50](https://github.com/GameNative/gamenative-compat/issues/50) |
+| 95 | [ ] | Bad Cheese (EPIC) | 14 | 20 | 70% (last 20) | Does not open (94%) | 67% | 21d ago | 60% | [#560](https://github.com/GameNative/gamenative-compat/issues/560) |
+| 96 | [ ] | Legacy of Kain: Defiance Remastered (STEAM) | 13 | 20 | 65% (last 20) | Controller issues (69%) | 93% | 5d ago | n/a |  |
+| 97 | [ ] | Fable - The Lost Chapters (STEAM) | 11 | 20 | 55% (last 20) | Does not open (41%) | 81% | today | 79% | [#79](https://github.com/GameNative/gamenative-compat/issues/79) |
+| 98 | [ ] | Tales of ARISE (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (61%) | 92% | 8d ago | 97% |  |
+| 99 | [ ] | METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version (STEAM) | 14 | 20 | 70% (last 20) | Does not open (59%) | 64% | 6d ago | 50% |  |
+| 100 | [ ] | HELLDIVERS™ (STEAM) | 12 | 20 | 60% (last 20) | Does not open (72%) | 61% | 1d ago | 74% | [#39](https://github.com/GameNative/gamenative-compat/issues/39) |
+| 101 | [ ] | Fallout 3 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (57%) | 67% | 1d ago | 60% |  |
+| 102 | [ ] | Aniimo (STEAM) | 15 | 20 | 75% (last 20) | Does not open (79%) | 84% | 12d ago | 85% | [#495](https://github.com/GameNative/gamenative-compat/issues/495) |
+| 103 | [ ] | PAC-MAN WORLD Re-PAC (STEAM) | 15 | 20 | 75% (last 20) | Controller issues (50%) | 92% | today | 90% |  |
+| 104 | [ ] | Disgaea 5 Complete (STEAM) | 16 | 20 | 80% (last 20) | Does not open (72%) | 86% | 5d ago | 90% | [#77](https://github.com/GameNative/gamenative-compat/issues/77) |
+| 105 | [ ] | TBH: Task Bar Hero (STEAM) | 13 | 20 | 65% (last 20) | Does not open (48%) | 76% | 1d ago | 74% | [#40](https://github.com/GameNative/gamenative-compat/issues/40) |
+| 106 | [ ] | Peggle Deluxe (STEAM) | 12 | 22 | 55% (since fix) | Does not open (88%) | 69% | today | 65% | [#433](https://github.com/GameNative/gamenative-compat/issues/433) |
+| 107 | [ ] | Supermarket Together (STEAM) | 18 | 20 | 90% (last 20) | Does not open (58%) | 75% | 11d ago | 64% | [#515](https://github.com/GameNative/gamenative-compat/issues/515) |
+| 108 | [ ] | Palia (STEAM) | 16 | 20 | 80% (last 20) | Does not open (63%) | 82% | today | 76% | [#267](https://github.com/GameNative/gamenative-compat/issues/267) |
+| 109 | [ ] | Freddy Fazbear's Pizzeria Simulator (STEAM) | 16 | 20 | 80% (last 20) | Does not open (72%) | 87% | 3d ago | 92% | [#411](https://github.com/GameNative/gamenative-compat/issues/411) |
+| 110 | [ ] | Slow Roads (STEAM) | 15 | 20 | 75% (last 20) | Does not open (36%) | 60% | 1d ago | 70% | [#582](https://github.com/GameNative/gamenative-compat/issues/582) |
+| 111 | [ ] | Dishonored 2 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (95%) | 76% | 1d ago | 72% | [#353](https://github.com/GameNative/gamenative-compat/issues/353) |
+| 112 | [ ] | DEAD OR ALIVE 6 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (92%) | 70% | 8d ago | n/a |  |
+| 113 | [ ] | LEGO® Star Wars™: The Skywalker Saga (EPIC) | 10 | 20 | 50% (last 20) | Does not open (90%) | 76% | 5d ago | 71% | [#507](https://github.com/GameNative/gamenative-compat/issues/507) |
+| 114 | [ ] | Minecraft Dungeons II (STEAM) | 16 | 20 | 80% (last 20) | Does not open (81%) | 68% | 6d ago | 74% | [#418](https://github.com/GameNative/gamenative-compat/issues/418) |
+| 115 | [ ] | SnowRunner (STEAM) | 15 | 20 | 75% (last 20) | Does not open (93%) | 79% | 1d ago | 84% | [#130](https://github.com/GameNative/gamenative-compat/issues/130) |
+| 116 | [ ] | Sable (EPIC) | 13 | 20 | 65% (last 20) | No graphics (53%) | 88% | 5d ago | 93% |  |
+| 117 | [ ] | Being a DIK (STEAM) | 10 | 20 | 50% (last 20) | Does not open (69%) | 79% | 1d ago | 76% |  |
+| 118 | [ ] | A Plague Tale: Innocence (STEAM) | 19 | 20 | 95% (last 20) | Does not open (78%) | 79% | today | 87% | [#64](https://github.com/GameNative/gamenative-compat/issues/64) |
+| 119 | [ ] | Caravan SandWitch (EPIC) | 12 | 20 | 60% (last 20) | Does not open (67%) | 77% | 1d ago | 81% |  |
+| 120 | [ ] | HuniePop (STEAM) | 12 | 20 | 60% (last 20) | Does not open (76%) | 91% | 2d ago | 91% |  |
+| 121 | [ ] | SONIC X SHADOW GENERATIONS (STEAM) | 10 | 20 | 50% (last 20) | Does not open (83%) | 78% | today | 80% |  |
+| 122 | [ ] | Saints Row: The Third (STEAM) | 20 | 20 | 100% (last 20) | Does not open (88%) | 64% | 2d ago | 62% | [#27](https://github.com/GameNative/gamenative-compat/issues/27) |
+| 123 | [ ] | Cyberpunk 2077 (EPIC) | 18 | 20 | 90% (last 20) | Does not open (69%) | 73% | 16d ago | 74% | [#422](https://github.com/GameNative/gamenative-compat/issues/422) |
+| 124 | [ ] | LET IT DIE (STEAM) | 15 | 20 | 75% (last 20) | Does not open (92%) | 80% | 5d ago | n/a | [#566](https://github.com/GameNative/gamenative-compat/issues/566) |
+| 125 | [ ] | Dota 2 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (79%) | 79% | 3d ago | 77% |  |
+| 126 | [ ] | Higurashi When They Cry Hou - Ch.1 Onikakushi (STEAM) | 11 | 20 | 55% (last 20) | No graphics (62%) | 76% | 3d ago | 74% |  |
+| 127 | [ ] | No Socks RPG (STEAM) | 11 | 20 | 55% (last 20) | Graphics glitches (100%) | 82% | 2d ago | n/a |  |
+| 128 | [ ] | Beat Saber (STEAM) | 18 | 20 | 90% (last 20) | Does not open (58%) | 60% | 2d ago | 57% | [#136](https://github.com/GameNative/gamenative-compat/issues/136) |
+| 129 | [ ] | MapleStory (STEAM) | 14 | 20 | 70% (last 20) | Does not open (75%) | 88% | 2d ago | n/a | [#553](https://github.com/GameNative/gamenative-compat/issues/553) |
+| 130 | [ ] | Super Battle Golf (STEAM) | 13 | 20 | 65% (last 20) | Does not open (83%) | 95% | today | 96% |  |
+| 131 | [ ] | HOT WHEELS UNLEASHED™ (EPIC) | 13 | 20 | 65% (last 20) | Does not open (50%) | 83% | 3d ago | 82% |  |
+| 132 | [ ] | Street Fighter™ 6 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (78%) | 79% | 5d ago | 83% |  |
+| 133 | [ ] | Prince of Persia: The Sands of Time (STEAM) | 12 | 20 | 60% (last 20) | Controller issues (57%) | 60% | today | 58% |  |
+| 134 | [ ] | Call of Duty: World at War (STEAM) | 10 | 20 | 50% (last 20) | Does not open (48%) | 70% | today | 66% | [#66](https://github.com/GameNative/gamenative-compat/issues/66) |
+| 135 | [ ] | Unturned (STEAM) | 12 | 20 | 60% (last 20) | Does not open (58%) | 80% | today | 81% |  |
+| 136 | [ ] | Yakuza: Like a Dragon (STEAM) | 12 | 20 | 60% (last 20) | Does not open (60%) | 68% | 2d ago | 77% |  |
+| 137 | [ ] | The Outer Worlds (EPIC) | 12 | 20 | 60% (last 20) | Does not open (90%) | 90% | 4d ago | n/a |  |
+| 138 | [ ] | Dishonored - Definitive Edition (EPIC) | 10 | 20 | 50% (last 20) | Does not open (92%) | 61% | 12d ago | 70% |  |
+| 139 | [ ] | River City Girls (EPIC) | 10 | 20 | 50% (last 20) | Does not open (52%) | 65% | today | 57% | [#550](https://github.com/GameNative/gamenative-compat/issues/550) |
+| 140 | [ ] | No Rest for the Wicked (STEAM) | 10 | 20 | 50% (last 20) | Does not open (70%) | 71% | 1d ago | 68% |  |
+| 141 | [ ] | Beyond: Two Souls (STEAM) | 14 | 20 | 70% (last 20) | Does not open (65%) | 73% | 4d ago | 64% | [#438](https://github.com/GameNative/gamenative-compat/issues/438) |
+| 142 | [ ] | Return to Monkey Island (STEAM) | 14 | 20 | 70% (last 20) | No graphics (69%) | 75% | 4d ago | n/a |  |
+| 143 | [ ] | Age of Empires II (2013) (STEAM) | 13 | 20 | 65% (last 20) | Does not open (63%) | 83% | 1d ago | 85% |  |
+| 144 | [ ] | Football Manager 27 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (75%) | 88% | 2d ago | 85% |  |
+| 145 | [ ] | MX Bikes (STEAM) | 11 | 20 | 55% (last 20) | Does not open (44%) | 78% | 1d ago | 91% |  |
+| 146 | [ ] | Worms Armageddon (STEAM) | 10 | 20 | 50% (last 20) | Does not open (50%) | 68% | 1d ago | 65% |  |
+| 147 | [ ] | Elite Dangerous (STEAM) | 18 | 20 | 90% (last 20) | Does not open (86%) | 77% | 2d ago | n/a | [#132](https://github.com/GameNative/gamenative-compat/issues/132) |
+| 148 | [ ] | Monster Hunter Wilds (STEAM) | 18 | 20 | 90% (last 20) | Does not open (33%) | 83% | 6d ago | 81% | [#161](https://github.com/GameNative/gamenative-compat/issues/161) |
+| 149 | [ ] | Changed (STEAM) | 16 | 20 | 80% (last 20) | Does not open (61%) | 68% | today | 67% | [#529](https://github.com/GameNative/gamenative-compat/issues/529) |
+| 150 | [ ] | Big Walk (STEAM) | 16 | 20 | 80% (last 20) | Does not open (65%) | 74% | 1d ago | 77% |  |
+| 151 | [ ] | Dead Rising 2 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (88%) | 72% | 10d ago | 85% |  |
+| 152 | [ ] | GRID Autosport (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 100% | 2d ago | 100% |  |
+| 153 | [ ] | ABZU (EPIC) | 10 | 20 | 50% (last 20) | Does not open (71%) | 76% | 11d ago | 78% |  |
+| 154 | [ ] | STAR WARS™ Republic Commando (STEAM) | 18 | 20 | 90% (last 20) | Does not open (87%) | 91% | 2d ago | 91% | [#106](https://github.com/GameNative/gamenative-compat/issues/106) |
+| 155 | [ ] | FINAL FANTASY VII REBIRTH (STEAM) | 17 | 20 | 85% (last 20) | Does not open (81%) | 85% | 1d ago | 93% | [#158](https://github.com/GameNative/gamenative-compat/issues/158) |
+| 156 | [ ] | Half-Life: Blue Shift (STEAM) | 17 | 20 | 85% (last 20) | Does not open (93%) | 62% | 26d ago | 73% | [#305](https://github.com/GameNative/gamenative-compat/issues/305) |
+| 157 | [ ] | Max Payne (STEAM) | 12 | 20 | 60% (last 20) | Controller issues (52%) | 73% | 2d ago | 79% |  |
+| 158 | [ ] | Digimon Survive (STEAM) | 12 | 20 | 60% (last 20) | Controller issues (88%) | 93% | 3d ago | 95% |  |
+| 159 | [ ] | Mortal Shell (EPIC) | 12 | 20 | 60% (last 20) | Does not open (64%) | 64% | 8d ago | 62% |  |
+| 160 | [ ] | METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version (STEAM) | 10 | 20 | 50% (last 20) | Does not open (71%) | 92% | 4d ago | 91% |  |
+| 161 | [ ] | Limbus Company (STEAM) | 10 | 20 | 50% (last 20) | Does not open (78%) | 71% | 1d ago | 67% |  |
+| 162 | [ ] | Gunfire Reborn (STEAM) | 17 | 20 | 85% (last 20) | Does not open (93%) | 96% | 5d ago | 95% | [#46](https://github.com/GameNative/gamenative-compat/issues/46) |
+| 163 | [ ] | Stick It to the Stickman (STEAM) | 16 | 20 | 80% (last 20) | Does not open (86%) | 75% | 11d ago | 67% |  |
+| 164 | [ ] | Torchlight II (EPIC) | 15 | 20 | 75% (last 20) | Does not open (89%) | 80% | 10d ago | 80% | [#444](https://github.com/GameNative/gamenative-compat/issues/444) |
+| 165 | [ ] | Alex Kidd in Miracle World DX (EPIC) | 12 | 20 | 60% (last 20) | Does not open (81%) | 92% | 2d ago | 84% | [#127](https://github.com/GameNative/gamenative-compat/issues/127) |
+| 166 | [ ] | G.I. Joe Wrath of Cobra (EPIC) | 12 | 20 | 60% (last 20) | Does not open (76%) | 73% | 11d ago | n/a | [#536](https://github.com/GameNative/gamenative-compat/issues/536) |
+| 167 | [ ] | Gothic 1 Classic (STEAM) | 12 | 20 | 60% (last 20) | Does not open (69%) | 73% | 5d ago | 75% |  |
+| 168 | [ ] | Resident Evil Village (STEAM) | 11 | 20 | 55% (last 20) | Does not open (64%) | 85% | 1d ago | 84% |  |
+| 169 | [ ] | LEGO® Batman™: Legacy of the Dark Knight (STEAM) | 10 | 20 | 50% (last 20) | Does not open (75%) | 83% | today | 85% |  |
+| 170 | [ ] | Sonic Lost World (STEAM) | 10 | 20 | 50% (last 20) | No graphics (73%) | 97% | 5d ago | 95% | [#513](https://github.com/GameNative/gamenative-compat/issues/513) |
+| 171 | [ ] | MELTY BLOOD Actress Again Current Code (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 83% | 2d ago | 83% |  |
+| 172 | [ ] | ZONE OF THE ENDERS THE 2nd RUNNER : MARS / ANUBIS ZONE OF THE ENDERS : MARS (STEAM) | 15 | 20 | 75% (last 20) | Does not open (81%) | 82% | 3d ago | n/a | [#386](https://github.com/GameNative/gamenative-compat/issues/386) |
+| 173 | [ ] | Opus Magnum (STEAM) | 14 | 20 | 70% (last 20) | Does not open (55%) | 92% | 12d ago | n/a |  |
+| 174 | [ ] | Roguecraft DX (STEAM) | 13 | 20 | 65% (last 20) | Does not open (80%) | 100% | 3d ago | n/a |  |
+| 175 | [ ] | Hood Warfare 2 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (64%) | 67% | 4d ago | 85% |  |
+| 176 | [ ] | Car Mechanic Simulator 2018 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (83%) | 83% | 1d ago | 83% |  |
+| 177 | [ ] | Deliver At All Costs (EPIC) | 11 | 20 | 55% (last 20) | Does not open (56%) | 82% | today | 93% | [#538](https://github.com/GameNative/gamenative-compat/issues/538) |
+| 178 | [ ] | Horizon Zero Dawn™ Complete Edition (STEAM) | 10 | 20 | 50% (last 20) | Does not open (49%) | 86% | 11d ago | 83% | [#90](https://github.com/GameNative/gamenative-compat/issues/90) |
+| 179 | [ ] | Aggelos (STEAM) | 15 | 20 | 75% (last 20) | No graphics (60%) | 88% | 18d ago | n/a | [#148](https://github.com/GameNative/gamenative-compat/issues/148) |
+| 180 | [ ] | Control Ultimate Edition (GOG) | 13 | 20 | 65% (last 20) | Does not open (81%) | 76% | 11d ago | 73% |  |
+| 181 | [ ] | Capcom Arcade Stadium (STEAM) | 13 | 20 | 65% (last 20) | Does not open (82%) | 94% | 2d ago | 91% | [#140](https://github.com/GameNative/gamenative-compat/issues/140) |
+| 182 | [ ] | Hylics (STEAM) | 13 | 20 | 65% (last 20) | Controller issues (75%) | 97% | 1d ago | 97% |  |
+| 183 | [ ] | Ultimate Custom Night (STEAM) | 12 | 20 | 60% (last 20) | No graphics (64%) | 67% | 3d ago | 69% | [#182](https://github.com/GameNative/gamenative-compat/issues/182) |
+| 184 | [ ] | Metro: Last Light Complete Edition (STEAM) | 12 | 20 | 60% (last 20) | Graphics glitches (42%) | 65% | 6d ago | 77% | [#188](https://github.com/GameNative/gamenative-compat/issues/188) |
+| 185 | [ ] | Black Mesa (STEAM) | 11 | 20 | 55% (last 20) | Does not open (79%) | 68% | 1d ago | 88% | [#38](https://github.com/GameNative/gamenative-compat/issues/38) |
+| 186 | [ ] | Yu-Gi-Oh!  Master Duel (STEAM) | 10 | 20 | 50% (last 20) | Does not open (73%) | 80% | 1d ago | 76% |  |
+| 187 | [ ] | LEGO® MARVEL's Avengers (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 74% | today | 75% |  |
+| 188 | [ ] | Russian Fishing 4 (STEAM) | 13 | 20 | 65% (last 20) | Does not open (100%) | 94% | 3d ago | 92% | [#214](https://github.com/GameNative/gamenative-compat/issues/214) |
+| 189 | [ ] | STEINS;GATE RE:BOOT (STEAM) | 13 | 20 | 65% (last 20) | Does not open (92%) | 90% | 5d ago | n/a | [#481](https://github.com/GameNative/gamenative-compat/issues/481) |
+| 190 | [ ] | Prince of Persia: Warrior Within (GOG) | 13 | 20 | 65% (last 20) | Does not open (50%) | 73% | 2d ago | n/a |  |
+| 191 | [ ] | Moonlighter (GOG) | 12 | 20 | 60% (last 20) | No graphics (69%) | 81% | 5d ago | 80% |  |
+| 192 | [ ] | Metro Exodus (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 85% | 10d ago | n/a |  |
+| 193 | [ ] | One-armed robber (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (74%) | 62% | 12d ago | 58% |  |
+| 194 | [ ] | Tabletop Simulator (STEAM) | 11 | 20 | 55% (last 20) | Does not open (40%) | 67% | today | 76% |  |
+| 195 | [ ] | DRAPLINE (STEAM) | 11 | 20 | 55% (last 20) | Does not open (100%) | 86% | today | 80% |  |
+| 196 | [ ] | Lost and Found Co. (STEAM) | 11 | 20 | 55% (last 20) | Does not open (73%) | 83% | today | 88% |  |
+| 197 | [ ] | Sonic Origins (STEAM) | 10 | 20 | 50% (last 20) | Does not open (68%) | 69% | 2d ago | 67% |  |
+| 198 | [ ] | Rivals of Aether II (STEAM) | 10 | 20 | 50% (last 20) | Does not open (74%) | 63% | 4d ago | 65% | [#512](https://github.com/GameNative/gamenative-compat/issues/512) |
+| 199 | [ ] | Warframe (STEAM) | 10 | 20 | 50% (last 20) | Does not open (83%) | 89% | today | 88% |  |
+| 200 | [ ] | Darksiders (STEAM) | 13 | 20 | 65% (last 20) | Does not open (45%) | 70% | today | 74% | [#56](https://github.com/GameNative/gamenative-compat/issues/56) |
+| 201 | [ ] | Dark Sector (STEAM) | 13 | 20 | 65% (last 20) | Does not open (50%) | 92% | 14d ago | 92% | [#163](https://github.com/GameNative/gamenative-compat/issues/163) |
+| 202 | [ ] | Sonic Superstars (STEAM) | 13 | 20 | 65% (last 20) | Does not open (80%) | 76% | 2d ago | 75% |  |
+| 203 | [ ] | Hotline Miami (GOG) | 12 | 20 | 60% (last 20) | Does not open (69%) | 81% | 2d ago | 93% | [#166](https://github.com/GameNative/gamenative-compat/issues/166) |
+| 204 | [ ] | Heroes of Might & Magic III - HD Edition (STEAM) | 11 | 20 | 55% (last 20) | Does not open (93%) | 63% | 3d ago | 77% | [#86](https://github.com/GameNative/gamenative-compat/issues/86) |
+| 205 | [ ] | Borderlands GOTY (STEAM) | 11 | 20 | 55% (last 20) | Does not open (95%) | 60% | 4d ago | n/a | [#48](https://github.com/GameNative/gamenative-compat/issues/48) |
+| 206 | [ ] | No More Heroes (STEAM) | 11 | 20 | 55% (last 20) | Does not open (75%) | 77% | 14d ago | 77% |  |
+| 207 | [ ] | Serious Sam 2 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 91% | 1d ago | 86% |  |
+| 208 | [ ] | My Summer Car (STEAM) | 11 | 20 | 55% (last 20) | Does not open (58%) | 63% | 13d ago | 62% |  |
+| 209 | [ ] | Crystar (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (50%) | 73% | 10d ago | n/a |  |
+| 210 | [ ] | The Secret of Monkey Island: Special Edition (STEAM) | 10 | 20 | 50% (last 20) | Does not open (83%) | 65% | today | 60% |  |
+| 211 | [ ] | Assault Android Cactus (STEAM) | 12 | 20 | 60% (last 20) | Does not open (73%) | 76% | today | 75% |  |
+| 212 | [ ] | State of Decay 2 (STEAM) | 12 | 20 | 60% (last 20) | Does not open (100%) | 76% | 6d ago | 86% | [#116](https://github.com/GameNative/gamenative-compat/issues/116) |
+| 213 | [ ] | Gloomwood (STEAM) | 12 | 20 | 60% (last 20) | No graphics (64%) | 60% | 1d ago | 70% |  |
+| 214 | [ ] | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 96% | 4d ago | 89% |  |
+| 215 | [ ] | Capcom Arcade 2nd Stadium (STEAM) | 11 | 20 | 55% (last 20) | Does not open (88%) | 64% | 8d ago | 70% |  |
+| 216 | [ ] | Dead Island (STEAM) | 11 | 20 | 55% (last 20) | Does not open (90%) | 74% | today | 67% | [#437](https://github.com/GameNative/gamenative-compat/issues/437) |
+| 217 | [ ] | Subnautica 2 (STEAM) | 11 | 20 | 55% (last 20) | Does not open (50%) | 93% | 2d ago | 93% | [#205](https://github.com/GameNative/gamenative-compat/issues/205) |
+| 218 | [ ] | Jazz Jackrabbit 2: The Secret Files (GOG) | 11 | 20 | 55% (last 20) | Does not open (45%) | 78% | today | 80% |  |
+| 219 | [ ] | Mega Man Star Force Legacy Collection (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (64%) | 60% | 6d ago | 61% |  |
+| 220 | [ ] | Romestead (STEAM) | 10 | 20 | 50% (last 20) | Does not open (60%) | 74% | 2d ago | 69% | [#164](https://github.com/GameNative/gamenative-compat/issues/164) |
+| 221 | [ ] | STAR WARS™ Jedi Knight: Jedi Academy™ (STEAM) | 10 | 20 | 50% (last 20) | No graphics (78%) | 88% | 10d ago | 88% |  |
+| 222 | [ ] | Sven Co-op (STEAM) | 10 | 20 | 50% (last 20) | Does not open (80%) | 86% | 1d ago | 90% |  |
+| 223 | [ ] | Moonlight Peaks (STEAM) | 11 | 20 | 55% (last 20) | Does not open (80%) | 87% | 4d ago | 87% | [#426](https://github.com/GameNative/gamenative-compat/issues/426) |
+| 224 | [ ] | Akane (STEAM) | 10 | 20 | 50% (last 20) | Controller issues (50%) | 95% | 1d ago | 94% |  |
+| 225 | [ ] | LEGO® Builder's Journey (EPIC) | 10 | 20 | 50% (last 20) | No graphics (63%) | 77% | 12d ago | 82% |  |
+| 226 | [ ] | DDNet (STEAM) | 10 | 20 | 50% (last 20) | Does not open (100%) | 80% | 4d ago | 77% |  |
+| 227 | [ ] | Dungeons & Dragons: Chronicles of Mystara (STEAM) | 10 | 20 | 50% (last 20) | Does not open (67%) | 82% | today | 80% | [#71](https://github.com/GameNative/gamenative-compat/issues/71) |
+| 228 | [ ] | Killing Floor (STEAM) | 11 | 20 | 55% (last 20) | Controller issues (100%) | 79% | 7d ago | 71% |  |
+| 229 | [ ] | Timberborn (STEAM) | 11 | 20 | 55% (last 20) | No graphics (75%) | 73% | 5d ago | n/a |  |
+| 230 | [ ] | Brothers - A Tale of Two Sons (EPIC) | 10 | 20 | 50% (last 20) | Does not open (55%) | 71% | 4d ago | n/a |  |
+| 231 | [ ] | Lost Planet: Extreme Condition (STEAM) | 10 | 20 | 50% (last 20) | Does not open (73%) | 64% | today | 60% | [#173](https://github.com/GameNative/gamenative-compat/issues/173) |
+| 232 | [ ] | Antichamber (STEAM) | 10 | 20 | 50% (last 20) | Does not open (33%) | 60% | 1d ago | n/a |  |
 
-## Recently recovered (174)
+## Recently recovered (172)
 
 Games that left the two broken lists in the last 30 days. Their issues close after 3 nights in a row of staying out.
 
 | # | | Game | One-star ratings | Recovered since | Ratings | Users rendered | Issue |
 |---:|---|---|---:|---|---:|---:|---|
-| 1 | [x] | Slay the Spire (STEAM) | 746 | 2026-12-04 | 995 | 79% | [#484](https://github.com/GameNative/gamenative-compat/issues/484) |
-| 2 | [x] | Terraria (STEAM) | 267 | 2026-12-17 | 461 | 64% |  |
-| 3 | [x] | Counter-Strike 2 (STEAM) | 179 | 2026-12-10 | 259 | 63% | [#10](https://github.com/GameNative/gamenative-compat/issues/10) |
-| 4 | [x] | Buckshot Roulette (STEAM) | 173 | 2026-12-04 | 401 | 81% | [#558](https://github.com/GameNative/gamenative-compat/issues/558) |
-| 5 | [x] | Minecraft Dungeons II (STEAM) | 135 | 2026-12-20 | 156 | 65% | [#418](https://github.com/GameNative/gamenative-compat/issues/418) |
-| 6 | [x] | Metro 2033 Redux (STEAM) | 129 | 2026-12-09 | 240 | 70% | [#490](https://github.com/GameNative/gamenative-compat/issues/490) |
-| 7 | [x] | DREDGE (EPIC) | 126 | 2026-12-06 | 167 | 62% | [#489](https://github.com/GameNative/gamenative-compat/issues/489) |
-| 8 | [x] | Welcome to Elderfield (STEAM) | 113 | 2026-12-08 | 168 | 55% |  |
-| 9 | [x] | Garry's Mod (STEAM) | 101 | 2026-12-14 | 168 | 67% | [#450](https://github.com/GameNative/gamenative-compat/issues/450) |
-| 10 | [x] | Euro Truck Simulator 2 (STEAM) | 92 | 2026-11-23 | 179 | 66% | [#445](https://github.com/GameNative/gamenative-compat/issues/445) |
-| 11 | [x] | The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) (STEAM) | 87 | 2026-12-23 | 132 | 64% | [#2](https://github.com/GameNative/gamenative-compat/issues/2) |
-| 12 | [x] | Catherine Classic (STEAM) | 84 | 2026-12-04 | 152 | 86% |  |
-| 13 | [x] | Diablo II: Resurrected – Infernal Edition (STEAM) | 82 | 2026-11-29 | 175 | 77% | [#456](https://github.com/GameNative/gamenative-compat/issues/456) |
-| 14 | [x] | The Elder Scrolls III: Morrowind (STEAM) | 80 | 2026-12-23 | 90 | 60% | [#19](https://github.com/GameNative/gamenative-compat/issues/19) |
-| 15 | [x] | Bully: Scholarship Edition (STEAM) | 73 | 2026-12-11 | 208 | 67% |  |
-| 16 | [x] | OMORI (STEAM) | 71 | 2026-12-07 | 108 | 41% | [#487](https://github.com/GameNative/gamenative-compat/issues/487) |
-| 17 | [x] | Horizon Chase Turbo (EPIC) | 70 | 2026-12-03 | 191 | 56% | [#546](https://github.com/GameNative/gamenative-compat/issues/546) |
-| 18 | [x] | Sonic Adventure™ 2  (STEAM) | 69 | 2026-12-18 | 118 | 32% | [#467](https://github.com/GameNative/gamenative-compat/issues/467) |
-| 19 | [x] | Pathogenic (STEAM) | 68 | 2026-12-07 | 196 | 76% | [#572](https://github.com/GameNative/gamenative-compat/issues/572) |
-| 20 | [x] | Cry of Fear (STEAM) | 64 | 2026-12-16 | 100 | 69% |  |
-| 21 | [x] | LEGO® Star Wars™: The Skywalker Saga (EPIC) | 63 | 2026-11-23 | 85 | 77% | [#507](https://github.com/GameNative/gamenative-compat/issues/507) |
-| 22 | [x] | Melvor Idle 2: A RuneScape Adventure (STEAM) | 56 | 2026-12-09 | 70 | 81% | [#543](https://github.com/GameNative/gamenative-compat/issues/543) |
-| 23 | [x] | Batman™ Arkham Asylum Game of the Year Edition (EPIC) | 54 | 2026-12-06 | 120 | 84% | [#563](https://github.com/GameNative/gamenative-compat/issues/563) |
-| 24 | [x] | MapleStory (STEAM) | 54 | 2026-12-08 | 61 | 84% | [#553](https://github.com/GameNative/gamenative-compat/issues/553) |
-| 25 | [x] | Last Epoch (STEAM) | 53 | 2026-12-18 | 84 | 73% | [#579](https://github.com/GameNative/gamenative-compat/issues/579) |
-| 26 | [x] | Mega Man Battle Network Legacy Collection Vol. 1 (STEAM) | 52 | 2026-12-21 | 89 | 60% | [#496](https://github.com/GameNative/gamenative-compat/issues/496) |
-| 27 | [x] | Peggle Deluxe (STEAM) | 52 | 2026-12-21 | 78 | 66% | [#433](https://github.com/GameNative/gamenative-compat/issues/433) |
-| 28 | [x] | Transistor (STEAM) | 52 | 2026-12-03 | 63 | 53% | [#30](https://github.com/GameNative/gamenative-compat/issues/30) |
-| 29 | [x] | Far Cry® 3 (STEAM) | 51 | 2026-12-19 | 72 | 59% | [#16](https://github.com/GameNative/gamenative-compat/issues/16) |
-| 30 | [x] | Five Nights at Freddy's: Into the Pit (EPIC) | 48 | 2026-12-08 | 77 | 81% | [#53](https://github.com/GameNative/gamenative-compat/issues/53) |
-| 31 | [x] | POSTAL 2 (STEAM) | 46 | 2026-12-13 | 97 | 64% |  |
-| 32 | [x] | Moonstone Island (STEAM) | 45 | 2026-12-21 | 75 | 43% | [#497](https://github.com/GameNative/gamenative-compat/issues/497) |
-| 33 | [x] | Until Then (STEAM) | 44 | 2026-12-10 | 74 | 84% | [#559](https://github.com/GameNative/gamenative-compat/issues/559) |
-| 34 | [x] | Poppy Playtime (STEAM) | 41 | 2026-12-08 | 79 | 65% |  |
-| 35 | [x] | STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™ (STEAM) | 41 | 2026-12-03 | 70 | 94% | [#565](https://github.com/GameNative/gamenative-compat/issues/565) |
-| 36 | [x] | Absolute Drift (EPIC) | 38 | 2026-12-05 | 171 | 92% | [#555](https://github.com/GameNative/gamenative-compat/issues/555) |
-| 37 | [x] | Call of Duty: World at War (STEAM) | 36 | 2026-12-22 | 54 | 67% | [#66](https://github.com/GameNative/gamenative-compat/issues/66) |
-| 38 | [x] | Horizon Zero Dawn™ Complete Edition (STEAM) | 36 | 2026-11-25 | 48 | 86% | [#90](https://github.com/GameNative/gamenative-compat/issues/90) |
-| 39 | [x] | Hollow Knight: Silksong (GOG) | 35 | 2026-12-04 | 74 | 79% |  |
-| 40 | [x] | Mark of the Deep (EPIC) | 35 | 2026-12-13 | 57 | 61% | [#549](https://github.com/GameNative/gamenative-compat/issues/549) |
-| 41 | [x] | Hi-Fi RUSH (STEAM) | 34 | 2026-12-12 | 69 | 61% | [#499](https://github.com/GameNative/gamenative-compat/issues/499) |
-| 42 | [x] | Watch_Dogs (STEAM) | 34 | 2026-12-13 | 56 | 67% | [#82](https://github.com/GameNative/gamenative-compat/issues/82) |
-| 43 | [x] | Art of Rally (EPIC) | 33 | 2026-12-10 | 72 | 84% | [#567](https://github.com/GameNative/gamenative-compat/issues/567) |
-| 44 | [x] | Cyberpunk 2077 (GOG) | 33 | 2026-12-23 | 61 | 62% | [#505](https://github.com/GameNative/gamenative-compat/issues/505) |
-| 45 | [x] | Call of Duty: Black Ops II - Zombies (STEAM) | 32 | 2026-11-29 | 53 | 66% | [#36](https://github.com/GameNative/gamenative-compat/issues/36) |
-| 46 | [x] | Saints Row: The Third (STEAM) | 32 | 2026-12-16 | 32 | 62% | [#27](https://github.com/GameNative/gamenative-compat/issues/27) |
-| 47 | [x] | Owlboy (STEAM) | 31 | 2026-12-03 | 77 | 75% | [#545](https://github.com/GameNative/gamenative-compat/issues/545) |
-| 48 | [x] | Black Mesa (STEAM) | 31 | 2026-12-20 | 44 | 64% | [#38](https://github.com/GameNative/gamenative-compat/issues/38) |
-| 49 | [x] | Sonic Generations (STEAM) | 30 | 2026-12-19 | 43 | 60% | [#70](https://github.com/GameNative/gamenative-compat/issues/70) |
-| 50 | [x] | Call of Duty 4: Modern Warfare (2007) (STEAM) | 29 | 2026-12-12 | 114 | 63% |  |
-| 51 | [x] | Mortal Kombat Komplete Edition (STEAM) | 29 | 2026-12-16 | 78 | 76% | [#548](https://github.com/GameNative/gamenative-compat/issues/548) |
-| 52 | [x] | Rivals of Aether II (STEAM) | 29 | 2026-12-19 | 45 | 61% | [#512](https://github.com/GameNative/gamenative-compat/issues/512) |
-| 53 | [x] | Alex Kidd in Miracle World DX (EPIC) | 29 | 2026-12-06 | 40 | 93% | [#127](https://github.com/GameNative/gamenative-compat/issues/127) |
-| 54 | [x] | Watch_Dogs 2 (STEAM) | 28 | 2026-11-30 | 69 | 81% | [#103](https://github.com/GameNative/gamenative-compat/issues/103) |
-| 55 | [x] | Cat Quest (EPIC) | 28 | 2026-12-19 | 63 | 34% |  |
-| 56 | [x] | Trackmania (STEAM) | 28 | 2026-12-17 | 48 | 53% | [#117](https://github.com/GameNative/gamenative-compat/issues/117) |
-| 57 | [x] | River City Girls (EPIC) | 28 | 2026-12-08 | 46 | 64% | [#550](https://github.com/GameNative/gamenative-compat/issues/550) |
-| 58 | [x] | One More Lawn (STEAM) | 28 | 2026-12-21 | 39 | 62% | [#592](https://github.com/GameNative/gamenative-compat/issues/592) |
-| 59 | [x] | War Thunder (STEAM) | 28 | 2026-12-12 | 34 | 60% | [#198](https://github.com/GameNative/gamenative-compat/issues/198) |
-| 60 | [x] | Sable (EPIC) | 27 | 2026-11-29 | 48 | 88% |  |
-| 61 | [x] | Borderlands GOTY (STEAM) | 27 | 2026-12-23 | 37 | 64% | [#48](https://github.com/GameNative/gamenative-compat/issues/48) |
-| 62 | [x] | Battlefield: Bad Company™ 2 (STEAM) | 26 | 2026-12-21 | 42 | 67% | [#593](https://github.com/GameNative/gamenative-compat/issues/593) |
-| 63 | [x] | HELLDIVERS™ (STEAM) | 26 | 2026-12-16 | 41 | 62% | [#39](https://github.com/GameNative/gamenative-compat/issues/39) |
-| 64 | [x] | Need for Speed™ Hot Pursuit Remastered (STEAM) | 26 | 2026-12-20 | 40 | 68% | [#193](https://github.com/GameNative/gamenative-compat/issues/193) |
-| 65 | [x] | Mortal Kombat 11 (STEAM) | 26 | 2026-12-23 | 37 | 67% | [#569](https://github.com/GameNative/gamenative-compat/issues/569) |
-| 66 | [x] | Loftia (STEAM) | 25 | 2026-12-12 | 41 | 69% |  |
-| 67 | [x] | A Plague Tale: Innocence (STEAM) | 24 | 2026-12-05 | 27 | 82% | [#64](https://github.com/GameNative/gamenative-compat/issues/64) |
-| 68 | [x] | System Shock 2: 25th Anniversary Remaster (EPIC) | 23 | 2026-12-18 | 98 | 60% | [#580](https://github.com/GameNative/gamenative-compat/issues/580) |
-| 69 | [x] | Alien: Isolation (EPIC) | 23 | 2026-12-06 | 57 | 74% |  |
-| 70 | [x] | Dishonored - Definitive Edition (EPIC) | 23 | 2026-12-20 | 54 | 63% |  |
-| 71 | [x] | Breathedge (STEAM) | 23 | 2026-11-23 | 43 | 94% | [#112](https://github.com/GameNative/gamenative-compat/issues/112) |
-| 72 | [x] | Cassette Beasts (EPIC) | 22 | 2026-12-22 | 48 | 61% |  |
-| 73 | [x] | G.I. Joe Wrath of Cobra (EPIC) | 22 | 2026-12-08 | 39 | 73% | [#536](https://github.com/GameNative/gamenative-compat/issues/536) |
-| 74 | [x] | METAL SLUG 3 (STEAM) | 22 | 2026-11-24 | 38 | 71% | [#95](https://github.com/GameNative/gamenative-compat/issues/95) |
-| 75 | [x] | Deliver At All Costs (EPIC) | 22 | 2026-12-16 | 37 | 80% | [#538](https://github.com/GameNative/gamenative-compat/issues/538) |
-| 76 | [x] | Beyond: Two Souls (STEAM) | 22 | 2026-11-30 | 33 | 71% | [#438](https://github.com/GameNative/gamenative-compat/issues/438) |
-| 77 | [x] | Freddy Fazbear's Pizzeria Simulator (STEAM) | 22 | 2026-12-10 | 28 | 86% | [#411](https://github.com/GameNative/gamenative-compat/issues/411) |
-| 78 | [x] | Changed (STEAM) | 22 | 2026-12-21 | 27 | 64% | [#529](https://github.com/GameNative/gamenative-compat/issues/529) |
-| 79 | [x] | Darksiders Warmastered Edition (STEAM) | 21 | 2026-12-07 | 70 | 95% |  |
-| 80 | [x] | Chained Echoes (GOG) | 21 | 2026-12-17 | 37 | 42% | [#542](https://github.com/GameNative/gamenative-compat/issues/542) |
-| 81 | [x] | Tomb Raider I-III Remastered Starring Lara Croft (GOG) | 20 | 2026-12-11 | 51 | 50% |  |
-| 82 | [x] | Bad Cheese (EPIC) | 20 | 2026-12-07 | 50 | 71% | [#560](https://github.com/GameNative/gamenative-compat/issues/560) |
-| 83 | [x] | Overcooked! 2 (EPIC) | 20 | 2026-12-04 | 37 | 90% |  |
-| 84 | [x] | Plague Inc: Evolved (STEAM) | 20 | 2026-12-21 | 34 | 54% | [#526](https://github.com/GameNative/gamenative-compat/issues/526) |
-| 85 | [x] | Dying Light (EPIC) | 20 | 2026-12-06 | 32 | 62% |  |
-| 86 | [x] | Big Walk (STEAM) | 20 | 2026-11-29 | 29 | 74% |  |
+| 1 | [x] | Slay the Spire (STEAM) | 741 | 2026-12-04 | 998 | 80% | [#484](https://github.com/GameNative/gamenative-compat/issues/484) |
+| 2 | [x] | Terraria (STEAM) | 273 | 2026-12-17 | 466 | 65% |  |
+| 3 | [x] | Counter-Strike 2 (STEAM) | 180 | 2026-12-10 | 259 | 63% | [#10](https://github.com/GameNative/gamenative-compat/issues/10) |
+| 4 | [x] | Buckshot Roulette (STEAM) | 173 | 2026-12-04 | 401 | 80% | [#558](https://github.com/GameNative/gamenative-compat/issues/558) |
+| 5 | [x] | Minecraft Dungeons II (STEAM) | 135 | 2026-12-20 | 156 | 68% | [#418](https://github.com/GameNative/gamenative-compat/issues/418) |
+| 6 | [x] | Metro 2033 Redux (STEAM) | 129 | 2026-12-09 | 244 | 70% | [#490](https://github.com/GameNative/gamenative-compat/issues/490) |
+| 7 | [x] | DREDGE (EPIC) | 127 | 2026-12-06 | 168 | 62% | [#489](https://github.com/GameNative/gamenative-compat/issues/489) |
+| 8 | [x] | Welcome to Elderfield (STEAM) | 110 | 2026-12-08 | 164 | 58% |  |
+| 9 | [x] | Just Cause 2 (STEAM) | 103 | 2026-12-24 | 141 | 55% | [#3](https://github.com/GameNative/gamenative-compat/issues/3) |
+| 10 | [x] | Garry's Mod (STEAM) | 99 | 2026-12-14 | 167 | 67% | [#450](https://github.com/GameNative/gamenative-compat/issues/450) |
+| 11 | [x] | The Elder Scrolls IV: Oblivion Game of the Year Edition (2009) (STEAM) | 87 | 2026-12-23 | 133 | 66% | [#2](https://github.com/GameNative/gamenative-compat/issues/2) |
+| 12 | [x] | Catherine Classic (STEAM) | 85 | 2026-12-04 | 152 | 86% |  |
+| 13 | [x] | Diablo II: Resurrected – Infernal Edition (STEAM) | 82 | 2026-11-29 | 174 | 79% | [#456](https://github.com/GameNative/gamenative-compat/issues/456) |
+| 14 | [x] | The Elder Scrolls III: Morrowind (STEAM) | 79 | 2026-12-23 | 89 | 62% | [#19](https://github.com/GameNative/gamenative-compat/issues/19) |
+| 15 | [x] | Bully: Scholarship Edition (STEAM) | 73 | 2026-12-11 | 208 | 70% |  |
+| 16 | [x] | The Sims™ 4 (STEAM) | 71 | 2026-12-24 | 110 | 61% | [#503](https://github.com/GameNative/gamenative-compat/issues/503) |
+| 17 | [x] | Pathogenic (STEAM) | 70 | 2026-12-07 | 200 | 77% | [#572](https://github.com/GameNative/gamenative-compat/issues/572) |
+| 18 | [x] | Horizon Chase Turbo (EPIC) | 70 | 2026-12-03 | 190 | 52% | [#546](https://github.com/GameNative/gamenative-compat/issues/546) |
+| 19 | [x] | OMORI (STEAM) | 69 | 2026-12-07 | 106 | 42% | [#487](https://github.com/GameNative/gamenative-compat/issues/487) |
+| 20 | [x] | Sonic Adventure™ 2  (STEAM) | 68 | 2026-12-18 | 117 | 34% | [#467](https://github.com/GameNative/gamenative-compat/issues/467) |
+| 21 | [x] | Cry of Fear (STEAM) | 64 | 2026-12-16 | 99 | 68% |  |
+| 22 | [x] | Melvor Idle 2: A RuneScape Adventure (STEAM) | 57 | 2026-12-09 | 73 | 83% | [#543](https://github.com/GameNative/gamenative-compat/issues/543) |
+| 23 | [x] | MapleStory (STEAM) | 54 | 2026-12-08 | 61 | 88% | [#553](https://github.com/GameNative/gamenative-compat/issues/553) |
+| 24 | [x] | Last Epoch (STEAM) | 53 | 2026-12-18 | 84 | 74% | [#579](https://github.com/GameNative/gamenative-compat/issues/579) |
+| 25 | [x] | Batman™ Arkham Asylum Game of the Year Edition (EPIC) | 52 | 2026-12-06 | 118 | 84% | [#563](https://github.com/GameNative/gamenative-compat/issues/563) |
+| 26 | [x] | Peggle Deluxe (STEAM) | 52 | 2026-12-21 | 79 | 69% | [#433](https://github.com/GameNative/gamenative-compat/issues/433) |
+| 27 | [x] | Far Cry® 3 (STEAM) | 50 | 2026-12-19 | 71 | 62% | [#16](https://github.com/GameNative/gamenative-compat/issues/16) |
+| 28 | [x] | Five Nights at Freddy's: Into the Pit (EPIC) | 49 | 2026-12-08 | 78 | 81% | [#53](https://github.com/GameNative/gamenative-compat/issues/53) |
+| 29 | [x] | Transistor (STEAM) | 48 | 2026-12-03 | 59 | 53% | [#30](https://github.com/GameNative/gamenative-compat/issues/30) |
+| 30 | [x] | Detroit: Become Human (STEAM) | 46 | 2026-12-24 | 48 | 61% | [#50](https://github.com/GameNative/gamenative-compat/issues/50) |
+| 31 | [x] | POSTAL 2 (STEAM) | 45 | 2026-12-13 | 96 | 63% |  |
+| 32 | [x] | Moonstone Island (STEAM) | 44 | 2026-12-21 | 75 | 46% | [#497](https://github.com/GameNative/gamenative-compat/issues/497) |
+| 33 | [x] | Until Then (STEAM) | 44 | 2026-12-10 | 74 | 86% | [#559](https://github.com/GameNative/gamenative-compat/issues/559) |
+| 34 | [x] | STAR WARS™ Knights of the Old Republic™ II: The Sith Lords™ (STEAM) | 43 | 2026-12-03 | 72 | 94% | [#565](https://github.com/GameNative/gamenative-compat/issues/565) |
+| 35 | [x] | Poppy Playtime (STEAM) | 41 | 2026-12-08 | 79 | 69% |  |
+| 36 | [x] | Hollow Knight: Silksong (GOG) | 39 | 2026-12-04 | 87 | 78% |  |
+| 37 | [x] | Absolute Drift (EPIC) | 38 | 2026-12-05 | 172 | 91% | [#555](https://github.com/GameNative/gamenative-compat/issues/555) |
+| 38 | [x] | Call of Duty: World at War (STEAM) | 36 | 2026-12-22 | 56 | 70% | [#66](https://github.com/GameNative/gamenative-compat/issues/66) |
+| 39 | [x] | Mark of the Deep (EPIC) | 35 | 2026-12-13 | 57 | 58% | [#549](https://github.com/GameNative/gamenative-compat/issues/549) |
+| 40 | [x] | Horizon Zero Dawn™ Complete Edition (STEAM) | 35 | 2026-11-25 | 47 | 86% | [#90](https://github.com/GameNative/gamenative-compat/issues/90) |
+| 41 | [x] | Art of Rally (EPIC) | 34 | 2026-12-10 | 73 | 83% | [#567](https://github.com/GameNative/gamenative-compat/issues/567) |
+| 42 | [x] | Hi-Fi RUSH (STEAM) | 33 | 2026-12-12 | 67 | 63% | [#499](https://github.com/GameNative/gamenative-compat/issues/499) |
+| 43 | [x] | Owlboy (STEAM) | 31 | 2026-12-03 | 77 | 79% | [#545](https://github.com/GameNative/gamenative-compat/issues/545) |
+| 44 | [x] | Slow Roads (STEAM) | 31 | 2026-12-24 | 59 | 60% | [#582](https://github.com/GameNative/gamenative-compat/issues/582) |
+| 45 | [x] | Call of Duty: Black Ops II - Zombies (STEAM) | 31 | 2026-11-29 | 52 | 68% | [#36](https://github.com/GameNative/gamenative-compat/issues/36) |
+| 46 | [x] | Black Mesa (STEAM) | 31 | 2026-12-20 | 44 | 68% | [#38](https://github.com/GameNative/gamenative-compat/issues/38) |
+| 47 | [x] | Watch_Dogs (STEAM) | 30 | 2026-12-13 | 53 | 69% | [#82](https://github.com/GameNative/gamenative-compat/issues/82) |
+| 48 | [x] | Call of Duty 4: Modern Warfare (2007) (STEAM) | 29 | 2026-12-12 | 114 | 61% |  |
+| 49 | [x] | River City Girls (EPIC) | 29 | 2026-12-08 | 47 | 65% | [#550](https://github.com/GameNative/gamenative-compat/issues/550) |
+| 50 | [x] | Alex Kidd in Miracle World DX (EPIC) | 29 | 2026-12-06 | 40 | 92% | [#127](https://github.com/GameNative/gamenative-compat/issues/127) |
+| 51 | [x] | Saints Row: The Third (STEAM) | 29 | 2026-12-16 | 29 | 64% | [#27](https://github.com/GameNative/gamenative-compat/issues/27) |
+| 52 | [x] | Cat Quest (EPIC) | 28 | 2026-12-19 | 61 | 29% |  |
+| 53 | [x] | One More Lawn (STEAM) | 28 | 2026-12-21 | 40 | 64% | [#592](https://github.com/GameNative/gamenative-compat/issues/592) |
+| 54 | [x] | War Thunder (STEAM) | 28 | 2026-12-12 | 34 | 61% | [#198](https://github.com/GameNative/gamenative-compat/issues/198) |
+| 55 | [x] | Mortal Kombat Komplete Edition (STEAM) | 27 | 2026-12-16 | 77 | 76% | [#548](https://github.com/GameNative/gamenative-compat/issues/548) |
+| 56 | [x] | Watch_Dogs 2 (STEAM) | 27 | 2026-11-30 | 72 | 82% | [#103](https://github.com/GameNative/gamenative-compat/issues/103) |
+| 57 | [x] | Sable (EPIC) | 27 | 2026-11-29 | 48 | 88% |  |
+| 58 | [x] | Trackmania (STEAM) | 27 | 2026-12-17 | 47 | 53% | [#117](https://github.com/GameNative/gamenative-compat/issues/117) |
+| 59 | [x] | Mortal Kombat 11 (STEAM) | 27 | 2026-12-23 | 38 | 64% | [#569](https://github.com/GameNative/gamenative-compat/issues/569) |
+| 60 | [x] | Battlefield: Bad Company™ 2 (STEAM) | 26 | 2026-12-21 | 42 | 68% | [#593](https://github.com/GameNative/gamenative-compat/issues/593) |
+| 61 | [x] | Need for Speed™ Hot Pursuit Remastered (STEAM) | 26 | 2026-12-20 | 40 | 71% | [#193](https://github.com/GameNative/gamenative-compat/issues/193) |
+| 62 | [x] | Loftia (STEAM) | 25 | 2026-12-12 | 41 | 69% |  |
+| 63 | [x] | HELLDIVERS™ (STEAM) | 24 | 2026-12-16 | 39 | 61% | [#39](https://github.com/GameNative/gamenative-compat/issues/39) |
+| 64 | [x] | A Plague Tale: Innocence (STEAM) | 24 | 2026-12-05 | 26 | 79% | [#64](https://github.com/GameNative/gamenative-compat/issues/64) |
+| 65 | [x] | System Shock 2: 25th Anniversary Remaster (EPIC) | 23 | 2026-12-18 | 98 | 58% | [#580](https://github.com/GameNative/gamenative-compat/issues/580) |
+| 66 | [x] | Alien: Isolation (EPIC) | 23 | 2026-12-06 | 57 | 69% |  |
+| 67 | [x] | Dishonored - Definitive Edition (EPIC) | 23 | 2026-12-20 | 53 | 61% |  |
+| 68 | [x] | Heroes of Might & Magic III - HD Edition (STEAM) | 23 | 2026-12-24 | 39 | 63% | [#86](https://github.com/GameNative/gamenative-compat/issues/86) |
+| 69 | [x] | Borderlands GOTY (STEAM) | 23 | 2026-12-23 | 33 | 60% | [#48](https://github.com/GameNative/gamenative-compat/issues/48) |
+| 70 | [x] | Changed (STEAM) | 23 | 2026-12-21 | 28 | 68% | [#529](https://github.com/GameNative/gamenative-compat/issues/529) |
+| 71 | [x] | METAL SLUG 3 (STEAM) | 22 | 2026-11-24 | 39 | 70% | [#95](https://github.com/GameNative/gamenative-compat/issues/95) |
+| 72 | [x] | Deliver At All Costs (EPIC) | 22 | 2026-12-16 | 38 | 82% | [#538](https://github.com/GameNative/gamenative-compat/issues/538) |
+| 73 | [x] | G.I. Joe Wrath of Cobra (EPIC) | 22 | 2026-12-08 | 38 | 73% | [#536](https://github.com/GameNative/gamenative-compat/issues/536) |
+| 74 | [x] | Beyond: Two Souls (STEAM) | 22 | 2026-11-30 | 33 | 73% | [#438](https://github.com/GameNative/gamenative-compat/issues/438) |
+| 75 | [x] | Freddy Fazbear's Pizzeria Simulator (STEAM) | 22 | 2026-12-10 | 28 | 87% | [#411](https://github.com/GameNative/gamenative-compat/issues/411) |
+| 76 | [x] | Darksiders Warmastered Edition (STEAM) | 21 | 2026-12-07 | 69 | 97% |  |
+| 77 | [x] | Chained Echoes (GOG) | 21 | 2026-12-17 | 37 | 39% | [#542](https://github.com/GameNative/gamenative-compat/issues/542) |
+| 78 | [x] | Plague Inc: Evolved (STEAM) | 21 | 2026-12-21 | 36 | 55% | [#526](https://github.com/GameNative/gamenative-compat/issues/526) |
+| 79 | [x] | Rivals of Aether II (STEAM) | 21 | 2026-12-19 | 36 | 63% | [#512](https://github.com/GameNative/gamenative-compat/issues/512) |
+| 80 | [x] | One-armed robber (STEAM) | 21 | 2026-12-24 | 31 | 62% |  |
+| 81 | [x] | Beat Saber (STEAM) | 21 | 2026-12-24 | 24 | 60% | [#136](https://github.com/GameNative/gamenative-compat/issues/136) |
+| 82 | [x] | Tomb Raider I-III Remastered Starring Lara Croft (GOG) | 20 | 2026-12-11 | 51 | 50% |  |
+| 83 | [x] | Bad Cheese (EPIC) | 20 | 2026-12-07 | 50 | 67% | [#560](https://github.com/GameNative/gamenative-compat/issues/560) |
+| 84 | [x] | Overcooked! 2 (EPIC) | 20 | 2026-12-04 | 37 | 83% |  |
+| 85 | [x] | Injustice™ 2 (STEAM) | 20 | 2026-12-22 | 36 | 61% |  |
+| 86 | [x] | Big Walk (STEAM) | 20 | 2026-11-29 | 27 | 74% |  |
 | 87 | [x] | Elite Dangerous (STEAM) | 20 | 2026-12-18 | 22 | 77% | [#132](https://github.com/GameNative/gamenative-compat/issues/132) |
-| 88 | [x] | Dungeon Rampage Remastered (STEAM) | 20 | 2026-12-23 | 21 | 60% |  |
-| 89 | [x] | Ultimate Custom Night (STEAM) | 19 | 2026-11-29 | 31 | 70% | [#182](https://github.com/GameNative/gamenative-compat/issues/182) |
-| 90 | [x] | STAR WARS™ Republic Commando (STEAM) | 19 | 2026-12-16 | 21 | 90% | [#106](https://github.com/GameNative/gamenative-compat/issues/106) |
-| 91 | [x] | Saints Row IV Re-Elected (EPIC) | 18 | 2026-12-08 | 54 | 86% |  |
-| 92 | [x] | ENDER LILIES: Quietus of the Knights (EPIC) | 18 | 2026-12-03 | 45 | 76% |  |
-| 93 | [x] | Injustice™ 2 (STEAM) | 18 | 2026-12-22 | 33 | 62% |  |
-| 94 | [x] | Mafia: Definitive Edition (STEAM) | 18 | 2026-12-21 | 28 | 61% | [#586](https://github.com/GameNative/gamenative-compat/issues/586) |
-| 95 | [x] | Half-Life: Blue Shift (STEAM) | 18 | 2026-12-21 | 21 | 64% | [#305](https://github.com/GameNative/gamenative-compat/issues/305) |
-| 96 | [x] | Cyberpunk 2077 (EPIC) | 18 | 2026-11-29 | 20 | 72% | [#422](https://github.com/GameNative/gamenative-compat/issues/422) |
-| 97 | [x] | Sonic and SEGA All Stars Racing (STEAM) | 17 | 2026-12-11 | 30 | 59% | [#394](https://github.com/GameNative/gamenative-compat/issues/394) |
-| 98 | [x] | CrossCode (GOG) | 17 | 2026-12-16 | 28 | n/a | [#175](https://github.com/GameNative/gamenative-compat/issues/175) |
-| 99 | [x] | Nioh: Complete Edition (STEAM) | 17 | 2026-11-23 | 28 | 100% | [#204](https://github.com/GameNative/gamenative-compat/issues/204) |
-| 100 | [x] | Metro: Last Light Complete Edition (STEAM) | 17 | 2026-12-16 | 26 | 63% | [#188](https://github.com/GameNative/gamenative-compat/issues/188) |
-| 101 | [x] | Hood Warfare 2 (STEAM) | 17 | 2026-12-17 | 24 | 71% |  |
-| 102 | [x] | Rise of the Tomb Raider: 20 Year Celebration (EPIC) | 16 | 2026-12-05 | 52 | 71% |  |
-| 103 | [x] | Goat Simulator (STEAM) | 16 | 2026-12-09 | 33 | 52% |  |
-| 104 | [x] | Metro 2033 (STEAM) | 16 | 2026-11-29 | 31 | 68% | [#63](https://github.com/GameNative/gamenative-compat/issues/63) |
-| 105 | [x] | Sol Cesto (STEAM) | 16 | 2026-12-08 | 31 | 56% |  |
-| 106 | [x] | Mega Man Star Force Legacy Collection (STEAM) | 16 | 2026-12-23 | 29 | 61% |  |
-| 107 | [x] | No More Heroes (STEAM) | 16 | 2026-12-07 | 29 | 78% |  |
-| 108 | [x] | DAEMON X MACHINA (EPIC) | 16 | 2026-12-05 | 27 | 63% |  |
-| 109 | [x] | Romestead (STEAM) | 16 | 2026-12-20 | 27 | 71% | [#164](https://github.com/GameNative/gamenative-compat/issues/164) |
-| 110 | [x] | Opus Magnum (STEAM) | 16 | 2026-12-05 | 23 | 90% |  |
-| 111 | [x] | ZONE OF THE ENDERS THE 2nd RUNNER : MARS / ANUBIS ZONE OF THE ENDERS : MARS (STEAM) | 16 | 2026-12-20 | 21 | 82% | [#386](https://github.com/GameNative/gamenative-compat/issues/386) |
-| 112 | [x] | Assassin's Creed IV Black Flag (STEAM) | 16 | 2026-11-29 | 20 | 87% | [#244](https://github.com/GameNative/gamenative-compat/issues/244) |
-| 113 | [x] | GRADIUS origin collection (STEAM) | 16 | 2026-12-13 | 20 | 88% | [#479](https://github.com/GameNative/gamenative-compat/issues/479) |
-| 114 | [x] | LEGO® Batman™ 3: Beyond Gotham (STEAM) | 15 | 2026-12-12 | 45 | 75% |  |
-| 115 | [x] | Resident Evil 3: Raccoon City Demo  (STEAM) | 15 | 2026-12-04 | 37 | 40% |  |
-| 116 | [x] | Assassin's Creed Odyssey (STEAM) | 15 | 2026-12-13 | 33 | 29% | [#390](https://github.com/GameNative/gamenative-compat/issues/390) |
-| 117 | [x] | DEAD OR ALIVE 6 (STEAM) | 15 | 2026-12-20 | 33 | 73% |  |
-| 118 | [x] | Command & Conquer™ Generals Zero Hour (STEAM) | 15 | 2026-12-09 | 31 | 62% |  |
-| 119 | [x] | HOT WHEELS UNLEASHED™ (EPIC) | 15 | 2026-12-09 | 25 | 82% |  |
-| 120 | [x] | Mortal Shell (EPIC) | 15 | 2026-12-12 | 24 | 66% |  |
-| 121 | [x] | PAYDAY 2 (STEAM) | 15 | 2026-12-19 | 24 | 71% | [#260](https://github.com/GameNative/gamenative-compat/issues/260) |
-| 122 | [x] | DOOM 3: BFG Edition (GOG) | 15 | 2026-12-01 | 22 | 93% | [#269](https://github.com/GameNative/gamenative-compat/issues/269) |
-| 123 | [x] | Yakuza 0 (GOG) | 15 | 2026-11-25 | 22 | 64% | [#378](https://github.com/GameNative/gamenative-compat/issues/378) |
-| 124 | [x] | Russian Fishing 4 (STEAM) | 15 | 2026-12-01 | 22 | 94% | [#214](https://github.com/GameNative/gamenative-compat/issues/214) |
-| 125 | [x] | ELDEN RING NIGHTREIGN (STEAM) | 15 | 2026-12-03 | 20 | 47% | [#180](https://github.com/GameNative/gamenative-compat/issues/180) |
-| 126 | [x] | Life is Strange: Before the Storm Remastered (STEAM) | 15 | 2026-11-29 | 20 | 100% | [#402](https://github.com/GameNative/gamenative-compat/issues/402) |
+| 88 | [x] | Dungeon Rampage Remastered (STEAM) | 20 | 2026-12-23 | 21 | 67% |  |
+| 89 | [x] | Ultimate Custom Night (STEAM) | 19 | 2026-11-29 | 31 | 67% | [#182](https://github.com/GameNative/gamenative-compat/issues/182) |
+| 90 | [x] | Saints Row IV Re-Elected (EPIC) | 18 | 2026-12-08 | 54 | 86% |  |
+| 91 | [x] | ENDER LILIES: Quietus of the Knights (EPIC) | 18 | 2026-12-03 | 45 | 68% |  |
+| 92 | [x] | Mafia: Definitive Edition (STEAM) | 18 | 2026-12-21 | 28 | 62% | [#586](https://github.com/GameNative/gamenative-compat/issues/586) |
+| 93 | [x] | Half-Life: Blue Shift (STEAM) | 18 | 2026-12-21 | 21 | 62% | [#305](https://github.com/GameNative/gamenative-compat/issues/305) |
+| 94 | [x] | Cyberpunk 2077 (EPIC) | 18 | 2026-11-29 | 20 | 73% | [#422](https://github.com/GameNative/gamenative-compat/issues/422) |
+| 95 | [x] | STAR WARS™ Republic Commando (STEAM) | 18 | 2026-12-16 | 20 | 91% | [#106](https://github.com/GameNative/gamenative-compat/issues/106) |
+| 96 | [x] | Sol Cesto (STEAM) | 17 | 2026-12-08 | 32 | 53% |  |
+| 97 | [x] | Metro: Last Light Complete Edition (STEAM) | 17 | 2026-12-16 | 26 | 65% | [#188](https://github.com/GameNative/gamenative-compat/issues/188) |
+| 98 | [x] | Hood Warfare 2 (STEAM) | 17 | 2026-12-17 | 24 | 67% |  |
+| 99 | [x] | LET IT DIE (STEAM) | 17 | 2026-12-24 | 23 | 80% | [#566](https://github.com/GameNative/gamenative-compat/issues/566) |
+| 100 | [x] | Rise of the Tomb Raider: 20 Year Celebration (EPIC) | 16 | 2026-12-05 | 53 | 74% |  |
+| 101 | [x] | Goat Simulator (STEAM) | 16 | 2026-12-09 | 33 | 52% |  |
+| 102 | [x] | Metro 2033 (STEAM) | 16 | 2026-11-29 | 31 | 68% | [#63](https://github.com/GameNative/gamenative-compat/issues/63) |
+| 103 | [x] | Mega Man Star Force Legacy Collection (STEAM) | 16 | 2026-12-23 | 29 | 60% |  |
+| 104 | [x] | No More Heroes (STEAM) | 16 | 2026-12-07 | 29 | 77% |  |
+| 105 | [x] | Sonic and SEGA All Stars Racing (STEAM) | 16 | 2026-12-11 | 29 | 58% | [#394](https://github.com/GameNative/gamenative-compat/issues/394) |
+| 106 | [x] | Romestead (STEAM) | 16 | 2026-12-20 | 27 | 74% | [#164](https://github.com/GameNative/gamenative-compat/issues/164) |
+| 107 | [x] | Opus Magnum (STEAM) | 16 | 2026-12-05 | 23 | 92% |  |
+| 108 | [x] | ZONE OF THE ENDERS THE 2nd RUNNER : MARS / ANUBIS ZONE OF THE ENDERS : MARS (STEAM) | 16 | 2026-12-20 | 21 | 82% | [#386](https://github.com/GameNative/gamenative-compat/issues/386) |
+| 109 | [x] | Assassin's Creed IV Black Flag (STEAM) | 16 | 2026-11-29 | 20 | 87% | [#244](https://github.com/GameNative/gamenative-compat/issues/244) |
+| 110 | [x] | GRADIUS origin collection (STEAM) | 16 | 2026-12-13 | 20 | 88% | [#479](https://github.com/GameNative/gamenative-compat/issues/479) |
+| 111 | [x] | LEGO® Batman™ 3: Beyond Gotham (STEAM) | 15 | 2026-12-12 | 46 | 80% |  |
+| 112 | [x] | Resident Evil 3: Raccoon City Demo  (STEAM) | 15 | 2026-12-04 | 37 | 47% |  |
+| 113 | [x] | Assassin's Creed Odyssey (STEAM) | 15 | 2026-12-13 | 32 | 29% | [#390](https://github.com/GameNative/gamenative-compat/issues/390) |
+| 114 | [x] | Command & Conquer™ Generals Zero Hour (STEAM) | 15 | 2026-12-09 | 31 | 62% |  |
+| 115 | [x] | My Summer Car (STEAM) | 15 | 2026-12-24 | 27 | 63% |  |
+| 116 | [x] | CrossCode (GOG) | 15 | 2026-12-16 | 26 | n/a | [#175](https://github.com/GameNative/gamenative-compat/issues/175) |
+| 117 | [x] | HOT WHEELS UNLEASHED™ (EPIC) | 15 | 2026-12-09 | 25 | 83% |  |
+| 118 | [x] | PAYDAY 2 (STEAM) | 15 | 2026-12-19 | 25 | 73% | [#260](https://github.com/GameNative/gamenative-compat/issues/260) |
+| 119 | [x] | Mortal Shell (EPIC) | 15 | 2026-12-12 | 24 | 64% |  |
+| 120 | [x] | DOOM 3: BFG Edition (GOG) | 15 | 2026-12-01 | 22 | 93% | [#269](https://github.com/GameNative/gamenative-compat/issues/269) |
+| 121 | [x] | Yakuza 0 (GOG) | 15 | 2026-11-25 | 22 | 64% | [#378](https://github.com/GameNative/gamenative-compat/issues/378) |
+| 122 | [x] | Russian Fishing 4 (STEAM) | 15 | 2026-12-01 | 22 | 94% | [#214](https://github.com/GameNative/gamenative-compat/issues/214) |
+| 123 | [x] | ELDEN RING NIGHTREIGN (STEAM) | 15 | 2026-12-03 | 21 | 42% | [#180](https://github.com/GameNative/gamenative-compat/issues/180) |
+| 124 | [x] | Life is Strange: Before the Storm Remastered (STEAM) | 15 | 2026-11-29 | 20 | 100% | [#402](https://github.com/GameNative/gamenative-compat/issues/402) |
+| 125 | [x] | DEAD OR ALIVE 6 (STEAM) | 14 | 2026-12-20 | 32 | 70% |  |
+| 126 | [x] | DRAPLINE (STEAM) | 14 | 2026-12-21 | 27 | 86% |  |
 | 127 | [x] | STAR WARS™ Episode I: Racer (GOG) | 14 | 2026-12-08 | 26 | n/a | [#162](https://github.com/GameNative/gamenative-compat/issues/162) |
-| 128 | [x] | DRAPLINE (STEAM) | 14 | 2026-12-21 | 26 | 85% |  |
-| 129 | [x] | Shank 2 (STEAM) | 14 | 2026-12-08 | 23 | 90% |  |
-| 130 | [x] | State of Decay 2 (STEAM) | 14 | 2026-12-14 | 23 | 75% | [#116](https://github.com/GameNative/gamenative-compat/issues/116) |
-| 131 | [x] | STEINS;GATE RE:BOOT (STEAM) | 14 | 2026-12-20 | 22 | 83% | [#481](https://github.com/GameNative/gamenative-compat/issues/481) |
-| 132 | [x] | Super Monkey Ball Banana Mania (STEAM) | 14 | 2026-12-07 | 21 | 83% | [#541](https://github.com/GameNative/gamenative-compat/issues/541) |
-| 133 | [x] | Ghostwire Tokyo (EPIC) | 14 | 2026-12-14 | 20 | 70% | [#544](https://github.com/GameNative/gamenative-compat/issues/544) |
-| 134 | [x] | Rustler - Grand Theft Horse (EPIC) | 14 | 2026-12-04 | 20 | 67% |  |
-| 135 | [x] | Ys: Memories of Celceta (STEAM) | 14 | 2026-11-27 | 20 | 67% |  |
-| 136 | [x] | GUILTY GEAR Xrd REV 2 (STEAM) | 13 | 2026-12-03 | 37 | 87% |  |
-| 137 | [x] | Terror of Hemasaurus (STEAM) | 13 | 2026-12-19 | 37 | 78% |  |
-| 138 | [x] | Legacy of Kain: Defiance Remastered (STEAM) | 13 | 2026-11-24 | 28 | 93% |  |
-| 139 | [x] | Faster Than Light (EPIC) | 13 | 2026-12-17 | 27 | 100% |  |
-| 140 | [x] | Brothers - A Tale of Two Sons (EPIC) | 13 | 2026-12-16 | 24 | 71% |  |
-| 141 | [x] | The Outer Worlds (EPIC) | 13 | 2026-12-20 | 23 | 90% |  |
-| 142 | [x] | Mafia II (Classic) (GOG) | 13 | 2026-11-24 | 23 | 73% | [#435](https://github.com/GameNative/gamenative-compat/issues/435) |
-| 143 | [x] | Lost Planet: Extreme Condition (STEAM) | 13 | 2026-12-20 | 22 | 67% | [#173](https://github.com/GameNative/gamenative-compat/issues/173) |
-| 144 | [x] | Dark Sector (STEAM) | 13 | 2026-12-04 | 20 | 92% | [#163](https://github.com/GameNative/gamenative-compat/issues/163) |
-| 145 | [x] | Decktamer (STEAM) | 13 | 2026-11-26 | 20 | 64% |  |
-| 146 | [x] | Ys VI: The Ark of Napishtim (STEAM) | 13 | 2026-11-26 | 20 | 100% |  |
-| 147 | [x] | Akane (STEAM) | 12 | 2026-11-29 | 28 | 94% |  |
-| 148 | [x] | LEGO® Builder's Journey (EPIC) | 12 | 2026-12-20 | 26 | 77% |  |
-| 149 | [x] | Turbo Overkill (STEAM) | 12 | 2026-12-23 | 22 | 80% |  |
-| 150 | [x] | Capcom Arcade 2nd Stadium (STEAM) | 12 | 2026-12-13 | 21 | 75% |  |
+| 128 | [x] | Shank 2 (STEAM) | 14 | 2026-12-08 | 23 | 90% |  |
+| 129 | [x] | STEINS;GATE RE:BOOT (STEAM) | 14 | 2026-12-20 | 22 | 90% | [#481](https://github.com/GameNative/gamenative-compat/issues/481) |
+| 130 | [x] | Super Monkey Ball Banana Mania (STEAM) | 14 | 2026-12-07 | 21 | 83% | [#541](https://github.com/GameNative/gamenative-compat/issues/541) |
+| 131 | [x] | Ghostwire Tokyo (EPIC) | 14 | 2026-12-14 | 20 | 70% | [#544](https://github.com/GameNative/gamenative-compat/issues/544) |
+| 132 | [x] | Rustler - Grand Theft Horse (EPIC) | 14 | 2026-12-04 | 20 | 67% |  |
+| 133 | [x] | Ys: Memories of Celceta (STEAM) | 14 | 2026-11-27 | 20 | 67% |  |
+| 134 | [x] | Terror of Hemasaurus (STEAM) | 13 | 2026-12-19 | 39 | 79% |  |
+| 135 | [x] | GUILTY GEAR Xrd REV 2 (STEAM) | 13 | 2026-12-03 | 36 | 86% |  |
+| 136 | [x] | Legacy of Kain: Defiance Remastered (STEAM) | 13 | 2026-11-24 | 28 | 93% |  |
+| 137 | [x] | Faster Than Light (EPIC) | 13 | 2026-12-17 | 26 | 100% |  |
+| 138 | [x] | Brothers - A Tale of Two Sons (EPIC) | 13 | 2026-12-16 | 24 | 71% |  |
+| 139 | [x] | The Outer Worlds (EPIC) | 13 | 2026-12-20 | 23 | 90% |  |
+| 140 | [x] | Mafia II (Classic) (GOG) | 13 | 2026-11-24 | 23 | 73% | [#435](https://github.com/GameNative/gamenative-compat/issues/435) |
+| 141 | [x] | Dungeons & Dragons: Chronicles of Mystara (STEAM) | 13 | 2026-12-24 | 23 | 82% | [#71](https://github.com/GameNative/gamenative-compat/issues/71) |
+| 142 | [x] | Lost Planet: Extreme Condition (STEAM) | 13 | 2026-12-20 | 23 | 64% | [#173](https://github.com/GameNative/gamenative-compat/issues/173) |
+| 143 | [x] | Darksiders (STEAM) | 13 | 2026-12-16 | 21 | 70% | [#56](https://github.com/GameNative/gamenative-compat/issues/56) |
+| 144 | [x] | State of Decay 2 (STEAM) | 13 | 2026-12-14 | 21 | 76% | [#116](https://github.com/GameNative/gamenative-compat/issues/116) |
+| 145 | [x] | Dark Sector (STEAM) | 13 | 2026-12-04 | 20 | 92% | [#163](https://github.com/GameNative/gamenative-compat/issues/163) |
+| 146 | [x] | Decktamer (STEAM) | 13 | 2026-11-26 | 20 | 64% |  |
+| 147 | [x] | Ys VI: The Ark of Napishtim (STEAM) | 13 | 2026-11-26 | 20 | 100% |  |
+| 148 | [x] | Akane (STEAM) | 12 | 2026-11-29 | 27 | 95% |  |
+| 149 | [x] | LEGO® Builder's Journey (EPIC) | 12 | 2026-12-20 | 26 | 77% |  |
+| 150 | [x] | Capcom Arcade 2nd Stadium (STEAM) | 12 | 2026-12-13 | 21 | 64% |  |
 | 151 | [x] | Binary Domain (STEAM) | 12 | 2026-12-12 | 20 | 60% |  |
 | 152 | [x] | Fishing Planet (STEAM) | 12 | 2026-12-23 | 20 | 61% | [#458](https://github.com/GameNative/gamenative-compat/issues/458) |
-| 153 | [x] | Hitman: Contracts (STEAM) | 12 | 2026-11-23 | 20 | 64% |  |
+| 153 | [x] | Gloomwood (STEAM) | 12 | 2026-12-24 | 20 | 60% |  |
 | 154 | [x] | War of Dots (STEAM) | 12 | 2026-11-30 | 20 | 82% | [#274](https://github.com/GameNative/gamenative-compat/issues/274) |
-| 155 | [x] | No Socks RPG (STEAM) | 11 | 2026-12-22 | 26 | 82% |  |
-| 156 | [x] | LEGO® MARVEL's Avengers (STEAM) | 11 | 2026-12-14 | 25 | 76% |  |
+| 155 | [x] | LEGO® MARVEL's Avengers (STEAM) | 11 | 2026-12-14 | 26 | 74% |  |
+| 156 | [x] | No Socks RPG (STEAM) | 11 | 2026-12-22 | 26 | 82% |  |
 | 157 | [x] | Spooky's Jump Scare Mansion (STEAM) | 11 | 2026-11-25 | 25 | 55% |  |
-| 158 | [x] | Human Fall Flat (STEAM) | 11 | 2026-12-23 | 24 | 60% |  |
-| 159 | [x] | Human Resource Machine (EPIC) | 11 | 2026-12-07 | 20 | 70% |  |
-| 160 | [x] | Crystar (STEAM) | 11 | 2026-12-12 | 20 | 73% |  |
-| 161 | [x] | DYNASTY WARRIORS 8: Xtreme Legends Complete Edition (STEAM) | 11 | 2026-12-07 | 20 | 65% |  |
-| 162 | [x] | Darksiders (STEAM) | 11 | 2026-12-16 | 20 | 70% | [#56](https://github.com/GameNative/gamenative-compat/issues/56) |
-| 163 | [x] | CS2D (STEAM) | 10 | 2026-11-29 | 32 | n/a |  |
-| 164 | [x] | Baldur's Gate: Enhanced Edition (GOG) | 10 | 2026-11-26 | 24 | 59% | [#183](https://github.com/GameNative/gamenative-compat/issues/183) |
-| 165 | [x] | Asphalt Legends  (STEAM) | 10 | 2026-12-22 | 24 | 33% | [#83](https://github.com/GameNative/gamenative-compat/issues/83) |
-| 166 | [x] | Outbound (STEAM) | 10 | 2026-12-21 | 21 | n/a |  |
-| 167 | [x] | Grim Fandango Remastered (GOG) | 9 | 2026-12-01 | 20 | n/a | [#375](https://github.com/GameNative/gamenative-compat/issues/375) |
-| 168 | [x] | Sort Them Ducks (STEAM) | 8 | 2026-12-18 | 24 | 90% |  |
-| 169 | [x] | Hitman: Absolution (GOG) | 8 | 2026-12-14 | 20 | 87% |  |
-| 170 | [x] | Touhou Koumakyou: Classic - the Embodiment of Scarlet Devil (STEAM) | 8 | 2026-12-04 | 20 | 100% | [#464](https://github.com/GameNative/gamenative-compat/issues/464) |
-| 171 | [x] | Desperados III (STEAM) | 7 | 2026-12-18 | 21 | 86% |  |
-| 172 | [x] | Styx: Master of Shadows (EPIC) | 7 | 2026-11-23 | 20 | 50% |  |
-| 173 | [x] | Baldur's Gate II: Enhanced Edition (STEAM) | 7 | 2026-12-10 | 20 | n/a |  |
-| 174 | [x] | Tom Clancy's Ghost Recon® Wildlands (STEAM) | 1 | 2026-12-21 | 21 | n/a | [#280](https://github.com/GameNative/gamenative-compat/issues/280) |
+| 158 | [x] | Human Resource Machine (EPIC) | 11 | 2026-12-07 | 20 | 70% |  |
+| 159 | [x] | Crystar (STEAM) | 11 | 2026-12-12 | 20 | 73% |  |
+| 160 | [x] | DYNASTY WARRIORS 8: Xtreme Legends Complete Edition (STEAM) | 11 | 2026-12-07 | 20 | 65% |  |
+| 161 | [x] | CS2D (STEAM) | 10 | 2026-11-29 | 31 | n/a |  |
+| 162 | [x] | Baldur's Gate: Enhanced Edition (GOG) | 10 | 2026-11-26 | 24 | 59% | [#183](https://github.com/GameNative/gamenative-compat/issues/183) |
+| 163 | [x] | Asphalt Legends  (STEAM) | 10 | 2026-12-22 | 24 | 33% | [#83](https://github.com/GameNative/gamenative-compat/issues/83) |
+| 164 | [x] | Antichamber (STEAM) | 10 | 2026-12-24 | 21 | 60% |  |
+| 165 | [x] | Outbound (STEAM) | 10 | 2026-12-21 | 21 | n/a |  |
+| 166 | [x] | Grim Fandango Remastered (GOG) | 9 | 2026-12-01 | 20 | n/a | [#375](https://github.com/GameNative/gamenative-compat/issues/375) |
+| 167 | [x] | Sort Them Ducks (STEAM) | 8 | 2026-12-18 | 25 | 92% |  |
+| 168 | [x] | Hitman: Absolution (GOG) | 8 | 2026-12-14 | 20 | 81% |  |
+| 169 | [x] | Touhou Koumakyou: Classic - the Embodiment of Scarlet Devil (STEAM) | 8 | 2026-12-04 | 20 | 100% | [#464](https://github.com/GameNative/gamenative-compat/issues/464) |
+| 170 | [x] | Desperados III (STEAM) | 7 | 2026-12-18 | 21 | 87% |  |
+| 171 | [x] | Baldur's Gate II: Enhanced Edition (STEAM) | 6 | 2026-12-10 | 20 | 100% |  |
+| 172 | [x] | Tom Clancy's Ghost Recon® Wildlands (STEAM) | 1 | 2026-12-21 | 21 | n/a | [#280](https://github.com/GameNative/gamenative-compat/issues/280) |
